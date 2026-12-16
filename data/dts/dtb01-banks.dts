@@ -1,0 +1,3991 @@
+/* DTB #1 @ file 0x19c46 */
+/dts-v1/;
+/ {
+	#address-cells = <0x2>;
+	#size-cells = <0x2>;
+	compatible = <61 72 6d 2c 73 6f 6e 67 00>;
+	interrupt-parent = <0x1>;
+	model = <42 61 6e 6b 73 00>;
+	soc-classes = <0x1>;
+	soc-ids = <0x2>;
+	soc-types = <0x0>;
+	board-ids = <0x0>;
+	/ {
+		compatible = <73 69 6d 70 6c 65 2d 62 75 73 00>;
+		#address-cells = <0x1>;
+		#size-cells = <0x1>;
+		ranges = <0x0> <0x0> <0x0> <0xffffffff>;
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 69 6e 63 74 72 6c 00>;
+			reg = <0xf9009000> <0x400> <0xf9009480> <0x68>;
+			clock-names = "muxpin_pclk";
+			clocks = <0x2> <0x14>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x3>;
+			/ {
+				linux,phandle = <0x3>;
+				phandle = <0x3>;
+				/ {
+					pins = <36 32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "133";
+					bias-disable = ;
+				};
+				/ {
+					pins = "199";
+					function = <32 00>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "171";
+					function = <32 00>;
+					bias-pull-down = ;
+				};
+				/ {
+					pins = "204";
+					bias-pull-up = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x16>;
+				phandle = <0x16>;
+				/ {
+					pins = "213";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "214";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x17>;
+				phandle = <0x17>;
+				/ {
+					pins = "213";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "214";
+					function = <32 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x1a>;
+				phandle = <0x1a>;
+				/ {
+					pins = "207";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "208";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x1b>;
+				phandle = <0x1b>;
+				/ {
+					pins = "207";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "208";
+					function = <32 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x1d>;
+				phandle = <0x1d>;
+				/ {
+					pins = "167";
+					function = <31 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "168";
+					function = <31 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x1e>;
+				phandle = <0x1e>;
+				/ {
+					pins = "167";
+					function = <32 00>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "168";
+					function = <32 00>;
+					bias-pull-up = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x1f>;
+				phandle = <0x1f>;
+				/ {
+					pins = "118";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "119";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x20>;
+				phandle = <0x20>;
+				/ {
+					pins = "118";
+					function = <32 00>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "119";
+					function = <32 00>;
+					bias-pull-up = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x21>;
+				phandle = <0x21>;
+				/ {
+					pins = "120";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "121";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x22>;
+				phandle = <0x22>;
+				/ {
+					pins = "120";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "121";
+					function = <32 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x27>;
+				phandle = <0x27>;
+				/ {
+					pins = "122";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "123";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x28>;
+				phandle = <0x28>;
+				/ {
+					pins = "122";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "123";
+					function = <32 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x29>;
+				phandle = <0x29>;
+				/ {
+					pins = <38 38 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 39 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x2a>;
+				phandle = <0x2a>;
+				/ {
+					pins = <38 38 00>;
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 39 00>;
+					function = <32 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x8c>;
+				phandle = <0x8c>;
+				/ {
+					pins = "167";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "168";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "178";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "174";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "175";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "176";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "177";
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <39 36 00>;
+					function = <32 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "160";
+					function = <32 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x2e>;
+				phandle = <0x2e>;
+				/ {
+					pins = <38 34 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 35 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 36 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 37 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x2f>;
+				phandle = <0x2f>;
+				/ {
+					pins = <35 39 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <36 30 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <36 31 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x30>;
+				phandle = <0x30>;
+				/ {
+					pins = <36 33 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <36 34 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <36 35 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x31>;
+				phandle = <0x31>;
+				/ {
+					pins = "108";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "109";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "110";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "111";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x32>;
+				phandle = <0x32>;
+				/ {
+					pins = "112";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "113";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "114";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "115";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x34>;
+				phandle = <0x34>;
+				/ {
+					pins = <37 35 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x36>;
+				phandle = <0x36>;
+				/ {
+					pins = "124";
+					function = <30 00>;
+					drive-strength = <0x7>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "246";
+					function = <30 00>;
+					drive-strength = <0x7>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "247";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "145";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "144";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "143";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = <37 32 00>;
+					function = <32 00>;
+					drive-strength = <0x2>;
+					bias-pull-up = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x37>;
+				phandle = <0x37>;
+				/ {
+					pins = "274";
+					power-source = <0x0>;
+				};
+			};
+			/ {
+				linux,phandle = <0x38>;
+				phandle = <0x38>;
+				/ {
+					pins = "274";
+					power-source = <0x1>;
+				};
+			};
+			/ {
+				linux,phandle = <0x3b>;
+				phandle = <0x3b>;
+				/ {
+					pins = "267";
+					function = <30 00>;
+					drive-strength = <0xc>;
+					slew-rate = <0x1>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "266";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-down = ;
+				};
+				/ {
+					pins = "265";
+					function = <30 00>;
+					drive-strength = <0xc>;
+					slew-rate = <0x1>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "264";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "263";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "262";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "261";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "260";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "259";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "258";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "257";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+			};
+			/ {
+				linux,phandle = <0x3c>;
+				phandle = <0x3c>;
+				/ {
+					pins = "265";
+					function = <30 00>;
+					drive-strength = <0xc>;
+					slew-rate = <0x1>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x3e>;
+				phandle = <0x3e>;
+				/ {
+					pins = "265";
+					function = <30 00>;
+					drive-strength = <0xd>;
+					slew-rate = <0x1>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				/ {
+					pins = "265";
+					function = <30 00>;
+					drive-strength = <0xe>;
+					slew-rate = <0x1>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x3d>;
+				phandle = <0x3d>;
+				/ {
+					pins = "265";
+					function = <30 00>;
+					drive-strength = <0xb>;
+					slew-rate = <0x1>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				/ {
+					pins = "265";
+					function = <30 00>;
+					drive-strength = <0xa>;
+					slew-rate = <0x1>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x40>;
+				phandle = <0x40>;
+				/ {
+					pins = "191";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "192";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "196";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "195";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "194";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+				/ {
+					pins = "193";
+					function = <30 00>;
+					drive-strength = <0x8>;
+					bias-pull-up = <0x2>;
+				};
+			};
+			/ {
+				linux,phandle = <0x4f>;
+				phandle = <0x4f>;
+				/ {
+					pins = "187";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "188";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "189";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "190";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x4e>;
+				phandle = <0x4e>;
+				/ {
+					pins = <38 30 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 31 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 32 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <38 33 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x50>;
+				phandle = <0x50>;
+				/ {
+					pins = <35 34 00>;
+					function = <31 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <35 35 00>;
+					function = <31 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x51>;
+				phandle = <0x51>;
+				/ {
+					pins = <35 36 00>;
+					function = <31 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <35 37 00>;
+					function = <31 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x52>;
+				phandle = <0x52>;
+				/ {
+					pins = "153";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "174";
+					function = <31 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x55>;
+				phandle = <0x55>;
+				/ {
+					pins = "157";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "158";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "159";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "160";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x56>;
+				phandle = <0x56>;
+				/ {
+					pins = "219";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "220";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "221";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "222";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x57>;
+				phandle = <0x57>;
+				/ {
+					pins = "161";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "162";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "163";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "164";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x23>;
+				phandle = <0x23>;
+				/ {
+					pins = "166";
+					bias-pull-up = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x24>;
+				phandle = <0x24>;
+				/ {
+					pins = "166";
+					bias-pull-down = ;
+				};
+			};
+			/ {
+				/ {
+					pins = "124";
+					function = <31 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "246";
+					function = <31 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "247";
+					function = <31 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "145";
+					function = <31 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "144";
+					function = <31 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "143";
+					function = <31 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "274";
+					power-source = <0x0>;
+				};
+			};
+			/ {
+				linux,phandle = <0x63>;
+				phandle = <0x63>;
+				/ {
+					pins = <37 36 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = <37 37 00>;
+					function = <30 00>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = <37 38 00>;
+					function = <30 00>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = <37 39 00>;
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x64>;
+				phandle = <0x64>;
+				/ {
+					pins = "179";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "180";
+					function = <30 00>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "181";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "182";
+					function = <30 00>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x65>;
+				phandle = <0x65>;
+				/ {
+					pins = "183";
+					function = <30 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "184";
+					function = <30 00>;
+					drive-strength = <0x4>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "185";
+					function = <30 00>;
+					drive-strength = <0x4>;
+					bias-pull-up = ;
+				};
+				/ {
+					pins = "186";
+					function = <30 00>;
+					drive-strength = <0x4>;
+					bias-disable = ;
+				};
+			};
+			/ {
+				linux,phandle = <0x66>;
+				phandle = <0x66>;
+				/ {
+					pins = "244";
+					function = <30 00>;
+					bias-disable = ;
+				};
+				/ {
+					pins = "245";
+					function = <30 00>;
+					bias-pull-up = ;
+				};
+			};
+		};
+		/ {
+			compatible = <73 79 73 63 6f 6e 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+			reg = <0xfa830000> <0x168>;
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 61 70 63 74 6c 2d 72 65 67 75 6c 61 74 6f 72 00>;
+				/ {
+					linux,phandle = <0x4b>;
+					phandle = <0x4b>;
+				};
+				/ {
+					linux,phandle = <0x4d>;
+					phandle = <0x4d>;
+				};
+			};
+			/ {
+				compatible = "pinecone,song-efuse";
+				efuse-size = <0x68>;
+				#address-cells = <0x1>;
+				#size-cells = <0x1>;
+			};
+		};
+		/ {
+			compatible = <73 79 73 63 6f 6e 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+			reg = <0xfa899000> <0x534>;
+			#address-cells = <0x1>;
+			#size-cells = <0x1>;
+			ranges = ;
+			init-regs = <0x60> <0x100010> <0x100000> <0x294> <0xffff> <0x100> <0x2c4> <0xffff> <0x600> <0x2f4> <0xffff> <0x600> <0x4d8> <0x1> <0x0> <0x4dc> <0xff01> <0xc01>;
+			linux,phandle = <0x8>;
+			phandle = <0x8>;
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 61 70 2d 63 6c 6b 00>;
+				#clock-cells = <0x1>;
+				linux,phandle = <0x6>;
+				phandle = <0x6>;
+				/ {
+					table-cnt = <0x7>;
+					table = <0xbebc200> <0x5f5e0fff> <0xf000f00> <0xf000100> <0x30003000> <0x30001000> <0xf000f0> <0xf00070> <0xf000f00> <0xf000f00> <0x1298be00> <0x4a62f800> <0xf000f00> <0xf000100> <0x30003000> <0x30003000> <0xf000f0> <0xf00030> <0xf000f00> <0xf000f00> <0x17d78400> <0x5f5e0fff> <0xf000f00> <0xf000100> <0x30003000> <0x30001000> <0xf000f0> <0xf00030> <0xf000f00> <0xf000f00> <0x1dd50620> <0x77541880> <0xf000f00> <0xf000100> <0x30003000> <0x30000000> <0xf000f0> <0xf00030> <0xf000f00> <0xf000f00> <0x25317c00> <0x4a62f800> <0xf000f00> <0xf000100> <0x30003000> <0x30003000> <0xf000f0> <0xf00010> <0xf000f00> <0xf000f00> <0x29bf8000> <0x537f0000> <0xf000f00> <0xf000100> <0x30003000> <0x30002000> <0xf000f0> <0xf00010> <0xf000f00> <0xf000f00> <0x2faf0800> <0x5f5e0fff> <0xf000f00> <0xf000100> <0x30003000> <0x30001000> <0xf000f0> <0xf00010> <0xf000f00> <0xf000f00>;
+				};
+				/ {
+					table-cnt = <0x4>;
+					table = <0x2faf0800> <0x5f5e0fff> <0xf000f0> <0xf00010> <0x30003000> <0x30001000> <0xf000f0> <0xf00070> <0x4a62f800> <0x4a62f800> <0xf000f0> <0xf00010> <0x30003000> <0x30003000> <0xf000f0> <0xf000f0> <0x537f0000> <0x537f0000> <0xf000f0> <0xf00010> <0x30003000> <0x30002000> <0xf000f0> <0xf000f0> <0x5f5e1000> <0x5f5e0fff> <0xf000f0> <0xf00010> <0x30003000> <0x30001000> <0xf000f0> <0xf000f0>;
+				};
+			};
+			/ {
+				compatible = "pinecone,banks-ap-regulator";
+				vdd-gpu-in-supply = <0x4>;
+				/ {
+					regulator-ignore-init-off = ;
+					linux,phandle = <0xa>;
+					phandle = <0xa>;
+				};
+				/ {
+					volt-forward = ;
+					regulator-min-microvolt = <0x61a80>;
+					regulator-max-microvolt = <0xdbba0>;
+					linux,phandle = <0x12>;
+					phandle = <0x12>;
+				};
+				/ {
+					linux,phandle = <0x35>;
+					phandle = <0x35>;
+				};
+				/ {
+					regulator-always-on = ;
+					linux,phandle = <0x70>;
+					phandle = <0x70>;
+				};
+				/ {
+					linux,phandle = <0x4a>;
+					phandle = <0x4a>;
+				};
+				/ {
+					linux,phandle = <0x4c>;
+					phandle = <0x4c>;
+				};
+				/ {
+					linux,phandle = <0x67>;
+					phandle = <0x67>;
+				};
+			};
+			/ {
+				compatible = "pinecone,banks-ap-reset";
+				#reset-cells = <0x1>;
+				linux,phandle = <0x13>;
+				phandle = <0x13>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6f 77 65 72 6f 66 66 00>;
+				reg = <0xf808f000> <0x1000>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 73 75 73 70 65 6e 64 00>;
+				lpctl_val = <0xc>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 77 69 72 71 00>;
+				interrupt-controller = ;
+				#interrupt-cells = <0x3>;
+				interrupt-parent = <0x5>;
+				linux,phandle = <0x1>;
+				phandle = <0x1>;
+			};
+		};
+		/ {
+			compatible = <73 6e 70 73 2c 64 77 2d 61 70 62 2d 74 69 6d 65 72 2d 6f 73 63 00>;
+			interrupts = <0x0> <0x2e> <0x4>;
+			clocks = <0x6> <0x28> <0x6> <0x72>;
+			clock-names = <70 63 6c 6b 00 74 69 6d 65 72 00>;
+			assigned-clocks = <0x6> <0x72>;
+			assigned-clock-parents = <0x6> <0x82>;
+			assigned-clock-rates = <0x493e00>;
+			clock-frequency = <0x493e00>;
+			reg = <0xfa894000> <0x5000>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 64 6d 61 73 00>;
+			reg = <0xf8109000> <0x400>;
+			interrupts = <0x0> <0x65> <0x4>;
+			#dma-cells = <0x1>;
+			clock-names = <64 6d 61 73 5f 63 6c 6b 00>;
+			clocks = <0x2> <0x2e>;
+			linux,phandle = <0x2d>;
+			phandle = <0x2d>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 62 77 6d 6f 6e 00>;
+			reg = <0xf9400000> <0x100000> <0xf9500000> <0x100000> <0xf9600000> <0x100000> <0xf9700000> <0x100000>;
+			clocks = <0x6> <0x90> <0x2> <0x72>;
+			clock-names = <61 70 6d 6f 6e 5f 63 6c 6b 00 74 6f 70 6d 6f 6e 5f 63 6c 6b 00>;
+			mailbox-syscon = <0x7>;
+			appwr-syscon = <0x8>;
+			toppwr-syscon = <0x9>;
+			chan-num = <0x4>;
+			interval = <0x0>;
+			linux,phandle = <0x5b>;
+			phandle = <0x5b>;
+			/ {
+				/ {
+					group = <0x1>;
+					arqos = <0x1>;
+					awqos = <0x1>;
+				};
+				/ {
+					group = <0x1>;
+					arqos = <0x1>;
+					awqos = <0x1>;
+				};
+				/ {
+					group = <0x1>;
+					arqos = <0x1>;
+					awqos = <0x1>;
+				};
+				/ {
+					group = <0x2>;
+				};
+				/ {
+					group = <0x3>;
+				};
+				/ {
+					group = <0x3>;
+				};
+				/ {
+					group = <0x4>;
+					arqos = <0x3>;
+					awqos = <0x3>;
+				};
+				/ {
+					group = <0x6>;
+				};
+				/ {
+					group = <0x7>;
+				};
+				/ {
+					group = <0x7>;
+				};
+				/ {
+					group = <0x7>;
+				};
+				/ {
+					group = <0x8>;
+				};
+				/ {
+					group = <0x8>;
+				};
+				/ {
+					group = <0x8>;
+				};
+				/ {
+					group = <0x9>;
+				};
+				/ {
+					group = <0xa>;
+					arqos = <0x3>;
+					awqos = <0x3>;
+				};
+				/ {
+					group = <0xb>;
+				};
+				/ {
+					group = <0xc>;
+				};
+				/ {
+					group = <0xc>;
+				};
+				/ {
+					group = <0xc>;
+				};
+				/ {
+					group = <0xd>;
+				};
+				/ {
+					group = <0xd>;
+				};
+				/ {
+					group = <0xe>;
+				};
+				/ {
+					group = <0xe>;
+				};
+			};
+		};
+		/ {
+			compatible = <61 72 6d 2c 6d 61 6c 69 2d 64 70 36 35 30 00>;
+			reg = <0xfa500000> <0x40000>;
+			interrupts = <0x0> <0x23> <0x4> <0x0> <0x27> <0x4>;
+			interrupt-names = <44 45 00 53 45 00>;
+			clocks = <0x6> <0x13> <0x6> <0xf> <0x6> <0x15> <0x6> <0x11>;
+			clock-names = <70 78 63 6c 6b 00 6d 63 6c 6b 00 61 63 6c 6b 00 70 63 6c 6b 00>;
+			assigned-clocks = <0x6> <0x15> <0x6> <0xf>;
+			assigned-clock-rates = <0x1298be00> <0x1298be00>;
+			vdd-supply = <0xa>;
+			de-axi-burst-length = <0x10>;
+			de-axi-outstanding-transactions = <0x1f>;
+			se-axi-burst-length = <0x10>;
+			se-axi-outstanding-transactions = <0x1f>;
+			se-axi-awqos = <0x2>;
+			se-axi-awcache = <0x0>;
+			memory-region = <0xb>;
+			power-with-smmu = ;
+			#stream-id-cells = <0x5>;
+			te-gpio = <0xc> <0x9c> <0x0>;
+			linux,phandle = <0x53>;
+			phandle = <0x53>;
+			/ {
+				/ {
+					remote-endpoint = <0xd>;
+					linux,phandle = <0x89>;
+					phandle = <0x89>;
+				};
+			};
+		};
+		/ {
+			compatible = <73 79 73 63 6f 6e 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+			reg = <0xfa280000> <0x1000>;
+			clock-names = <64 70 5f 69 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x27>;
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 64 70 2d 70 69 6e 63 74 72 6c 00>;
+				clock-names = <64 70 5f 72 65 66 5f 63 6c 6b 5f 65 6e 00>;
+				clocks = <0x6> <0x87>;
+				dphy_0p8-supply = <0xe>;
+				/ {
+					function = "usb";
+					groups = <75 73 62 5f 70 6f 73 69 74 69 76 65 00>;
+					linux,phandle = <0x2b>;
+					phandle = <0x2b>;
+				};
+				/ {
+					function = "usb";
+					groups = <75 73 62 5f 6e 65 67 61 74 69 76 65 00>;
+					linux,phandle = <0x2c>;
+					phandle = <0x2c>;
+				};
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 32 73 2d 64 70 00>;
+				clocks = <0x6> <0x5a>;
+				clock-names = "i2s_dp_mclk";
+				#sound-dai-cells = <0x0>;
+			};
+		};
+		/ {
+			compatible = <73 6f 6e 67 2c 64 73 69 00>;
+			reg = <0xfa5d0000> <0x10000>;
+			interrupts = <0x0> <0x1e> <0x4>;
+			clocks = <0x6> <0xb> <0x6> <0xa> <0x6> <0x8>;
+			clock-names = <72 65 66 63 6c 6b 00 63 66 67 63 6c 6b 00 61 70 62 63 6c 6b 00>;
+			song,dev-id = <0x0>;
+			song,phy-reference-freq = <0x6590>;
+			song,ctrl-max-lanes = <0x4>;
+			song,ctrl-max-bta-cycles = <0xfff>;
+			song,ctrl-color-mode-polarity = <0x1>;
+			song,shutdown-polarity = <0x1>;
+			song,lcd-num = <0x1>;
+			vsp-supply = <0xf>;
+			vsn-supply = <0x10>;
+			dphy-supply = <0x11>;
+			dphy_0p8-supply = <0xe>;
+			/ {
+				song,lcd-id = <0x1>;
+				song,panel-name = "jdi j1 fhd cmd incell dsi panel";
+				song,is-video-mode = <0x0>;
+				song,cmd-init-video-array = <01 01 04 29 02 00 b0 00 01 01 04 29 02 00 d6 01 01 01 04 29 02 00 b3 3d 01 01 04 29 02 00 b0 03 01 00 04 39 02 00 35 00 01 00 04 39 02 00 36 00 01 00 04 39 02 00 3a 77 01 00 07 39 05 00 2a 00 00 04 37 01 00 07 39 05 00 2b 00 00 07 7f 01 00 05 39 03 00 44 00 00 01 00 04 39 02 00 51 ff 01 00 04 39 02 00 53 04 01 00 04 39 02 00 55 00 14 00 01 05 29 78 00 01 05 11>;
+				song,cmd-init-video-array-size = <0x79>;
+				song,cmd-init-video-pack-num = <0xf>;
+				song,cmd-init-command-array = <01 01 04 29 02 00 b0 00 01 01 04 29 02 00 d6 01 01 01 04 29 02 00 b0 03 01 00 04 39 02 00 35 00 01 00 04 39 02 00 36 00 01 00 04 39 02 00 3a 77 01 00 07 39 05 00 2a 00 00 04 37 01 00 07 39 05 00 2b 00 00 07 7f 01 00 05 39 03 00 44 03 c0 01 00 04 39 02 00 51 ff 01 00 04 39 02 00 53 04 01 00 04 39 02 00 55 00 14 00 01 05 29 78 00 01 05 11>;
+				song,cmd-init-command-array-size = <0x71>;
+				song,cmd-init-command-pack-num = <0xe>;
+				song,cmd-on-array = <78 00 01 05 29 14 00 01 05 11>;
+				song,cmd-on-array-size = <0xa>;
+				song,cmd-on-pack-num = <0x2>;
+				song,cmd-off-array = <14 00 01 05 28 55 00 01 05 10>;
+				song,cmd-off-array-size = <0xa>;
+				song,cmd-off-pack-num = <0x2>;
+				song,power-setting-num = <0x2>;
+				song,regulator0-name = "vsp";
+				song,regulator1-name = "vsn";
+				song,power-on-vdd0-index = <0x0>;
+				song,power-on-vdd0-delay = <0x7d0>;
+				song,power-on-vdd1-index = <0x1>;
+				song,power-on-vdd1-delay = <0x2af8>;
+				song,power-off-vdd0-index = <0x1>;
+				song,power-off-vdd0-delay = <0x1770>;
+				song,power-off-vdd1-index = <0x0>;
+				song,power-off-vdd1-delay = <0x3a98>;
+				song,reset-gpio = <0xc> <0x9a> <0x0>;
+				song,reset-toggle-setting-num = <0x3>;
+				song,reset-toggle0-pull = <0x1>;
+				song,reset-toggle1-pull = <0x0>;
+				song,reset-toggle2-pull = <0x1>;
+				song,reset-toggle0-delay = <0x2af8>;
+				song,reset-toggle1-delay = <0x44c>;
+				song,reset-toggle2-delay = <0x2af8>;
+				song,video-mode,no-of-lanes = <0x4>;
+				song,video-mode,virtual-channel = <0x0>;
+				song,video-mode,video-mode = <0x2>;
+				song,video-mode,max-hs-to-lp-cycles = <0x32>;
+				song,video-mode,max-lp-to-hs-cycles = <0x99>;
+				song,video-mode,max-clk-hs-to-lp-cycles = <0x42>;
+				song,video-mode,max-clk-lp-to-hs-cycles = <0xb5>;
+				song,video-mode,non-continuous-clock = <0x0>;
+				song,video-mode,receive-ack-packets = <0x0>;
+				song,video-mode,byte-clock = <0x1e26c>;
+				song,video-mode,escape-clock = <0x44ea>;
+				song,video-mode,pixel-clock = <0x22470>;
+				song,video-mode,color-coding = <0x5>;
+				song,video-mode,is-18-loosely = <0x0>;
+				song,video-mode,data-en-polarity = <0x1>;
+				song,video-mode,h-polarity = <0x1>;
+				song,video-mode,h-active-pixels = <0x438>;
+				song,video-mode,h-sync-pixels = <0xa>;
+				song,video-mode,h-back-porch-pixels = <0x23>;
+				song,video-mode,h-total-pixels = <0x4c5>;
+				song,video-mode,v-polarity = <0x1>;
+				song,video-mode,v-active-lines = <0x780>;
+				song,video-mode,v-sync-lines = <0x2>;
+				song,video-mode,v-back-porch-lines = <0x9>;
+				song,video-mode,v-total-lines = <0x799>;
+				song,cmd-mode,virtual-channel = <0x0>;
+				song,cmd-mode,lp = <0x0>;
+				song,cmd-mode,color-coding = <0x5>;
+				song,cmd-mode,h-start = <0x0>;
+				song,cmd-mode,h-active-pixels = <0x438>;
+				song,cmd-mode,v-start = <0x0>;
+				song,cmd-mode,v-active-lines = <0x780>;
+				song,cmd-mode,te = <0x0>;
+				song,cmd-mode,packet-size = <0x0>;
+				song,cmd-mode,byte-clock = <0x1e26c>;
+				song,cmd-mode,no-of-lanes = <0x4>;
+				song,cmd-cabcon-array = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x532c0100> <0x4390200> <0x55030101> <0xa290800> <0xbaab5109> <0x100000> <0x1011c29> <0x1a00ce55> <0x40566e87> <0xa0b6cfe8> <0xe9eaebec> <0xedeeefff> <0x4000404> <0x4200695a> <0x1010c29> <0xa00f964> <0xffe0be00> <0x8dbf8000> <0x1010429> <0x200b003>;
+				song,cmd-cabcon-array-size = <0x60>;
+				song,cmd-cabcon-pack-num = <0x8>;
+				song,cmd-cabcoff-array = <3c 02 01 00 04 39 02 00 55 00>;
+				song,cmd-cabcoff-array-size = <0xa>;
+				song,cmd-cabcoff-pack-num = <0x2>;
+				song,cmd-ce0-array = <3c 02 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 04 29 02 00 c8 11 01 01 04 29 02 00 ca 1c 01 01 04 29 02 00 b0 03>;
+				song,cmd-ce0-array-size = <0x2a>;
+				song,cmd-ce0-pack-num = <0x6>;
+				song,cmd-ce1-array = <3c 02 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 34 29 32 00 c8 01 00 fd fe fc d8 00 00 fc fe fb dc 00 00 01 f3 f0 fc 00 00 fe fd f9 99 00 fe fc fb c8 00 ff f4 eb fc 00 fe fa fd fc 00 fe fb fa e5 00 ff f6 f2 d3 01 01 04 29 02 00 ca 1c 01 01 04 29 02 00 b0 03>;
+				song,cmd-ce1-array-size = <0x5a>;
+				song,cmd-ce1-pack-num = <0x6>;
+				song,cmd-sRGBon-array = <3c 02 05 00 01 05 11 01 01 04 29 02 00 b0 00 01 00 04 39 02 00 84 00 01 01 16 29 14 00 c8 01 00 fb 05 fd fc e0 00 fa 02 f6 fc f0 00 f8 ff ed fc 01 01 01 2e 29 2c 00 ca 1d fc f6 c2 00 d6 e5 d3 00 d3 b2 f5 00 3f f8 fe fa 18 ed 00 f7 30 ff 00 00 e7 39 1d ff 00 ff 00 5b f4 40 ff 00 00 ff 00 30 c4 ff 01 01 04 29 02 00 b0 03>;
+				song,cmd-sRGBon-array-size = <0x6b>;
+				song,cmd-sRGBon-pack-num = <0x7>;
+				song,cmd-sRGBoff-array = <3c 02 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 34 29 32 00 c8 01 00 fb 05 fd fc e0 00 fa 02 f6 fc f0 00 f8 ff ed fc 01 00 fa 05 f9 bc 00 fa 02 f4 eb 00 fb fe ec fc 00 fa 05 fc fc 00 f9 03 f6 db 00 fa 00 f6 ab 01 01 04 29 02 00 ca 1c 01 01 04 29 02 00 b0 03>;
+				song,cmd-sRGBoff-array-size = <0x58>;
+				song,cmd-sRGBoff-pack-num = <0x5>;
+				song,cmd-detailed-range = <0xffffff38> <0xc8> <0x1f4>;
+				song,cmd-detailed-range-num = <0x3>;
+				song,cmd-warm-array-num = <0x3>;
+				song,cmd-warm-array-1 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc8010001> <0xfe01fc00> <0x1fefd> <0xbc000002> <0xfaf8a500> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-warm-array-size-1 = <0x3c>;
+				song,cmd-warm-pack-num-1 = <0x6>;
+				song,cmd-warm-array-2 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc80100fe> <0xfafdfc00> <0xfefbfa> <0xe50000ff> <0xf6f2d300> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-warm-array-size-2 = <0x3c>;
+				song,cmd-warm-pack-num-2 = <0x6>;
+				song,cmd-warm-array-3 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc8010001> <0xfe01fc00> <0x1fefd> <0xd2000002> <0xf7f4e600> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-warm-array-size-3 = <0x3c>;
+				song,cmd-warm-pack-num-3 = <0x6>;
+				song,cmd-cold-array-num = <0x4>;
+				song,cmd-cold-array-1 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc8010001> <0xfffdbc00> <0x1fffc> <0xaf000002> <0xf5f1fc00> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-cold-array-size-1 = <0x3c>;
+				song,cmd-cold-pack-num-1 = <0x6>;
+				song,cmd-cold-array-2 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc80100fe> <0xfdf99900> <0xfefcfb> <0xc80000ff> <0xf4ebfc00> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-cold-array-size-2 = <0x3c>;
+				song,cmd-cold-pack-num-2 = <0x6>;
+				song,cmd-cold-array-3 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc8010001> <0xfefd9b00> <0x1fefc> <0x9c000002> <0xf5f1fc00> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-cold-array-size-3 = <0x3c>;
+				song,cmd-cold-pack-num-3 = <0x6>;
+				song,cmd-cold-array-4 = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc8010001> <0xfefd8c00> <0x1fefc> <0x93000002> <0xf5f1fc00> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-cold-array-size-4 = <0x3c>;
+				song,cmd-cold-pack-num-4 = <0x6>;
+				song,cmd-default-array = <3c 02 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 04 29 02 00 c8 11 01 01 04 29 02 00 ca 1c 01 01 04 29 02 00 b0 03>;
+				song,cmd-default-array-size = <0x2a>;
+				song,cmd-default-pack-num = <0x6>;
+				song,cmd-eye1-array = <3c 02 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 34 29 32 00 c8 01 00 f8 07 fb d7 f1 00 f8 01 f7 fc f1 00 f6 01 f2 c0 02 00 f9 05 01 59 00 f8 01 f9 b1 00 f7 fe ed fc 00 f9 06 fc ed 00 f8 01 f7 fc 00 f7 01 f6 82 01 01 04 29 02 00 ca 1c 01 01 04 29 02 00 b0 03>;
+				song,cmd-eye1-array-size = <0x5a>;
+				song,cmd-eye1-pack-num = <0x6>;
+				song,cmd-eye2-array = <3c 02 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 34 29 32 00 c8 01 00 f8 07 fb d6 f1 00 f8 01 f7 fc f1 00 f7 01 f6 8a 02 00 f9 05 01 59 00 f8 01 f9 b1 00 f7 fe ed fc 00 f9 06 fc ed 00 f8 01 f7 fc 00 f7 01 f6 82 01 01 04 29 02 00 ca 1c 01 01 04 29 02 00 b0 03>;
+				song,cmd-eye2-array-size = <0x5a>;
+				song,cmd-eye2-pack-num = <0x6>;
+				song,cmd-eye3-array = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc80100f4> <0x8fbd5f3> <0xf504f7> <0xfcf100fb> <0x1fc5112> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-eye3-array-size = <0x3c>;
+				song,cmd-eye3-pack-num = <0x6>;
+				song,cmd-eye4-array = <0x3c020101> <0x4290200> <0xb0040100> <0x4390200> <0x84000101> <0x16291400> <0xc80100f4> <0x8fbd5f3> <0xf504f7> <0xfcf100fc> <0x1fe1d12> <0x1010429> <0x200ca1c> <0x1010429> <0x200b003>;
+				song,cmd-eye4-array-size = <0x3c>;
+				song,cmd-eye4-pack-num = <0x6>;
+				song,cmd-eye5-array = <3c 02 01 01 04 29 02 00 55 80 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 16 29 14 00 c8 01 00 f4 08 fb d5 f3 00 f5 04 f7 fc f1 00 fd ff 02 00 22 01 01 2e 29 2c 00 ca 1d fc fc e4 00 00 fa 00 00 fa 00 00 fa 00 00 fa 00 00 fa 00 00 fa 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 01 04 29 02 00 b0 03>;
+				song,cmd-eye5-array-size = <0x6e>;
+				song,cmd-eye5-pack-num = <0x7>;
+				song,cmd-eye6-array = <3c 02 01 01 04 29 02 00 55 80 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 16 29 14 00 c8 01 00 f4 08 fb db f2 00 f6 04 f7 fc f3 00 fd ff 02 00 22 01 01 2e 29 2c 00 ca 1d fc fc b0 00 00 ed 00 00 ed 00 00 ed 00 00 ed 00 00 ed 00 00 ed 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 01 04 29 02 00 b0 03>;
+				song,cmd-eye6-array-size = <0x6e>;
+				song,cmd-eye6-pack-num = <0x7>;
+				song,cmd-eye7-array = <3c 02 01 01 04 29 02 00 55 80 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 16 29 14 00 c8 01 00 f4 08 fc df f2 00 f6 04 f7 fc f1 00 fd ff 02 00 12 01 01 2e 29 2c 00 ca 1d fc fc 7c 00 00 e0 00 00 e0 00 00 e0 00 00 e0 00 00 e0 00 00 e0 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 01 04 29 02 00 b0 03>;
+				song,cmd-eye7-array-size = <0x6e>;
+				song,cmd-eye7-pack-num = <0x7>;
+				song,cmd-eye8-array = <3c 02 01 01 04 29 02 00 55 80 01 01 04 29 02 00 b0 04 01 00 04 39 02 00 84 00 01 01 16 29 14 00 c8 01 00 f4 07 fc e3 f3 00 f6 04 f7 fc f2 00 fd ff 02 00 12 01 01 2e 29 2c 00 ca 1d fc fc 48 00 00 d3 00 00 d3 00 00 d3 00 00 d3 00 00 d3 00 00 d3 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 01 04 29 02 00 b0 03>;
+				song,cmd-eye8-array-size = <0x6e>;
+				song,cmd-eye8-pack-num = <0x7>;
+			};
+		};
+		/ {
+			compatible = <61 72 6d 2c 67 69 63 2d 76 33 00>;
+			#interrupt-cells = <0x3>;
+			interrupt-controller = ;
+			interrupt-parent = <0x5>;
+			reg = <0xff400000> <0x10000> <0xff600000> <0x200000>;
+			interrupts = <0x1> <0x9> <0xf04>;
+			linux,phandle = <0x5>;
+			phandle = <0x5>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 67 70 69 6f 00>;
+			reg = <0xf900c000> <0x400>;
+			clock-names = <67 70 69 6f 5f 70 63 6c 6b 00 67 70 69 6f 5f 63 6c 6b 00>;
+			clocks = <0x2> <0x19> <0x2> <0x6>;
+			#gpio-cells = <0x2>;
+			gpio-controller = ;
+			interrupts = <0x0> <0x37> <0x4>;
+			interrupt-controller = ;
+			#interrupt-cells = <0x2>;
+			ngpio = <0x100>;
+			base = <0x0>;
+			pclk-gpio-array = <0x9c>;
+			linux,phandle = <0xc>;
+			phandle = <0xc>;
+		};
+		/ {
+			compatible = <6f 70 65 72 61 74 69 6e 67 2d 70 6f 69 6e 74 73 2d 76 32 00 6f 70 65 72 61 74 69 6e 67 2d 70 6f 69 6e 74 73 2d 76 32 2d 6d 61 6c 69 00>;
+			linux,phandle = <0x14>;
+			phandle = <0x14>;
+			/ {
+				opp-hz = <0x0> <0xbebc200>;
+				opp-microvolt = <0x86470>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x500>;
+			};
+			/ {
+				opp-hz = <0x0> <0x1298be00>;
+				opp-microvolt = <0x8d9a0>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x500>;
+			};
+			/ {
+				opp-hz = <0x0> <0x17d78400>;
+				opp-microvolt = <0x927c0>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x300>;
+			};
+			/ {
+				opp-hz = <0x0> <0x1dd50620>;
+				opp-microvolt = <0x9b078>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x300>;
+			};
+			/ {
+				opp-hz = <0x0> <0x25317c00>;
+				opp-microvolt = <0xaae60>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x300>;
+			};
+			/ {
+				opp-hz = <0x0> <0x29bf8000>;
+				opp-microvolt = <0xb5e28>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x300>;
+			};
+			/ {
+				opp-hz = <0x0> <0x2faf0800>;
+				opp-microvolt = <0xc8320>;
+				opp-ema-reg = <0x240>;
+				opp-ema-mask = <0x700>;
+				opp-ema-val = <0x300>;
+			};
+		};
+		/ {
+			compatible = <61 72 6d 2c 6d 61 6c 69 74 36 78 78 00 61 72 6d 2c 6d 61 6c 69 00>;
+			reg = <0xfa100000> <0x4000>;
+			interrupts = <0x0> <0x3> <0x4> <0x0> <0x4> <0x4> <0x0> <0x5> <0x4>;
+			interrupt-names = <0x4a4f4200> <0x4d4d5500> <0x47505500>;
+			clocks = <0x6> <0x65>;
+			clock-names = <63 6c 6b 5f 6d 61 6c 69 00>;
+			mali-supply = <0x12>;
+			resets = <0x13> <0x12>;
+			reset-names = <67 70 75 2d 72 65 73 65 74 00>;
+			mailbox-syscon = <0x7>;
+			operating-points-0-v2 = <0x14>;
+			snoop_enable_smc = <0x8200ff04>;
+			snoop_disable_smc = <0x8200ff05>;
+			system-coherency = <0x1>;
+			override-value = <0x1388>;
+			use-internal-reset = ;
+			io-channels = <0x15> <0x6> <0x15> <0x7> <0x15> <0x8>;
+			io-channel-names = <67 70 75 5f 75 6c 76 74 00 67 70 75 5f 6c 76 74 00 67 70 75 5f 73 76 74 00>;
+			cooling-min-state = <0x0>;
+			cooling-max-state = <0x6>;
+			#cooling-cells = <0x2>;
+			linux,phandle = <0x95>;
+			phandle = <0x95>;
+			/ {
+				compatible = "arm,mali-simple-power-model";
+				static-coefficient = <0x12a2a9>;
+				dynamic-coefficient = <0x1ab4>;
+				ts = <0x7252> <0xa9e> <0xfffffff8> <0x1>;
+				thermal-zone = "thermal-gpu";
+			};
+		};
+		/ {
+			compatible = "snps,designware-i2c";
+			reg = <0xf9006000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x55> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x3f> <0x2> <0x1e>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x16>;
+			pinctrl-1 = <0x17>;
+			recover-scl = <0xc> <0xd5> <0x0>;
+			recover-sda = <0xc> <0xd6> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+			/ {
+				compatible = <63 69 72 72 75 73 2c 63 73 34 33 31 33 30 00>;
+				reg = <0x30>;
+				reset-gpios = <0xc> <0x3a> <0x0>;
+				interrupt-parent = <0xc>;
+				interrupts = <0x3e> <0x2>;
+				cirrus,sclk-invert = <0x1>;
+				cirrus,jack-disable = ;
+				cirrus,load-measure = ;
+				cirrus,dc-threshold = <0x32> <0x78>;
+				cirrus,xtal-ibias = <0x2>;
+				VA-supply = <0x18>;
+				VP-supply = <0x18>;
+				VL-supply = <0x18>;
+				VCP-supply = <0x18>;
+				VD-supply = <0x18>;
+				#sound-dai-cells = <0x1>;
+				linux,phandle = <0xa3>;
+				phandle = <0xa3>;
+			};
+			/ {
+				compatible = <72 65 61 6c 74 65 6b 2c 72 74 35 36 36 35 00>;
+				reg = <0x1b>;
+				realtek,in1-differential = ;
+				realtek,in2-differential = ;
+				realtek,in3-differential = ;
+				realtek,in4-differential = ;
+				interrupt-parent = <0xc>;
+				interrupts = <0x6e> <0x3>;
+				realtek,ldo1-en-gpios = <0xc> <0x6d> <0x0>;
+				realtek,jack-det-status = <0x0>;
+				realtek,jd-src = <0x1>;
+				realtek,jack-plugin-delay = <0x5dc>;
+				MICVDD-supply = <0x19>;
+				AVDD-supply = <0x18>;
+				VBAT-supply = <0x18>;
+				#sound-dai-cells = <0x1>;
+				linux,phandle = <0xa0>;
+				phandle = <0xa0>;
+			};
+			/ {
+				compatible = "nxp,tfa98xx";
+				reg = <0x34>;
+				reset-gpio = <0xc> <0xd9> <0x0>;
+				irq-gpio = <0xc> <0xda> <0x0>;
+				#sound-dai-cells = <0x0>;
+				linux,phandle = <0xa8>;
+				phandle = <0xa8>;
+			};
+			/ {
+				compatible = "nxp,tfa98xx";
+				reg = <0x35>;
+				reset-gpio = <0xc> <0xd9> <0x0>;
+				irq-gpio = <0xc> <0x6f> <0x0>;
+				#sound-dai-cells = <0x0>;
+				linux,phandle = <0x9b>;
+				phandle = <0x9b>;
+			};
+		};
+		/ {
+			compatible = "snps,designware-i2c";
+			reg = <0xf9011000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x56> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x40> <0x2> <0x1f>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x1a>;
+			pinctrl-1 = <0x1b>;
+			recover-scl = <0xc> <0xcf> <0x0>;
+			recover-sda = <0xc> <0xd0> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 73 70 6d 32 30 30 00>;
+				reg = <0x35>;
+				clock-names = <6d 63 6c 6b 00>;
+				clocks = <0x6> <0x6f>;
+				assigned-clocks = <0x6> <0x6f>;
+				assigned-clock-rates = <0x18cba80>;
+				interrupt-parent = <0xc>;
+				interrupts = <0x63> <0x4>;
+				interrupt-controller = ;
+				#interrupt-cells = <0x2>;
+				linux,phandle = <0x1c>;
+				phandle = <0x1c>;
+				/ {
+					compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 61 64 63 00>;
+					interrupts = <0xb> <0x4>;
+					#io-channel-cells = <0x1>;
+					/ {
+						channel = <0x0>;
+						function = <0x1>;
+						scale = <0x4>;
+					};
+				};
+				/ {
+					compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 65 78 74 63 6f 6e 00>;
+					interrupt-parent = <0x1c>;
+					interrupts = <0x8> <0x4> <0x7> <0x4>;
+					interrupt-names = <75 73 62 69 6e 00 75 73 62 6f 75 74 00>;
+					linux,phandle = <0x6e>;
+					phandle = <0x6e>;
+				};
+				/ {
+					compatible = "pinecone,song-pmic-leds";
+					/ {
+						id = <0x0>;
+						label = "red";
+						pattern-id = <0x0>;
+						pattern-tdelay = <0x0>;
+						pattern-tstep = <0x2>;
+					};
+					/ {
+						id = <0x1>;
+						label = <67 72 65 65 6e 00>;
+						pattern-id = <0x1>;
+						pattern-tdelay = <0x0>;
+						pattern-tstep = <0x2>;
+					};
+					/ {
+						id = <0x2>;
+						label = <62 6c 75 65 00>;
+						pattern-id = <0x2>;
+						pattern-tdelay = <0x0>;
+						pattern-tstep = <0x2>;
+					};
+					/ {
+						id = <0x3>;
+						label = <62 75 74 74 6f 6e 2d 62 61 63 6b 6c 69 67 68 74 31 00>;
+					};
+					/ {
+						id = <0x4>;
+						label = <62 75 74 74 6f 6e 2d 62 61 63 6b 6c 69 67 68 74 32 00>;
+					};
+				};
+				/ {
+					compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 70 6f 77 65 72 6f 6e 00>;
+					interrupts = <0x9> <0x4> <0xa> <0x4>;
+					interrupt-names = <70 77 72 6b 65 79 2d 70 72 65 73 73 65 64 00 70 77 72 6b 65 79 2d 72 65 6c 65 61 73 65 64 00>;
+					linux,code = <0x74>;
+				};
+				/ {
+					compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 72 65 67 75 6c 61 74 6f 72 00>;
+					/ {
+						regulator-min-microvolt = <0x6ddd0>;
+						regulator-max-microvolt = <0x15ef3c>;
+						regulator-always-on = ;
+						linux,phandle = <0x3f>;
+						phandle = <0x3f>;
+					};
+					/ {
+						regulator-min-microvolt = <0x6ddd0>;
+						regulator-max-microvolt = <0x15ef3c>;
+						regulator-always-on = ;
+					};
+					/ {
+						regulator-min-microvolt = <0x6ddd0>;
+						regulator-max-microvolt = <0x15ef3c>;
+						regulator-ramp-delay = <0x24a2>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x77>;
+						phandle = <0x77>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x2500a8>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x2500a8>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x6a>;
+						phandle = <0x6a>;
+					};
+					/ {
+						regulator-min-microvolt = <0x9eb10>;
+						regulator-max-microvolt = <0x1d5f88>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x45>;
+						phandle = <0x45>;
+					};
+					/ {
+						regulator-min-microvolt = <0x7a120>;
+						regulator-max-microvolt = <0x36ee80>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x46>;
+						phandle = <0x46>;
+					};
+					/ {
+						regulator-min-microvolt = <0x9eb10>;
+						regulator-max-microvolt = <0x1d5f88>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x86470>;
+						regulator-max-microvolt = <0x86470>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x5d>;
+						phandle = <0x5d>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x0>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x25>;
+						phandle = <0x25>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x91>;
+						phandle = <0x91>;
+					};
+					/ {
+						regulator-min-microvolt = <0x927c0>;
+						regulator-max-microvolt = <0x12b128>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x43>;
+						phandle = <0x43>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x44>;
+						phandle = <0x44>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x8d>;
+						phandle = <0x8d>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x11>;
+						phandle = <0x11>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0xcf850>;
+						regulator-max-microvolt = <0x186a00>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x92>;
+						phandle = <0x92>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x8a>;
+						phandle = <0x8a>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x18>;
+						phandle = <0x18>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x68>;
+						phandle = <0x68>;
+					};
+					/ {
+						regulator-min-microvolt = <0x927c0>;
+						regulator-max-microvolt = <0x12b128>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0xcf850>;
+						regulator-max-microvolt = <0x186a00>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x69>;
+						phandle = <0x69>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x39>;
+						phandle = <0x39>;
+					};
+					/ {
+						regulator-min-microvolt = <0x927c0>;
+						regulator-max-microvolt = <0x12b128>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x927c0>;
+						regulator-max-microvolt = <0x12b128>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0xe>;
+						phandle = <0xe>;
+					};
+					/ {
+						regulator-min-microvolt = <0xcf850>;
+						regulator-max-microvolt = <0x186a00>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x927c0>;
+						regulator-max-microvolt = <0x12b128>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x6c>;
+						phandle = <0x6c>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x19>;
+						phandle = <0x19>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x3a>;
+						phandle = <0x3a>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x41>;
+						phandle = <0x41>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x42>;
+						phandle = <0x42>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x6b>;
+						phandle = <0x6b>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						regulator-always-on = ;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x26>;
+						phandle = <0x26>;
+					};
+					/ {
+						regulator-min-microvolt = <0xcf850>;
+						regulator-max-microvolt = <0x186a00>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x8e>;
+						phandle = <0x8e>;
+					};
+					/ {
+						regulator-min-microvolt = <0x118c30>;
+						regulator-max-microvolt = <0x1cfde0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x8f>;
+						phandle = <0x8f>;
+					};
+					/ {
+						regulator-min-microvolt = <0x1ab3f0>;
+						regulator-max-microvolt = <0x325aa0>;
+						song,sleep-mode = <0x1>;
+						linux,phandle = <0x90>;
+						phandle = <0x90>;
+					};
+				};
+				/ {
+					compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 72 74 63 00>;
+					id = <0x0>;
+					base = <0x160>;
+					interrupts = <0x5> <0x4>;
+				};
+				/ {
+					compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 6d 69 63 2d 72 74 63 00>;
+					id = <0x1>;
+					base = <0x160>;
+					interrupts = <0x4> <0x4>;
+				};
+			};
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = "snps,designware-i2c";
+			reg = <0xf9012000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x57> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x41> <0x2> <0x20>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x1d>;
+			pinctrl-1 = <0x1e>;
+			recover-scl = <0xc> <0xa7> <0x0>;
+			recover-sda = <0xc> <0xa8> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+		};
+		/ {
+			compatible = "snps,designware-i2c";
+			reg = <0xf9013000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x58> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x42> <0x2> <0x21>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x1f>;
+			pinctrl-1 = <0x20>;
+			recover-scl = <0xc> <0x76> <0x0>;
+			recover-sda = <0xc> <0x77> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+		};
+		/ {
+			compatible = "snps,designware-i2c";
+			reg = <0xf9014000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x59> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x43> <0x2> <0x22>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x21>;
+			pinctrl-1 = <0x22>;
+			recover-scl = <0xc> <0x78> <0x0>;
+			recover-sda = <0xc> <0x79> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+			/ {
+				compatible = <73 79 6e 61 70 74 69 63 73 2c 64 73 78 2d 69 32 63 00>;
+				reg = <0x20>;
+				pinctrl-names = <64 65 66 61 75 6c 74 00 70 6d 78 5f 74 73 5f 61 63 74 69 76 65 00 70 6d 78 5f 74 73 5f 73 75 73 70 65 6e 64 00>;
+				pinctrl-0 = <0x23>;
+				pinctrl-1 = <0x23>;
+				pinctrl-2 = <0x24>;
+				vdd-supply = <0x25>;
+				avdd-supply = <0x26>;
+				synaptics,pwr-reg-name = "vdd";
+				synaptics,bus-reg-name = <61 76 64 64 00>;
+				synaptics,ub-i2c-addr = <0x20>;
+				synaptics,mdss-dsi-reset = <0xc> <0x9a> <0x0>;
+				synaptics,reset-gpio = <0xc> <0xa5> <0x0>;
+				synaptics,irq-gpio = <0xc> <0xa6> <0x2008>;
+				synaptics,reset-gpio-name = <64 73 78 5f 72 65 73 65 74 00>;
+				synaptics,irq-gpio-name = "dsx_irq";
+				synaptics,irq-on-state = <0x0>;
+				synaptics,irq-flags = <0x2008>;
+				synaptics,power-delay-ms = <0x5>;
+				synaptics,reset-delay-ms = <0x19>;
+				synaptics,reset-active-ms = <0x5>;
+				synaptics,power-on-state = <0x1>;
+				synaptics,reset-on-state = <0x0>;
+				synaptics,mdss-reset-state = <0x1>;
+				synaptics,cap-button-codes = <0x9e> <0x8b> <0x66>;
+				synaptics,guest-serialization-as-lockdown = ;
+				synaptics,grip-x-pixel = <0xc>;
+				synaptics,grip-y-ratio = <0x4>;
+				synaptics,tp-id-byte = <00>;
+				synaptics,config-array-size = <0x1>;
+				/ {
+					synaptics,tp-id = <31>;
+					synaptics,fw-name = "synaptics_jdi_incell.fw";
+					synaptics,cap-full-raw-name = "synaptics_jdi_incell_cfr.fw";
+				};
+			};
+		};
+		/ {
+			compatible = "snps,designware-i2c";
+			reg = <0xf9015000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x5a> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x44> <0x2> <0x23>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x27>;
+			pinctrl-1 = <0x28>;
+			recover-scl = <0xc> <0x7a> <0x0>;
+			recover-sda = <0xc> <0x7b> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+			/ {
+				compatible = "ti,bq25890h";
+				reg = <0x6a>;
+				interrupt-parent = <0xc>;
+				interrupts = <0xd2> <0x2> <0x0>;
+				ti,bq2589x,ext-ce-pin = <0xc> <0xc8> <0x1>;
+				ti,bq2589x,ext-otg-drv = <0xc> <0x65> <0x0>;
+				ti,bq2589x,ext-usb-switch = <0xc> <0xce> <0x1>;
+				ti,bq2589x,vbus-volt-high-level = <0x21fc>;
+				ti,bq2589x,vbus-volt-low-level = <0x1130>;
+				ti,bq2589x,vbat-min-volt-to-tuneup = <0xbb8>;
+				ti,bq2589x,ir-comp-resister-ohm = <0x0>;
+				ti,bq2589x,ir-comp-voltage-millivolt = <0x0>;
+				ti,bq2589x,use-absolute-vindpm = ;
+				ti,bq2589x,enable-termination = ;
+				ti,bq2589x,master = ;
+				pinecone,term-current = <0x80>;
+				pinecone,vbat-ovp-threshold = <0x114e>;
+				pinecone,max-charge-voltage = <0x1130>;
+				pinecone,max-charge-voltage-offset = <0x14>;
+				pinecone,fast-top-mv-min = <0x10cc>;
+				pinecone,fast-top-mv-max = <0x10fe>;
+				pinecone,fast-top-ma = <0x800>;
+				pinecone,cool-bat-decidegc = <0x96>;
+				pinecone,cool-bat-mv = <0x1130>;
+				pinecone,cool-bat-ma = <0x208>;
+				pinecone,warm-bat-decidegc = <0x1c2>;
+				pinecone,warm-bat-mv = <0x1004>;
+				pinecone,warm-bat-ma = <0x514>;
+				pinecone,ibat-init-ma = <0xbc0>;
+				pinecone,ibatmax-ma = <0xbc0>;
+				pinecone,terminal-mom = <0x64>;
+				pinecone,connected-mom = <0x32>;
+				pinecone,boost-limit = <0x1f4>;
+				pinecone,thermal-mitigation-bat = <0x177> <0x800> <0x17c> <0x6c0> <0x181> <0x5c0> <0x186> <0x4c0> <0x18b> <0x3c0> <0x190> <0x200> <0x195> <0x200>;
+				pinecone,thermal-mitigation-vbus = <0x1a4> <0x9c4> <0x1ae> <0x3e8> <0x1b3> <0x12c>;
+				/ {
+					regulator-min-microamp = <0x0>;
+					regulator-max-microamp = <0x1e8480>;
+				};
+				/ {
+					regulator-min-microvolt = <0x0>;
+					regulator-max-microvolt = <0x4c4b40>;
+				};
+			};
+			/ {
+				compatible = <74 69 2c 62 71 32 37 34 78 78 00>;
+				reg = <0x55>;
+				interrupt-parent = <0xc>;
+				interrupts = <0x4b> <0x8>;
+			};
+			/ {
+				compatible = <74 69 2c 6c 6d 33 36 32 37 34 00>;
+				reg = <0x11>;
+				enable-gpios = <0xc> <0xcb> <0x0>;
+				/ {
+					compatible = "ti,lm363x-regulator";
+					display-bias-mode = "default";
+					ti,lcm-en1-gpios = <0xc> <0x8c> <0x0>;
+					ti,lcm-en2-gpios = <0xc> <0x8d> <0x0>;
+					/ {
+						regulator-name = <76 62 6f 6f 73 74 00>;
+						regulator-min-microvolt = <0x3d0900>;
+						regulator-max-microvolt = <0x6d19b0>;
+						regulator-always-on = ;
+					};
+					/ {
+						regulator-name = <6c 64 6f 5f 76 70 6f 73 00>;
+						regulator-min-microvolt = <0x3d0900>;
+						regulator-max-microvolt = <0x632ea0>;
+						linux,phandle = <0xf>;
+						phandle = <0xf>;
+					};
+					/ {
+						regulator-name = <6c 64 6f 5f 76 6e 65 67 00>;
+						regulator-min-microvolt = <0x3d0900>;
+						regulator-max-microvolt = <0x632ea0>;
+						linux,phandle = <0x10>;
+						phandle = <0x10>;
+					};
+				};
+				/ {
+					compatible = <74 69 2c 6c 6d 33 36 32 37 34 2d 62 61 63 6b 6c 69 67 68 74 00>;
+					/ {
+						default-brightness-level = <0x400>;
+						led-sources = <0x0> <0x1>;
+					};
+				};
+			};
+			/ {
+				compatible = <73 6f 6e 67 2c 73 70 6d 32 30 31 00 74 69 2c 6c 70 38 37 35 39 00>;
+				reg = <0x40>;
+				interrupt-parent = <0xc>;
+				interrupts = <0xf3> <0x8>;
+				spm201-reg = <0x40>;
+				lp8759-reg = <0x5a>;
+				wrst-debounce = <0x1>;
+				/ {
+					compatible = <73 6f 6e 67 2c 73 70 6d 32 30 31 2d 72 65 67 75 6c 61 74 6f 72 00 74 69 2c 6c 70 38 37 35 39 2d 72 65 67 75 6c 61 74 6f 72 00>;
+					/ {
+						regulator-min-microvolt = <0x6ddd0>;
+						regulator-max-microvolt = <0x12fa66>;
+						regulator-always-on = ;
+						linux,phandle = <0x4>;
+						phandle = <0x4>;
+					};
+					/ {
+						regulator-min-microvolt = <0x6ddd0>;
+						regulator-max-microvolt = <0x12fa66>;
+						regulator-always-on = ;
+						linux,phandle = <0x73>;
+						phandle = <0x73>;
+					};
+					/ {
+						regulator-min-microvolt = <0x6ddd0>;
+						regulator-max-microvolt = <0x12fa66>;
+						regulator-always-on = ;
+						linux,phandle = <0x7b>;
+						phandle = <0x7b>;
+					};
+				};
+			};
+		};
+		/ {
+			compatible = "snps,designware-i2c";
+			reg = <0xf9211000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x67> <0x4>;
+			clock-names = <69 32 63 5f 6d 63 6c 6b 00 69 32 63 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x3e> <0x2> <0x16>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x7265636f> <0x76657200>;
+			pinctrl-0 = <0x29>;
+			pinctrl-1 = <0x2a>;
+			recover-scl = <0xc> <0x58> <0x0>;
+			recover-sda = <0xc> <0x59> <0x0>;
+			i2c-sda-hold-time-ns = <0x1f4>;
+			i2c-fs-spklen = <0x1>;
+			/ {
+				compatible = <75 73 62 2c 74 63 70 63 69 00>;
+				reg = <0x36>;
+				init-regs = <0x9d> <0x20> <0x20> <0x9f> <0xff> <0x64>;
+				type = "drp";
+				default-role = <73 69 6e 6b 00>;
+				pinctrl-names = <75 73 62 5f 70 6f 73 69 74 69 76 65 00 75 73 62 5f 6e 65 67 61 74 69 76 65 00>;
+				pinctrl-0 = <0x2b>;
+				pinctrl-1 = <0x2c>;
+				src-pdo = <0x2601905a>;
+				snk-pdo = <0x36019032>;
+				max-snk-mv = <0x2328>;
+				max-snk-ma = <0x7d0>;
+				max-snk-mw = <0x4650>;
+				operating-snk-mw = <0x1f4>;
+				interrupt-parent = <0xc>;
+				interrupts = <0xdf> <0x8>;
+			};
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 32 73 00>;
+			reg = <0xf8100000> <0x34>;
+			clocks = <0x2> <0x32> <0x2> <0x4f>;
+			clock-names = <69 32 73 5f 70 63 6c 6b 00 69 32 73 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x1> <0x2d> <0x9>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x2e>;
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0x9f>;
+			phandle = <0x9f>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 32 73 00>;
+			reg = <0xf8101000> <0x34>;
+			clocks = <0x2> <0x33> <0x2> <0x50>;
+			clock-names = <69 32 73 5f 70 63 6c 6b 00 69 32 73 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x2> <0x2d> <0xa>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x2f>;
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0xa2>;
+			phandle = <0xa2>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 32 73 00>;
+			reg = <0xf8102000> <0x34>;
+			clocks = <0x2> <0x34> <0x2> <0x51>;
+			clock-names = <69 32 73 5f 70 63 6c 6b 00 69 32 73 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x3> <0x2d> <0xb>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x30>;
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0xa5>;
+			phandle = <0xa5>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 32 73 00>;
+			reg = <0xf8103000> <0x34>;
+			clocks = <0x2> <0x35> <0x2> <0x52>;
+			clock-names = <69 32 73 5f 70 63 6c 6b 00 69 32 73 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x4> <0x2d> <0xc>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x31>;
+			#sound-dai-cells = <0x0>;
+			status = <64 69 73 61 62 6c 65 64 00>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 32 73 00>;
+			reg = <0xf8104000> <0x34>;
+			clocks = <0x2> <0x36> <0x2> <0x53>;
+			clock-names = <69 32 73 5f 70 63 6c 6b 00 69 32 73 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x5> <0x2d> <0xd>;
+			dma-names = <74 78 00 72 78 00>;
+			#sound-dai-cells = <0x0>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x32>;
+			linux,phandle = <0xa7>;
+			phandle = <0xa7>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 72 00>;
+			reg = <0xf9017000> <0x10>;
+			clocks = <0x2> <0x27> <0x2> <0x5d>;
+			clock-names = <0x69725f70> <0x636c6b00> <0x69725f6d> <0x636c6b00>;
+			dmas = <0x33> <0x7>;
+			dma-names = <74 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x34>;
+		};
+		/ {
+			compatible = <73 6f 6e 67 2c 62 61 6e 6b 73 2d 69 73 70 00>;
+			reg = <0xfa300000> <0xe0000>;
+			interrupts = <0x0> <0x22> <0x4>;
+			vdd-supply = <0x35>;
+			clocks = <0x6> <0x4b> <0x6> <0x48> <0x6> <0x47> <0x6> <0x4a> <0x6> <0x46> <0x6> <0x49> <0x6> <0x44> <0x6> <0x45>;
+			clock-names = <73 63 6c 6b 00 61 78 69 2d 63 6c 6b 00 61 68 62 2d 63 6c 6b 00 6d 63 75 2d 63 6c 6b 00 63 70 68 79 2d 63 66 67 2d 63 6c 6b 00 63 74 6c 2d 63 6c 6b 00 63 74 72 6c 2d 62 75 73 2d 63 6c 6b 00 64 64 72 2d 62 75 73 2d 63 6c 6b 00>;
+			#stream-id-cells = <0x1d>;
+			linux,phandle = <0x54>;
+			phandle = <0x54>;
+		};
+		/ {
+			compatible = "song,mipi-csi-banks";
+			csi_type = <0x0>;
+			csi_id = <0x0>;
+		};
+		/ {
+			compatible = "song,mipi-csi-banks";
+			csi_type = <0x0>;
+			csi_id = <0x1>;
+		};
+		/ {
+			compatible = "song,mipi-csi-banks";
+			csi_type = <0x0>;
+			csi_id = <0x2>;
+		};
+		/ {
+			compatible = <73 6f 6e 67 2c 6d 69 70 69 2d 64 70 68 79 2d 62 61 6e 6b 73 00>;
+			reg = <0xfa3e0000> <0x1000>;
+			dphyvdd-supply = <0x11>;
+			dphyvph-supply = <0xe>;
+		};
+		/ {
+			compatible = <73 79 73 63 6f 6e 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+			reg = <0xf9000000> <0x4c0>;
+			linux,phandle = <0x7>;
+			phandle = <0x7>;
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 6d 61 69 6c 62 6f 78 2d 61 70 00>;
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+				interrupts = <0x0> <0x62> <0x4>;
+				#mbox-cells = <0x1>;
+				linux,phandle = <0x49>;
+				phandle = <0x49>;
+			};
+			/ {
+				compatible = "pinecone,song-mailbox-audio";
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+				#mbox-cells = <0x1>;
+				linux,phandle = <0x62>;
+				phandle = <0x62>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 6d 61 69 6c 62 6f 78 2d 63 70 00>;
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+				#mbox-cells = <0x1>;
+				linux,phandle = <0x48>;
+				phandle = <0x48>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 6d 61 69 6c 62 6f 78 2d 72 70 6d 00>;
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+				#mbox-cells = <0x1>;
+				linux,phandle = <0x5a>;
+				phandle = <0x5a>;
+			};
+			/ {
+				compatible = "pinecone,song-mailbox-rxsen";
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+				interrupts = <0x0> <0x26> <0x4>;
+				#mbox-cells = <0x1>;
+				linux,phandle = <0x60>;
+				phandle = <0x60>;
+			};
+			/ {
+				compatible = "pinecone,song-mailbox-txsen";
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+				#mbox-cells = <0x1>;
+				linux,phandle = <0x5f>;
+				phandle = <0x5f>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 68 77 73 70 69 6e 6c 6f 63 6b 00>;
+				clock-names = "mailbox_clk";
+				clocks = <0x2> <0x7>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 70 64 2d 73 65 6e 73 6f 72 00>;
+				clocks = <0x2> <0xf> <0x2> <0x10> <0x2> <0x11>;
+				clock-names = <0x7064305f> <0x636c6b00> <0x7064315f> <0x636c6b00> <0x7064325f> <0x636c6b00>;
+				#io-channel-cells = <0x1>;
+				assigned-clocks = <0x2> <0xf>;
+				assigned-clock-rates = <0x632ea0>;
+				linux,phandle = <0x15>;
+				phandle = <0x15>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 73 65 6e 73 00>;
+				id = <0x0>;
+				clock-names = <6d 65 74 73 30 5f 63 6c 6b 00>;
+				clocks = <0x2> <0xb>;
+				interrupts = <0x0> <0x66> <0x4>;
+				#thermal-sensor-cells = <0x0>;
+				linux,phandle = <0x93>;
+				phandle = <0x93>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 73 65 6e 73 00>;
+				id = <0x1>;
+				clock-names = <6d 65 74 73 31 5f 63 6c 6b 00>;
+				clocks = <0x2> <0xc>;
+				interrupts = <0x0> <0x66> <0x4>;
+				#thermal-sensor-cells = <0x0>;
+				linux,phandle = <0x96>;
+				phandle = <0x96>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 73 65 6e 73 00>;
+				id = <0x2>;
+				clock-names = <6d 65 74 73 32 5f 63 6c 6b 00>;
+				clocks = <0x2> <0xd>;
+				interrupts = <0x0> <0x66> <0x4>;
+				#thermal-sensor-cells = <0x0>;
+				linux,phandle = <0x98>;
+				phandle = <0x98>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 73 65 6e 73 00>;
+				id = <0x3>;
+				clock-names = <6d 65 74 73 33 5f 63 6c 6b 00>;
+				clocks = <0x2> <0xe>;
+				interrupts = <0x0> <0x66> <0x4>;
+				#thermal-sensor-cells = <0x0>;
+				linux,phandle = <0x99>;
+				phandle = <0x99>;
+			};
+		};
+		/ {
+			status = <6f 6b 61 79 00>;
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 64 77 2d 6d 73 68 63 00>;
+			reg = <0xfa640000> <0x1000>;
+			reg-names = <63 6f 72 65 5f 6d 65 6d 00>;
+			interrupts = <0x0> <0x29> <0x4>;
+			clocks = <0x6> <0x17> <0x6> <0x66> <0x6> <0x8d> <0x6> <0x69>;
+			clock-names = <62 69 75 00 63 69 75 00 63 69 75 5f 64 72 69 76 65 00 63 69 75 5f 73 61 6d 70 6c 65 00>;
+			pinctrl-names = <0x64656661> <0x756c7400> <0x76646469> <0x6f5f7374> <0x6174655f> <0x33763300> <0x76646469> <0x6f5f7374> <0x6174655f> <0x31763800>;
+			pinctrl-0 = <0x36>;
+			pinctrl-1 = <0x37>;
+			pinctrl-2 = <0x38>;
+			resets = <0x13> <0x1b>;
+			reset-names = <68 6f 73 74 2d 72 65 73 65 74 00>;
+			vmmc-supply = <0x39>;
+			vqmmc-supply = <0x3a>;
+			num-slots = <0x1>;
+			supports-highspeed = ;
+			disable-wp = ;
+			fifo-depth = <0x100>;
+			num-drive-timing-phase = <0x8>;
+			num-sample-timing-phase = <0x10>;
+			pinecone,clk-rate-in-max = <0xbebc200>;
+			pinecone,clk-rate-out-max = <0xbebc200>;
+			pinecone,clk-read-delay = <0x4>;
+			pinecone,clk-write-delay = <0x4>;
+			pinecone,clk-debounce-time = <0x94c5f>;
+			pinecone,drive-state-num = <0x0>;
+			pinecone,ciu-div = <0x1>;
+			#mmc-cells = <0x1>;
+			no-mmc = ;
+			no-sdio = ;
+			bus-width = <0x4>;
+			max-frequency = <0xbebc200>;
+			clkgate-delay = <0xc8>;
+			keep-power-in-suspend = ;
+			sd-uhs-sdr12 = ;
+			sd-uhs-sdr25 = ;
+			sd-uhs-sdr50 = ;
+			sd-uhs-sdr104 = ;
+			cd-gpios = <0xc> <0x48> <0x1>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 64 77 2d 6d 73 68 63 00>;
+			reg = <0xfa630000> <0x1000> <0xfa8300a0> <0x18>;
+			reg-names = <0x636f7265> <0x5f6d656d> <0x64735f> <0x6d656d00>;
+			interrupts = <0x0> <0x2a> <0x4>;
+			clocks = <0x6> <0x18> <0x6> <0x67> <0x6> <0x8e> <0x6> <0x6a>;
+			clock-names = <62 69 75 00 63 69 75 00 63 69 75 5f 64 72 69 76 65 00 63 69 75 5f 73 61 6d 70 6c 65 00>;
+			resets = <0x13> <0x1c> <0x13> <0x1f>;
+			reset-names = <0x686f7374> <0x2d726573> <0x65740064> <0x732d7265> <0x73657400>;
+			pinctrl-names = <64 65 66 61 75 6c 74 00 63 6c 6b 5f 73 74 61 74 65 30 00 63 6c 6b 5f 73 74 61 74 65 31 00 63 6c 6b 5f 73 74 61 74 65 32 00>;
+			pinctrl-0 = <0x3b>;
+			pinctrl-1 = <0x3c>;
+			pinctrl-2 = <0x3d>;
+			pinctrl-3 = <0x3e>;
+			vddmain-supply = <0x3f>;
+			vddmain-volt-min = <0xc3500>;
+			vddmain-volt-max = <0xcf850>;
+			num-slots = <0x1>;
+			supports-highspeed = ;
+			broken-cd = ;
+			disable-wp = ;
+			fifo-depth = <0x100>;
+			num-drive-timing-phase = <0x8>;
+			num-sample-timing-phase = <0x10>;
+			pinecone,clk-rate-in-max = <0xbebc200>;
+			pinecone,clk-rate-out-max = <0xbebc200>;
+			pinecone,clk-read-delay = <0x4>;
+			pinecone,clk-write-delay = <0x2>;
+			pinecone,clk-write-delay-400k = <0x7>;
+			pinecone,clk-debounce-time = <0x94c5f>;
+			pinecone,drive-state-num = <0x3>;
+			pinecone,default-hs200-phase = <0x2>;
+			pinecone,ciu-div = <0x1>;
+			no-sd = ;
+			no-sdio = ;
+			bus-width = <0x8>;
+			max-frequency = <0xbebc200>;
+			clkgate-delay = <0xc8>;
+			non-removable = ;
+			cap-mmc-highspeed = ;
+			keep-power-in-suspend = ;
+			sd-uhs-sdr12 = ;
+			sd-uhs-sdr25 = ;
+			sd-uhs-sdr50 = ;
+			mmc-hs200-1_8v = ;
+			mmc-hs400-1_8v = ;
+		};
+		/ {
+			status = <6f 6b 61 79 00>;
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 64 77 2d 6d 73 68 63 00>;
+			reg = <0xfa650000> <0x1000>;
+			reg-names = <63 6f 72 65 5f 6d 65 6d 00>;
+			interrupts = <0x0> <0x2c> <0x4>;
+			clocks = <0x6> <0x19> <0x6> <0x68> <0x6> <0x8f> <0x6> <0x6b>;
+			clock-names = <62 69 75 00 63 69 75 00 63 69 75 5f 64 72 69 76 65 00 63 69 75 5f 73 61 6d 70 6c 65 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x40>;
+			resets = <0x13> <0x1d>;
+			reset-names = <68 6f 73 74 2d 72 65 73 65 74 00>;
+			num-slots = <0x1>;
+			supports-highspeed = ;
+			broken-cd = ;
+			disable-wp = ;
+			fifo-depth = <0x80>;
+			num-drive-timing-phase = <0x8>;
+			num-sample-timing-phase = <0x10>;
+			pinecone,clk-rate-in-max = <0xbebc200>;
+			pinecone,clk-rate-out-max = <0xbebc200>;
+			pinecone,clk-read-delay = <0x4>;
+			pinecone,clk-write-delay = <0x4>;
+			pinecone,clk-debounce-time = <0x94c5f>;
+			pinecone,drive-state-num = <0x0>;
+			pinecone,ciu-div = <0x1>;
+			#mmc-cells = <0x1>;
+			no-sd = ;
+			no-mmc = ;
+			bus-width = <0x4>;
+			max-frequency = <0xbebc200>;
+			clkgate-delay = <0xc8>;
+			non-removable = ;
+			keep-power-in-suspend = ;
+			sd-uhs-sdr12 = ;
+			sd-uhs-sdr25 = ;
+			sd-uhs-sdr50 = ;
+			sd-uhs-ddr50 = ;
+			sd-uhs-sdr104 = ;
+			linux,phandle = <0x8b>;
+			phandle = <0x8b>;
+		};
+		/ {
+			compatible = "pinecone,song-modem";
+			reg = <0x0> <0x8000000>;
+			resets = <0x13> <0x1>;
+			sim1-supply = <0x41>;
+			sim2-supply = <0x42>;
+			d4gcore-supply = <0x43>;
+			d4gio-supply = <0x44>;
+			rficldoin-supply = <0x45>;
+			pavcc-supply = <0x46>;
+			memory-region = <0x47>;
+			clocks = <0x6> <0x0>;
+			clock-names = <63 6c 6b 5f 63 70 33 32 6b 00>;
+			firmware_hls = <6d 6f 64 65 6d 61 72 6d 5f 62 61 6e 6b 73 2e 62 69 6e 00>;
+			firmware_dsp = <6d 6f 64 65 6d 64 73 70 5f 62 61 6e 6b 73 2e 62 69 6e 00>;
+			mboxes = <0x48> <0x80000000> <0x49> <0x0> <0x48> <0x1e> <0x49> <0x1e> <0x48> <0x1f> <0x49> <0x1f> <0x48> <0x1> <0x49> <0x1> <0x48> <0x2> <0x49> <0x2> <0x48> <0x3> <0x49> <0x3> <0x48> <0x4> <0x49> <0x4> <0x48> <0x5> <0x49> <0x5> <0x48> <0x6> <0x49> <0x6> <0x48> <0x7> <0x49> <0x7> <0x48> <0x8> <0x49> <0x8> <0x48> <0x9> <0x49> <0x9> <0x48> <0xa> <0x49> <0xa> <0x48> <0xb> <0x49> <0xb> <0x48> <0x34> <0x49> <0x34> <0x48> <0x35> <0x49> <0x35> <0x48> <0x36> <0x49> <0x36> <0x48> <0x37> <0x49> <0x37> <0x48> <0x1d> <0x49> <0x1d> <0x48> <0x28> <0x49> <0x28> <0x48> <0x29> <0x49> <0x29> <0x48> <0x2a> <0x49> <0x2a> <0x48> <0x2b> <0x49> <0x2b> <0x48> <0x2c> <0x49> <0x2c> <0x48> <0x2d> <0x49> <0x2d> <0x48> <0x2e> <0x49> <0x2e> <0x48> <0x2f> <0x49> <0x2f> <0x48> <0x30> <0x49> <0x30> <0x48> <0x31> <0x49> <0x31> <0x48> <0x32> <0x49> <0x32> <0x48> <0x33> <0x49> <0x33>;
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 63 69 65 00>;
+			reg = <0xfa700000> <0x1000> <0xfd000000> <0x2000>;
+			reg-names = <63 74 72 6c 72 65 67 00 63 6f 6e 66 69 67 00>;
+			#address-cells = <0x3>;
+			#size-cells = <0x2>;
+			device_type = "pci";
+			ranges = <0x82000000> <0x0> <0xfd800000> <0xfd800000> <0x0> <0x800000>;
+			interrupts = <0x0> <0x78> <0x4> <0x0> <0x2d> <0x4> <0x0> <0x6f> <0x4>;
+			#interrupt-cells = <0x1>;
+			interrupt-map-mask = <0x0> <0x0> <0x0> <0x0>;
+			interrupt-map = <0x0> <0x0> <0x0> <0x0> <0x5> <0x0> <0x2d> <0x4>;
+			num-lanes = <0x2>;
+			clocks = <0x6> <0x52> <0x6> <0x3f> <0x6> <0x40> <0x6> <0x7d> <0x6> <0x8a>;
+			clock-names = <70 63 69 65 5f 6e 69 75 5f 6d 5f 63 6c 6b 00 70 63 69 65 5f 6e 69 75 5f 73 5f 63 6c 6b 00 70 63 69 65 5f 61 70 62 5f 63 6c 6b 00 70 63 69 65 5f 72 65 66 5f 63 6c 6b 00 70 63 69 65 5f 61 75 78 5f 63 6c 6b 00>;
+			vdd-supply = <0x4a>;
+			vdd-phy-supply = <0x4b>;
+			resets = <0x13> <0x21>;
+			reset-names = "rst";
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 63 69 65 00>;
+			reg = <0xfa704000> <0x1000> <0xfe000000> <0x2000>;
+			reg-names = <63 74 72 6c 72 65 67 00 63 6f 6e 66 69 67 00>;
+			#address-cells = <0x3>;
+			#size-cells = <0x2>;
+			device_type = "pci";
+			ranges = <0x82000000> <0x0> <0xfe800000> <0xfe800000> <0x0> <0x800000>;
+			interrupts = <0x0> <0x7b> <0x4> <0x0> <0x79> <0x4> <0x0> <0x7a> <0x4>;
+			#interrupt-cells = <0x1>;
+			interrupt-map-mask = <0x0> <0x0> <0x0> <0x0>;
+			interrupt-map = <0x0> <0x0> <0x0> <0x0> <0x5> <0x0> <0x79> <0x4>;
+			num-lanes = <0x2>;
+			clocks = <0x6> <0x53> <0x6> <0x42> <0x6> <0x43> <0x6> <0x7e> <0x6> <0x8b>;
+			clock-names = <70 63 69 65 5f 6e 69 75 5f 6d 5f 63 6c 6b 00 70 63 69 65 5f 6e 69 75 5f 73 5f 63 6c 6b 00 70 63 69 65 5f 61 70 62 5f 63 6c 6b 00 70 63 69 65 5f 72 65 66 5f 63 6c 6b 00 70 63 69 65 5f 61 75 78 5f 63 6c 6b 00>;
+			vdd-supply = <0x4c>;
+			vdd-phy-supply = <0x4d>;
+			resets = <0x13> <0x22>;
+			reset-names = "rst";
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 63 6d 00>;
+			reg = <0xf8107000> <0x30>;
+			clocks = <0x2> <0x37> <0x2> <0x54>;
+			clock-names = <70 63 6d 5f 70 63 6c 6b 00 70 63 6d 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x0> <0x2d> <0x8>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = <70 63 6d 5f 63 6f 64 65 63 00 70 63 6d 5f 62 74 00>;
+			pinctrl-0 = <0x4e>;
+			pinctrl-1 = <0x4f>;
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0x9a>;
+			phandle = <0x9a>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 64 6d 00>;
+			reg = <0xf8105000> <0x18>;
+			clocks = <0x2> <0x30> <0x2> <0x5b>;
+			clock-names = <70 64 6d 5f 70 63 6c 6b 00 70 64 6d 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x6> <0x2d> <0xe>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x50>;
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0xab>;
+			phandle = <0xab>;
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 64 6d 00>;
+			reg = <0xf8106000> <0x18>;
+			clocks = <0x2> <0x31> <0x2> <0x5c>;
+			clock-names = <70 64 6d 5f 70 63 6c 6b 00 70 64 6d 5f 6d 63 6c 6b 00>;
+			dmas = <0x2d> <0x7> <0x2d> <0xf>;
+			dma-names = <74 78 00 72 78 00>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x51>;
+			#sound-dai-cells = <0x0>;
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 70 77 6d 00>;
+			reg = <0xfa898000> <0x54>;
+			#pwm-cells = <0x2>;
+			clock-names = <70 77 6d 5f 70 63 6c 6b 00 70 77 6d 5f 6d 63 6c 6b 00>;
+			clocks = <0x6> <0x88> <0x6> <0x55>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x52>;
+		};
+		/ {
+			compatible = <73 79 73 63 6f 6e 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+			reg = <0xf8b14000> <0x228>;
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 73 65 6e 2d 72 65 73 65 74 00>;
+				#reset-cells = <0x1>;
+				linux,phandle = <0x5c>;
+				phandle = <0x5c>;
+			};
+		};
+		/ {
+			compatible = "arm,mmu-500";
+			reg = <0xfa5c0000> <0x10000>;
+			#global-interrupts = <0x1>;
+			interrupts = <0x0> <0x1c> <0x4> <0x0> <0x14> <0x4> <0x0> <0x15> <0x4> <0x0> <0x16> <0x4> <0x0> <0x17> <0x4> <0x0> <0x18> <0x4> <0x0> <0x19> <0x4> <0x0> <0x1a> <0x4> <0x0> <0x1b> <0x4>;
+			mmu-masters = <0x53> <0x8> <0x9> <0xa> <0xb> <0xc>;
+			tbu-qos-num = <0x1>;
+			tbu-qos = <0xff>;
+			load-preset-id = ;
+			global-id0 = <0x7c013e40>;
+			global-id1 = <0x20000008>;
+			global-id2 = <0x5555>;
+			global-smr = <0x7fff0000>;
+		};
+		/ {
+			compatible = "arm,mmu-500";
+			reg = <0xfa3f0000> <0x10000>;
+			#global-interrupts = <0x1>;
+			interrupts = <0x0> <0x42> <0x4> <0x0> <0x51> <0x4> <0x0> <0x3b> <0x4> <0x0> <0x3c> <0x4> <0x0> <0x3d> <0x4> <0x0> <0x3e> <0x4> <0x0> <0x3f> <0x4> <0x0> <0x40> <0x4> <0x0> <0x3a> <0x4>;
+			mmu-masters = <0x54> <0x0> <0x1> <0x2> <0x3> <0x4> <0x5> <0x6> <0x7> <0x8> <0x9> <0xa> <0xc> <0xd> <0xe> <0x10> <0x11> <0x12> <0x14> <0x15> <0x20> <0x21> <0x22> <0x24> <0x25> <0x28> <0x29> <0x2c> <0x2d> <0x2e>;
+			tbu-qos-num = <0x1>;
+			tbu-qos = <0xff>;
+			load-preset-id = ;
+			global-id0 = <0x7c013e40>;
+			global-id1 = <0x20000008>;
+			global-id2 = <0x5555>;
+			global-smr = <0x7fff0000>;
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = "snps,dw-apb-ssi";
+			reg = <0xf9001000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x5b> <0x4>;
+			clock-names = <73 73 69 5f 6d 63 6c 6b 00 73 73 69 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x5f> <0x2> <0x24>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x55>;
+			num-cs = <0x1>;
+		};
+		/ {
+			compatible = "snps,dw-apb-ssi";
+			reg = <0xf9002000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x5c> <0x4>;
+			clock-names = <73 73 69 5f 6d 63 6c 6b 00 73 73 69 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x60> <0x2> <0x25>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x56>;
+			num-cs = <0x1>;
+		};
+		/ {
+			status = <64 69 73 61 62 6c 65 64 00>;
+			compatible = "snps,dw-apb-ssi";
+			reg = <0xf9004000> <0x100>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			interrupts = <0x0> <0x5d> <0x4>;
+			clock-names = <73 73 69 5f 6d 63 6c 6b 00 73 73 69 5f 70 63 6c 6b 00>;
+			clocks = <0x2> <0x61> <0x2> <0x26>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x57>;
+			num-cs = <0x1>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 64 6d 61 73 00>;
+			reg = <0xf9003000> <0x400>;
+			interrupts = <0x0> <0x63> <0x4>;
+			#dma-cells = <0x1>;
+			clock-names = <64 6d 61 73 5f 63 6c 6b 00>;
+			clocks = <0x2> <0x4>;
+			linux,phandle = <0x33>;
+			phandle = <0x33>;
+		};
+		/ {
+			compatible = <73 79 73 63 6f 6e 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+			reg = <0xf9210000> <0x710>;
+			ranges = ;
+			init-regs = <0x14> <0x100010> <0x100010> <0x250> <0x100010> <0x100010> <0x254> <0x100010> <0x100010> <0x258> <0x100010> <0x100010> <0x25c> <0x100010> <0x100010>;
+			linux,phandle = <0x9>;
+			phandle = <0x9>;
+			/ {
+				compatible = "pinecone,song-rpm-rproc";
+				reg = <0xf9270000> <0x10000>;
+				reset-names = <63 6f 72 65 00>;
+				resets = <0x58> <0x31>;
+				rproc-mem = <0x0> <0xf9240000> <0x3f000>;
+				memory-region = <0x59>;
+				memory-aligned-access = ;
+				mbox-names = <74 78 00 72 78 00>;
+				mboxes = <0x5a> <0xf> <0x49> <0x3e>;
+				firmware = <72 70 6d 2e 66 77 00>;
+				/ {
+					vddmain-supply = <0x3f>;
+					devfreq-events = <0x5b>;
+					governor = <62 77 6d 6f 6e 00>;
+					polling-ms = <0x0>;
+					bwmon-bottom = <0x5f5e100>;
+					bwmon-decay = <0x5a>;
+					bwmon-percent = <0x28>;
+					bwmon-ceiling = <0x3b9aca00>;
+					bwmon-floor = <0x1298be00>;
+					initial-freq = "%1|";
+					operating-points-0 = <0x4c2c0> <0xc3500> <0x98580> <0xc3500> <0xf4240> <0xc3500> <0x155cc0> <0xcf850>;
+				};
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 73 65 6e 73 6f 72 2d 72 70 72 6f 63 00>;
+				reset-names = <0x636f7265> <0x737562> <0x73797300>;
+				resets = <0x5c> <0xd> <0x58> <0x32>;
+				sen-supply = <0x5d>;
+				rproc-mem = <0x0> <0xf8800000> <0x92800> <0x20000000> <0xf8a00000> <0xae000>;
+				memory-region = <0x5e>;
+				memory-aligned-access = ;
+				mbox-names = <74 78 00 72 78 00>;
+				mboxes = <0x5f> <0xf> <0x60> <0xf>;
+				firmware = <73 65 6e 73 6f 72 2e 66 77 00>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 74 6c 34 32 31 2d 72 70 72 6f 63 00>;
+				reset-names = <74 6c 34 32 31 5f 72 73 74 6e 00>;
+				resets = <0x58> <0x23>;
+				clock-names = <74 6c 34 32 31 5f 63 6c 6b 00 74 6c 34 32 31 5f 69 63 74 6c 5f 63 6c 6b 00>;
+				clocks = <0x2> <0x2d> <0x2> <0x39>;
+				assigned-clocks = <0x2> <0x63>;
+				assigned-clock-rates = <0x1fc4ef40>;
+				code-mem = <0x0> <0xf8600000> <0x40000>;
+				data-mem = <0x0> <0xf8400000> <0x40000>;
+				unified-mem = <0x3f400000> <0x7e800000> <0x400000> <0x7c008000> <0xf8010000> <0x80000>;
+				memory-region = <0x61>;
+				mbox-names = <74 78 00 72 78 00>;
+				mboxes = <0x62> <0xf> <0x49> <0x3f>;
+				firmware = <74 6c 34 32 31 2e 66 77 00>;
+				/ {
+					clock-names = <61 75 64 69 6f 5f 69 32 73 30 5f 70 63 6c 6b 00 61 75 64 69 6f 5f 69 32 73 31 5f 70 63 6c 6b 00 61 75 64 69 6f 5f 69 32 73 32 5f 70 63 6c 6b 00 61 75 64 69 6f 5f 69 32 73 33 5f 70 63 6c 6b 00 61 75 64 69 6f 5f 69 32 73 34 5f 70 63 6c 6b 00 61 75 64 69 6f 5f 70 63 6d 5f 70 63 6c 6b 00>;
+					clocks = <0x2> <0x32> <0x2> <0x33> <0x2> <0x34> <0x2> <0x35> <0x2> <0x36> <0x2> <0x37>;
+				};
+				/ {
+					/ {
+						pinctrl-names = <70 63 6d 5f 63 6f 64 65 63 00 70 63 6d 5f 62 74 00>;
+						pinctrl-0 = <0x4e>;
+						pinctrl-1 = <0x4f>;
+					};
+				};
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 6f 70 2d 63 6c 6b 00>;
+				#clock-cells = <0x1>;
+				assigned-clocks = <0x2> <0x62>;
+				assigned-clock-rates = "%1|";
+				linux,phandle = <0x2>;
+				phandle = <0x2>;
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 6f 70 2d 72 65 67 75 6c 61 74 6f 72 00>;
+				/ {
+					regulator-always-on = ;
+				};
+			};
+			/ {
+				compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 74 6f 70 2d 72 65 73 65 74 00>;
+				#reset-cells = <0x1>;
+				linux,phandle = <0x58>;
+				phandle = <0x58>;
+			};
+		};
+		/ {
+			compatible = <73 6e 70 73 2c 64 77 2d 61 70 62 2d 75 61 72 74 00>;
+			reg = <0xf9005000> <0x1000>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x63>;
+			dma-names = <74 78 00 72 78 00>;
+			dmas = <0x33> <0x0> <0x33> <0x8008>;
+			clocks = <0x2> <0x55> <0x2> <0x15>;
+			clock-names = <62 61 75 64 63 6c 6b 00 61 70 62 5f 70 63 6c 6b 00>;
+			assigned-clocks = <0x2> <0x55>;
+			assigned-clock-rates = <0x1c2000>;
+			interrupts = <0x0> <0x5e> <0x4>;
+			reg-shift = <0x2>;
+			reg-io-width = <0x1>;
+		};
+		/ {
+			compatible = <73 6e 70 73 2c 64 77 2d 61 70 62 2d 75 61 72 74 00>;
+			reg = <0xf9007000> <0x1000>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x64>;
+			dma-names = <74 78 00 72 78 00>;
+			dmas = <0x33> <0x1> <0x33> <0x8009>;
+			clocks = <0x2> <0x56> <0x2> <0x18>;
+			clock-names = <62 61 75 64 63 6c 6b 00 61 70 62 5f 70 63 6c 6b 00>;
+			assigned-clocks = <0x2> <0x56>;
+			assigned-clock-rates = <0x1c2000>;
+			interrupts = <0x0> <0x5f> <0x4>;
+			reg-shift = <0x2>;
+			reg-io-width = <0x1>;
+		};
+		/ {
+			compatible = <73 6e 70 73 2c 64 77 2d 61 70 62 2d 75 61 72 74 00>;
+			reg = <0xf9008000> <0x1000>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x65>;
+			dma-names = <0x74782d64> <0x69736162> <0x6c656400> <0x72782d64> <0x69736162> <0x6c656400>;
+			dmas = <0x33> <0x2> <0x33> <0x800a>;
+			clocks = <0x2> <0x57> <0x2> <0x1a>;
+			clock-names = <62 61 75 64 63 6c 6b 00 61 70 62 5f 70 63 6c 6b 00>;
+			assigned-clocks = <0x2> <0x57>;
+			assigned-clock-rates = <0x2dc6c00>;
+			interrupts = <0x0> <0x60> <0x4>;
+			reg-shift = <0x2>;
+			reg-io-width = <0x1>;
+		};
+		/ {
+			compatible = <73 6e 70 73 2c 64 77 2d 61 70 62 2d 75 61 72 74 00>;
+			reg = <0xf900b000> <0x1000>;
+			pinctrl-names = "default";
+			pinctrl-0 = <0x66>;
+			clocks = <0x2> <0x58> <0x2> <0x17>;
+			clock-names = <62 61 75 64 63 6c 6b 00 61 70 62 5f 70 63 6c 6b 00>;
+			assigned-clocks = <0x2> <0x58>;
+			assigned-clock-rates = <0x1c2000>;
+			interrupts = <0x0> <0x39> <0x4>;
+			reg-shift = <0x2>;
+			reg-io-width = <0x1>;
+		};
+		/ {
+			compatible = "pinecone,song-ufshc";
+			reg = <0xfa600000> <0x10000>;
+			reg-names = <63 6f 72 65 5f 6d 65 6d 00>;
+			interrupts = <0x0> <0x28> <0x4>;
+			clocks = <0x6> <0x64> <0x6> <0x71> <0x6> <0x83> <0x6> <0x84>;
+			clock-names = <63 6f 72 65 5f 63 6c 6b 00 72 65 66 5f 63 6c 6b 00 6d 70 68 79 5f 63 66 67 63 6c 6b 00 6d 70 68 79 5f 72 65 66 63 6c 6b 00>;
+			freq-table-hz = <0x94c5f00> <0xbebc200> <0x0> <0x0> <0x0> <0x0> <0x0> <0x0>;
+			resets = <0x13> <0x20>;
+			reset-names = <75 66 73 5f 72 65 73 65 74 00>;
+			ufs-reset-gpio = <0xc> <0x93> <0x1>;
+			lanes-per-direction = <0x1>;
+			vdd-hba-supply = <0x67>;
+			vdd-hba-fixed-regulator = ;
+			vcc-supply = <0x68>;
+			vccq-supply = <0x69>;
+			vccq2-supply = <0x6a>;
+			vcc-max-microamp = <0x927c0>;
+			vccq-max-microamp = <0xf4240>;
+			vccq2-max-microamp = <0x7a120>;
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 64 77 63 33 00>;
+			#address-cells = <0x1>;
+			#size-cells = <0x1>;
+			clocks = <0x6> <0x24> <0x6> <0x25> <0x6> <0x51> <0x6> <0x26> <0x6> <0x23>;
+			clock-names = <0x73757370> <0x656e642d> <0x636c6b00> <0x6275732d> <0x636c6b2d> <0x6561726c> <0x79007265> <0x662d636c> <0x6b007573> <0x6263746c> <0x5f68636c> <0x6b007265> <0x662d616c> <0x742d636c> <0x6b2d7000>;
+			vdd_usb33-supply = <0x6b>;
+			vdd_usbp8-supply = <0x6c>;
+			ranges = ;
+			/ {
+				compatible = <73 6e 70 73 2c 64 77 63 33 00>;
+				reg = <0xfa200000> <0xd000>;
+				extcon = <0x6d> <0x6e>;
+				usb-phy = <0x6f> <0x6f>;
+				interrupts = <0x0> <0x24> <0x4>;
+				tx-fifo-resize = ;
+			};
+		};
+		/ {
+			compatible = <70 69 6e 65 63 6f 6e 65 2c 62 61 6e 6b 73 2d 75 73 62 2d 70 68 79 00>;
+			reg = <0xfa240000> <0x1000>;
+			linux,phandle = <0x6f>;
+			phandle = <0x6f>;
+		};
+		/ {
+			compatible = <61 72 6d 2c 6d 61 6c 69 2d 76 35 30 30 00>;
+			reg = <0xfab00000> <0xffff>;
+			interrupts = <0x0> <0x6> <0x4>;
+			vdd-supply = <0x70>;
+			clock-names = <76 69 64 65 6f 5f 6d 63 6c 6b 00 76 69 64 65 6f 5f 70 63 6c 6b 00>;
+			clocks = <0x6> <0x62> <0x6> <0x1e>;
+			min-freq = <0x64>;
+			max-freq = <0x270>;
+		};
+		/ {
+			compatible = "snps,dw-wdt";
+			reg = <0xfa890000> <0x18>;
+			interrupts = <0x0> <0x7> <0x4>;
+			clock-names = <77 64 74 5f 74 63 6c 6b 00 77 64 74 5f 70 63 6c 6b 00>;
+			clocks = <0x6> <0x31> <0x6> <0x29>;
+			timeout-sec = <0x14>;
+			auto-start = ;
+		};
+	};
+	/ {
+		i2c0 = <2f 73 6f 63 2f 69 32 63 40 66 39 30 30 36 30 30 30 00>;
+		i2c1 = <2f 73 6f 63 2f 69 32 63 40 66 39 30 31 31 30 30 30 00>;
+		i2c2 = <2f 73 6f 63 2f 69 32 63 40 66 39 30 31 32 30 30 30 00>;
+		i2c3 = <2f 73 6f 63 2f 69 32 63 40 66 39 30 31 33 30 30 30 00>;
+		i2c4 = <2f 73 6f 63 2f 69 32 63 40 66 39 30 31 34 30 30 30 00>;
+		i2c5 = <2f 73 6f 63 2f 69 32 63 40 66 39 30 31 35 30 30 30 00>;
+		i2c6 = <2f 73 6f 63 2f 69 32 63 40 66 39 32 31 31 30 30 30 00>;
+		malidp0 = <2f 73 6f 63 2f 64 69 73 70 40 66 61 35 30 30 30 30 30 00>;
+		mshc0 = <2f 73 6f 63 2f 6d 6d 63 40 66 61 36 34 30 30 30 30 00>;
+		mshc1 = <2f 73 6f 63 2f 6d 6d 63 40 66 61 36 33 30 30 30 30 00>;
+		mshc2 = <2f 73 6f 63 2f 6d 6d 63 40 66 61 36 35 30 30 30 30 00>;
+		serial0 = <2f 73 6f 63 2f 75 61 72 74 40 66 39 30 30 35 30 30 30 00>;
+		serial1 = <2f 73 6f 63 2f 75 61 72 74 40 66 39 30 30 37 30 30 30 00>;
+		serial2 = <2f 73 6f 63 2f 75 61 72 74 40 66 39 30 30 38 30 30 30 00>;
+		serial3 = <2f 73 6f 63 2f 75 61 72 74 40 66 39 30 30 62 30 30 30 00>;
+		spi0 = <2f 73 6f 63 2f 73 73 69 40 66 39 30 30 31 30 30 30 00>;
+		spi1 = <2f 73 6f 63 2f 73 73 69 40 66 39 30 30 32 30 30 30 00>;
+		spi2 = <2f 73 6f 63 2f 73 73 69 40 66 39 30 30 34 30 30 30 00>;
+	};
+	/ {
+		stdout-path = <73 65 72 69 61 6c 33 3a 31 31 35 32 30 30 6e 38 00>;
+	};
+	/ {
+		compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 63 63 69 2d 64 65 76 66 72 65 71 00>;
+		clock-names = <63 63 69 34 30 30 5f 63 6c 6b 00>;
+		clocks = <0x6> <0x5b>;
+		operating-points = <0xc3500> <0xdbba0> <0x98580> <0xdbba0> <0x72420> <0xdbba0> <0x4c2c0> <0xdbba0>;
+	};
+	/ {
+		#address-cells = <0x2>;
+		#size-cells = <0x0>;
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x0>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = <63 70 75 5f 63 6c 6b 00 69 6e 74 65 72 6d 65 64 69 61 74 65 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x80> <0x2> <0x67>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x73>;
+			operating-points-v2 = <0x74>;
+			sched-energy-costs = <0x75> <0x76>;
+			cooling-min-state = <0x0>;
+			cooling-max-state = <0x3>;
+			#cooling-cells = <0x2>;
+			thermal-zone = <74 68 65 72 6d 61 6c 2d 6c 61 37 33 00>;
+			dynamic-power-coefficient = <0x140>;
+			core_ts = <0x2d44c> <0xbf36> <0xfffffda8> <0x14>;
+			core_vs = <0x0> <0x3a91> <0x0> <0x0>;
+			cluster_ts = <0x1df2cc> <0xa672> <0xfffffe0c> <0x9>;
+			cluster_vs = <0x0> <0x3465> <0x0> <0x0>;
+			voltage_base = <0xc3500>;
+			linux,phandle = <0x7f>;
+			phandle = <0x7f>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x1>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = <63 70 75 5f 63 6c 6b 00 69 6e 74 65 72 6d 65 64 69 61 74 65 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x80> <0x2> <0x67>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x73>;
+			operating-points-v2 = <0x74>;
+			sched-energy-costs = <0x75> <0x76>;
+			linux,phandle = <0x80>;
+			phandle = <0x80>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x2>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = <63 70 75 5f 63 6c 6b 00 69 6e 74 65 72 6d 65 64 69 61 74 65 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x80> <0x2> <0x67>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x73>;
+			operating-points-v2 = <0x74>;
+			sched-energy-costs = <0x75> <0x76>;
+			linux,phandle = <0x81>;
+			phandle = <0x81>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x3>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = <63 70 75 5f 63 6c 6b 00 69 6e 74 65 72 6d 65 64 69 61 74 65 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x80> <0x2> <0x67>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x73>;
+			operating-points-v2 = <0x74>;
+			sched-energy-costs = <0x75> <0x76>;
+			linux,phandle = <0x82>;
+			phandle = <0x82>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x100>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = "cpu_clk";
+			clocks = <0x6> <0x7f>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x77>;
+			operating-points-v2 = <0x78>;
+			sched-energy-costs = <0x79> <0x7a>;
+			cooling-min-state = <0x0>;
+			cooling-max-state = <0x3>;
+			#cooling-cells = <0x2>;
+			thermal-zone = "thermal-a53";
+			dynamic-power-coefficient = <0x6e>;
+			core_ts = <0xffffa38f> <0x3ade> <0xffffff9c> <0x4>;
+			core_vs = <0x0> <0xf0c> <0x0> <0x0>;
+			cluster_ts = <0x14e7f4> <0x549c> <0xfffffed4> <0x6>;
+			cluster_vs = <0x0> <0x1e03> <0x0> <0x0>;
+			voltage_base = <0xc3500>;
+			linux,phandle = <0x83>;
+			phandle = <0x83>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x101>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = "cpu_clk";
+			clocks = <0x6> <0x7f>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x77>;
+			operating-points-v2 = <0x78>;
+			sched-energy-costs = <0x79> <0x7a>;
+			linux,phandle = <0x84>;
+			phandle = <0x84>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x102>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = "cpu_clk";
+			clocks = <0x6> <0x7f>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x77>;
+			operating-points-v2 = <0x78>;
+			sched-energy-costs = <0x79> <0x7a>;
+			linux,phandle = <0x85>;
+			phandle = <0x85>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x103>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = "cpu_clk";
+			clocks = <0x6> <0x7f>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x77>;
+			operating-points-v2 = <0x78>;
+			sched-energy-costs = <0x79> <0x7a>;
+			linux,phandle = <0x86>;
+			phandle = <0x86>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x200>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = <63 70 75 5f 63 6c 6b 00 69 6e 74 65 72 6d 65 64 69 61 74 65 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x81> <0x2> <0x67>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x7b>;
+			operating-points-v2 = <0x7c>;
+			sched-energy-costs = <0x7d> <0x7e>;
+			cooling-min-state = <0x0>;
+			cooling-max-state = <0x3>;
+			#cooling-cells = <0x2>;
+			thermal-zone = <74 68 65 72 6d 61 6c 2d 62 61 37 33 00>;
+			dynamic-power-coefficient = <0x190>;
+			core_ts = <0xfffccae8> <0x15a36> <0xfffffc18> <0x14>;
+			core_vs = <0x0> <0x5803> <0x0> <0x0>;
+			cluster_ts = <0x395cc4> <0x3c32> <0x46> <0x5>;
+			cluster_vs = <0x0> <0x1d01> <0x0> <0x0>;
+			voltage_base = <0xf4240>;
+			linux,phandle = <0x87>;
+			phandle = <0x87>;
+		};
+		/ {
+			device_type = "cpu";
+			compatible = <61 72 6d 2c 61 72 6d 76 38 00>;
+			reg = <0x0> <0x201>;
+			enable-method = <70 73 63 69 00>;
+			cpu-idle-states = <0x71> <0x72>;
+			clock-names = <63 70 75 5f 63 6c 6b 00 69 6e 74 65 72 6d 65 64 69 61 74 65 5f 63 6c 6b 00>;
+			clocks = <0x6> <0x81> <0x2> <0x67>;
+			clock-latency = <0x10000>;
+			cpu-supply = <0x7b>;
+			operating-points-v2 = <0x7c>;
+			sched-energy-costs = <0x7d> <0x7e>;
+			linux,phandle = <0x88>;
+			phandle = <0x88>;
+		};
+		/ {
+			/ {
+				busy-cost-data = <0x178> <0xa0> <0x1ee> <0xe4> <0x250> <0x130> <0x297> <0x17c> <0x2c6> <0x1d4> <0x2f4> <0x23c> <0x323> <0x2c4>;
+				idle-cost-data = <0xf> <0x0> <0x0>;
+				linux,phandle = <0x75>;
+				phandle = <0x75>;
+			};
+			/ {
+				busy-cost-data = <0xbd> <0x32> <0x129> <0x54> <0x14c> <0x6c> <0x17b> <0xa0>;
+				idle-cost-data = <0x4> <0x0> <0x0>;
+				linux,phandle = <0x79>;
+				phandle = <0x79>;
+			};
+			/ {
+				busy-cost-data = <0x2ea> <0x21c> <0x323> <0x294> <0x356> <0x33c> <0x38f> <0x404> <0x3c7> <0x4d8> <0x3e1> <0x5d4> <0x400> <0x6d0>;
+				idle-cost-data = <0x14> <0x0> <0x0>;
+				linux,phandle = <0x7d>;
+				phandle = <0x7d>;
+			};
+			/ {
+				busy-cost-data = <0x178> <0x0> <0x1ee> <0x0> <0x250> <0x2> <0x297> <0x5> <0x2c6> <0xa> <0x2f4> <0xc> <0x323> <0x14>;
+				idle-cost-data = <0x1e> <0x1e> <0x0>;
+				linux,phandle = <0x76>;
+				phandle = <0x76>;
+			};
+			/ {
+				busy-cost-data = <0xbd> <0x0> <0x129> <0x2> <0x14c> <0x4> <0x17b> <0x8>;
+				idle-cost-data = <0x14> <0x14> <0x0>;
+				linux,phandle = <0x7a>;
+				phandle = <0x7a>;
+			};
+			/ {
+				busy-cost-data = <0x2ea> <0xa> <0x323> <0x14> <0x356> <0x1e> <0x38f> <0x23> <0x3c7> <0x28> <0x3e1> <0x2d> <0x400> <0x32>;
+				idle-cost-data = <0x2d> <0x2d> <0x0>;
+				linux,phandle = <0x7e>;
+				phandle = <0x7e>;
+			};
+		};
+		/ {
+			compatible = "operating-points-v2";
+			opp-shared = ;
+			linux,phandle = <0x74>;
+			phandle = <0x74>;
+			/ {
+				opp-hz = <0x0> <0x78e0d300>;
+				opp-microvolt = <0xdbba0>;
+			};
+			/ {
+				opp-hz = <0x0> <0x71e78bc0>;
+				opp-microvolt = <0xcf850>;
+			};
+			/ {
+				opp-hz = <0x0> <0x6aee4480>;
+				opp-microvolt = <0xc3500>;
+			};
+			/ {
+				opp-hz = <0x0> <0x63f4fd40>;
+				opp-microvolt = <0xb71b0>;
+			};
+			/ {
+				opp-hz = <0x0> <0x591be3c0>;
+				opp-microvolt = <0xaae60>;
+			};
+			/ {
+				opp-hz = <0x0> <0x4a62f800>;
+				opp-microvolt = <0x9eb10>;
+			};
+			/ {
+				opp-hz = <0x0> <0x38909740>;
+				opp-microvolt = <0x927c0>;
+			};
+		};
+		/ {
+			compatible = "operating-points-v2";
+			opp-shared = ;
+			linux,phandle = <0x78>;
+			phandle = <0x78>;
+			/ {
+				opp-hz = <0x0> <0x5f5e1000>;
+				opp-microvolt = <0xcf850>;
+			};
+			/ {
+				opp-hz = <0x0> <0x537f0000>;
+				opp-microvolt = <0xb71b0>;
+			};
+			/ {
+				opp-hz = <0x0> <0x4a62f800>;
+				opp-microvolt = <0xaae60>;
+			};
+			/ {
+				opp-hz = <0x0> <0x2faf0800>;
+				opp-microvolt = <0xa4cb8>;
+			};
+		};
+		/ {
+			compatible = "operating-points-v2";
+			opp-shared = ;
+			linux,phandle = <0x7c>;
+			phandle = <0x7c>;
+			/ {
+				opp-hz = <0x0> <0x89267940>;
+				opp-microvolt = <0x100590>;
+			};
+			/ {
+				opp-hz = <0x0> <0x80a07780>;
+				opp-microvolt = <0xe7ef0>;
+			};
+			/ {
+				opp-hz = <0x0> <0x78e0d300>;
+				opp-microvolt = <0xd6d80>;
+			};
+			/ {
+				opp-hz = <0x0> <0x705ad140>;
+				opp-microvolt = <0xcaa30>;
+			};
+		};
+		/ {
+			/ {
+				/ {
+					cpu = <0x7f>;
+				};
+				/ {
+					cpu = <0x80>;
+				};
+				/ {
+					cpu = <0x81>;
+				};
+				/ {
+					cpu = <0x82>;
+				};
+			};
+			/ {
+				/ {
+					cpu = <0x83>;
+				};
+				/ {
+					cpu = <0x84>;
+				};
+				/ {
+					cpu = <0x85>;
+				};
+				/ {
+					cpu = <0x86>;
+				};
+			};
+			/ {
+				/ {
+					cpu = <0x87>;
+				};
+				/ {
+					cpu = <0x88>;
+				};
+			};
+		};
+		/ {
+			entry-method = <61 72 6d 2c 70 73 63 69 00>;
+			/ {
+				compatible = <61 72 6d 2c 69 64 6c 65 2d 73 74 61 74 65 00>;
+				local-timer-stop = ;
+				arm,psci-suspend-param = <0x10000>;
+				entry-latency-us = <0x64>;
+				exit-latency-us = <0x64>;
+				min-residency-us = <0x32>;
+				linux,phandle = <0x71>;
+				phandle = <0x71>;
+			};
+			/ {
+				compatible = <61 72 6d 2c 69 64 6c 65 2d 73 74 61 74 65 00>;
+				local-timer-stop = ;
+				arm,psci-suspend-param = <0x1010000>;
+				entry-latency-us = <0x1f4>;
+				exit-latency-us = <0x3e8>;
+				min-residency-us = <0x9c4>;
+				linux,phandle = <0x72>;
+				phandle = <0x72>;
+			};
+		};
+		/ {
+			compatible = <61 72 6d 2c 70 73 63 69 00>;
+			method = "smc";
+			cpu_suspend = <0xc4000001>;
+			cpu_off = <0x84000002>;
+			cpu_on = <0xc4000003>;
+			sys_poweroff = <0x84000008>;
+			sys_reset = <0x84000009>;
+		};
+	};
+	/ {
+		compatible = "arm,armv8-timer";
+		interrupt-parent = <0x5>;
+		reg = <0x0> <0xf9210300> <0x0> <0x100>;
+		interrupts = <0x1> <0xd> <0x8> <0x1> <0xe> <0x8> <0x1> <0xb> <0x8> <0x1> <0xa> <0x8>;
+		clock-frequency = <0x18cba80>;
+	};
+	/ {
+		compatible = <6c 69 6e 75 78 2c 65 78 74 63 6f 6e 2d 75 73 62 2d 67 70 69 6f 00>;
+		id-gpio = <0xc> <0x85> <0x0>;
+		gpio-debounce = <0x1f4>;
+		linux,phandle = <0x6d>;
+		phandle = <0x6d>;
+	};
+	/ {
+		compatible = <67 70 69 6f 2d 6b 65 79 73 00>;
+		input-dev-name = <67 70 69 6f 2d 6b 65 79 73 00>;
+		/ {
+			label = <76 6f 6c 75 6d 65 5f 75 70 00>;
+			gpios = <0xc> <0x8e> <0x1>;
+			linux,input-type = <0x1>;
+			linux,code = <0x73>;
+			gpio-key,wakeup = ;
+			debounce-interval = <0xf>;
+		};
+		/ {
+			label = "volume_down";
+			gpios = <0xc> <0x9b> <0x1>;
+			linux,input-type = <0x1>;
+			linux,code = <0x72>;
+			gpio-key,wakeup = ;
+			debounce-interval = <0xf>;
+		};
+		/ {
+			label = <64 6f 6d 65 00>;
+			gpios = <0xc> <0xcc> <0x1>;
+			linux,input-type = <0x1>;
+			linux,code = <0xac>;
+			gpio-key,wakeup = ;
+			debounce-interval = <0xf>;
+		};
+	};
+	/ {
+		compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 69 6f 6e 00>;
+		dma-coherent = ;
+		/ {
+			pinecone,ion-heap-id = <0x0>;
+			pinecone,ion-heap-type = <53 59 53 54 45 4d 00>;
+			pinecone,ion-heap-name = "sys_mem";
+		};
+		/ {
+			pinecone,ion-heap-id = <0x1>;
+			pinecone,ion-heap-type = <53 59 53 54 45 4d 5f 43 4f 4e 54 49 47 00>;
+			pinecone,ion-heap-name = <73 79 73 5f 63 6f 6e 74 69 67 5f 6d 65 6d 00>;
+		};
+	};
+	/ {
+		device_type = <6d 65 6d 6f 72 79 00>;
+		reg = <0x0> <0x0> <0x0> <0xc0000000>;
+	};
+	/ {
+		#address-cells = <0x2>;
+		#size-cells = <0x2>;
+		ranges = ;
+		/ {
+			reg = <0x0> <0x0> <0x0> <0x8000000>;
+			no-map = ;
+		};
+		/ {
+			reg = <0x0> <0x8000000> <0x0> <0x2000000>;
+			no-map = ;
+		};
+		/ {
+			compatible = "shared-dma-pool";
+			reg = <0x0> <0x71e00000> <0x0> <0x1000000>;
+			no-map = ;
+			linux,phandle = <0x47>;
+			phandle = <0x47>;
+		};
+		/ {
+			compatible = "shared-dma-pool";
+			reg = <0x0> <0x7ee00000> <0x0> <0x1000000>;
+			memory-no-set-zero = ;
+			no-map = ;
+			linux,phandle = <0xb>;
+			phandle = <0xb>;
+		};
+		/ {
+			compatible = "ramoops";
+			reg = <0x0> <0x7fe00000> <0x0> <0x200000>;
+			console-size = <0x180000>;
+			ftrace-size = <0x0>;
+			pmsg-size = <0x80000>;
+			no-map = ;
+		};
+		/ {
+			compatible = "shared-dma-pool";
+			reg = <0x0> <0xf927f000> <0x0> <0x1000>;
+			align-shift = <0x8>;
+			io-map = ;
+			no-map = ;
+			linux,phandle = <0x59>;
+			phandle = <0x59>;
+		};
+		/ {
+			compatible = "shared-dma-pool";
+			reg = <0x0> <0xf8aae000> <0x0> <0x2000>;
+			align-shift = <0x8>;
+			io-map = ;
+			no-map = ;
+			linux,phandle = <0x5e>;
+			phandle = <0x5e>;
+		};
+		/ {
+			compatible = "shared-dma-pool";
+			reg = <0x0> <0xf808f000> <0x0> <0x1000>;
+			align-shift = <0x8>;
+			no-map = ;
+			linux,phandle = <0x61>;
+			phandle = <0x61>;
+		};
+		/ {
+			reg = <0x0> <0x7e800000> <0x0> <0x400000>;
+			no-map = ;
+		};
+	};
+	/ {
+		compatible = <73 69 6d 70 6c 65 2d 62 75 73 00>;
+		#address-cells = <0x1>;
+		#size-cells = <0x1>;
+		ranges = <0x0> <0x0> <0x0> <0xffffffff>;
+		/ {
+			compatible = <67 65 6e 65 72 69 63 2c 6d 69 70 69 2d 64 73 69 2d 74 72 61 6e 73 6d 69 74 74 65 72 00>;
+			reg = <0xfa5f0000> <0xc00>;
+			clock-names = <64 70 32 64 73 69 63 6c 6b 00>;
+			clocks = <0x6> <0x3>;
+			no-addr-fix = ;
+			/ {
+				dc,lcd-setting = ;
+				dc,mipi-num = <0x1>;
+				dc,lcd-width-mm = <0x40>;
+				dc,lcd-height-mm = <0x72>;
+				dc,lcd-red-bits = <0x8>;
+				dc,lcd-green-bits = <0x8>;
+				dc,lcd-blue-bits = <0x8>;
+				dc,lcd-array-num = <0x1>;
+				/ {
+					dc,lcd-id = <0x1>;
+					dc,lcd-vid-pixel-clock = <0x22470>;
+					dc,lcd-vid-horizontal-pixels = <0x438>;
+					dc,lcd-vid-horizontal-total = <0x4c5>;
+					dc,lcd-vid-hskew = <0x0>;
+					dc,lcd-vid-hsync-start = <0x498>;
+					dc,lcd-vid-hsync-end = <0x4a2>;
+					dc,lcd-vid-vertical-pixels = <0x780>;
+					dc,lcd-vid-vertical-total = <0x799>;
+					dc,lcd-vid-vscan = <0x0>;
+					dc,lcd-vid-vsync-start = <0x78e>;
+					dc,lcd-vid-vsync-end = <0x790>;
+					dc,lcd-vid-fps = <0x3c>;
+					dc,lcd-vid-flags = <0x5>;
+					dc,lcd-name = <31 39 32 30 78 31 32 38 30 2d 36 30 00>;
+					ctl,vid-data-pol = <0x1>;
+					ctl,vid-vsync-pol = <0x1>;
+					ctl,vid-hsync-pol = <0x1>;
+					ctl,vid-hsync = <0xa>;
+					ctl,vid-hfp = <0x60>;
+					ctl,vid-hactive = <0x438>;
+					ctl,vid-hbp = <0x23>;
+					ctl,vid-vsync = <0x2>;
+					ctl,vid-vfp = <0xe>;
+					ctl,vid-vactive = <0x780>;
+					ctl,vid-vbp = <0x9>;
+					ctl,vid-dsi0-reset-vnum = <0xe>;
+					ctl,vid-dsi0-reset-hnum = <0x451>;
+					ctl,vid-dsi0-reset-num = <0x1e>;
+					ctl,vid-dsi-halt-vnum = <0x1>;
+					ctl,vid-dsi-halt-hnum = <0x1>;
+					ctl,vid-dsi-halt-num = <0x1f4>;
+					ctl,vid-dphy0-cfgfreq = <0x6590>;
+					ctl,vid-dphy0-hsfreq = <0x1e26c>;
+					dc,is-command-mode = ;
+					dc,lcd-cmd-pixel-clock = <0x22470>;
+					dc,lcd-cmd-horizontal-pixels = <0x438>;
+					dc,lcd-cmd-horizontal-total = <0x482>;
+					dc,lcd-cmd-hskew = <0x0>;
+					dc,lcd-cmd-hsync-start = <0x456>;
+					dc,lcd-cmd-hsync-end = <0x464>;
+					dc,lcd-cmd-vertical-pixels = <0x780>;
+					dc,lcd-cmd-vertical-total = <0x799>;
+					dc,lcd-cmd-vscan = <0x0>;
+					dc,lcd-cmd-vsync-start = <0x78e>;
+					dc,lcd-cmd-vsync-end = <0x790>;
+					dc,lcd-cmd-fps = <0x3f>;
+					dc,lcd-cmd-flags = <0x0>;
+					ctl,cmd-data-pol = <0x1>;
+					ctl,cmd-vsync-pol = <0x1>;
+					ctl,cmd-hsync-pol = <0x1>;
+					ctl,cmd-hsync = <0xe>;
+					ctl,cmd-hfp = <0x1e>;
+					ctl,cmd-hactive = <0x438>;
+					ctl,cmd-hbp = <0x1e>;
+					ctl,cmd-vsync = <0x2>;
+					ctl,cmd-vfp = <0xe>;
+					ctl,cmd-vactive = <0x780>;
+					ctl,cmd-vbp = <0x9>;
+					ctl,cmd-te-autorel-pol = <0x1>;
+					ctl,cmd-te-autorel-delay = <0x32>;
+					ctl,cmd-dsi0-reset-vnum = <0xe>;
+					ctl,cmd-dsi0-reset-hnum = <0x451>;
+					ctl,cmd-dsi0-reset-num = <0x1e>;
+					ctl,cmd-dsi-halt-vnum = <0x1>;
+					ctl,cmd-dsi-halt-hnum = <0x1>;
+					ctl,cmd-dsi-halt-num = <0x1f4>;
+					ctl,cmd-dphy0-cfgfreq = <0x6590>;
+					ctl,cmd-dphy0-hsfreq = <0x1e26c>;
+				};
+				/ {
+					remote-endpoint = <0x89>;
+					linux,phandle = <0xd>;
+					phandle = <0xd>;
+				};
+			};
+		};
+	};
+	/ {
+		compatible = <72 65 67 75 6c 61 74 6f 72 2d 76 69 62 72 61 74 6f 72 00>;
+		vdd-supply = <0x8a>;
+		vibrator-voltage = <0x2ab980>;
+	};
+	/ {
+		compatible = "android,bcmdhd_wlan";
+		wl_reg_on = <0xc> <0xc7> <0x0>;
+		wl_host_wake = <0xc> <0xd7> <0x0>;
+		wl_chip = <62 63 6d 34 33 35 39 36 5f 73 64 69 6f 00>;
+		sdio_host = <0x8b> <0x0>;
+		interrupt-parent = <0xc>;
+		interrupts = <0xd7> <0x4>;
+		interrupt-names = <77 6c 5f 6f 6f 62 5f 69 72 71 00>;
+	};
+	/ {
+		compatible = "regulator-fixed";
+		regulator-name = <62 74 2d 72 65 67 2d 6f 6e 00>;
+		gpio = <0xc> <0xc6> <0x0>;
+		startup-delay-us = <0x11170>;
+		enable-active-high = ;
+	};
+	/ {
+		compatible = <73 6f 6e 67 2c 62 6c 75 65 70 6f 77 65 72 00>;
+	};
+	/ {
+		compatible = <62 63 6d 2c 62 6c 75 65 73 6c 65 65 70 00>;
+		bt_ext_wake = <0xc> <0xca> <0x1>;
+		bt_host_wake = <0xc> <0xd8> <0x1>;
+		interrupt-parent = <0xc>;
+		interrupts = <0xd8> <0x4>;
+		interrupt-names = <62 74 5f 68 6f 73 74 5f 77 61 6b 65 5f 69 72 71 00>;
+	};
+	/ {
+		/ {
+			compatible = "linaro,optee-tz";
+			method = "smc";
+			cpu-allowed = <0x3>;
+		};
+		/ {
+			/ {
+				trace-mode = "ree";
+				trace-level = "err";
+			};
+		};
+	};
+	/ {
+		compatible = "song,plat-cam-banks";
+		pinctrl-names = <64 65 66 61 75 6c 74 00 69 32 63 2d 73 74 61 74 65 00>;
+		pinctrl-0 = <0x1d>;
+		pinctrl-1 = <0x8c>;
+		clocks = <0x6> <0x70> <0x2> <0x5a>;
+		clock-names = <0x636c6b2d> <0x3000636c> <0x6b2d3100>;
+		/ {
+			compatible = <73 6f 6e 67 2c 62 61 63 6b 73 65 6e 73 6f 72 5f 6d 61 69 6e 00>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			/ {
+				compatible = <73 6f 6e 67 2c 6f 76 31 32 61 31 30 2d 62 61 6e 6b 73 00 73 6f 6e 67 2c 73 65 6e 73 6f 72 00>;
+				sensor-name = <73 6f 6e 67 2c 6f 76 31 32 61 31 30 00>;
+				i2c-dyn-ctrl = ;
+				reg = <0x36>;
+				adapter = <0x0>;
+				i2c-pos = <0x1>;
+				dphy-index = <0x0>;
+				sensor-pos = <0x0>;
+				mclk-rate = <0x16e3600>;
+				mclk-source = <0x0>;
+				vdd-analog-supply = <0x8d>;
+				vdd-core-supply = <0x8e>;
+				vdd-io-supply = <0x8f>;
+				vdd-af-supply = <0x90>;
+				/ {
+					pwdn-gpio = <0xc> <0xae> <0x0>;
+					rst-gpio = <0xc> <0xaf> <0x0>;
+					pwdn-valid-value = <0x0>;
+					rst-valid-value = <0x0>;
+				};
+			};
+		};
+		/ {
+			compatible = "song,backsensor_aux";
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			/ {
+				compatible = <73 6f 6e 67 2c 6f 76 31 33 38 38 30 2d 62 61 6e 6b 73 00 73 6f 6e 67 2c 73 65 6e 73 6f 72 00>;
+				sensor-name = <73 6f 6e 67 2c 6f 76 31 33 38 38 30 00>;
+				i2c-dyn-ctrl = ;
+				reg = <0x10>;
+				adapter = <0x0>;
+				i2c-pos = <0x1>;
+				dphy-index = <0x1>;
+				sensor-pos = <0x1>;
+				mclk-rate = <0x16e3600>;
+				mclk-source = <0x0>;
+				vdd-analog-supply = <0x91>;
+				vdd-core-supply = <0x92>;
+				vdd-io-supply = <0x8f>;
+				vdd-af-supply = <0x90>;
+				/ {
+					pwdn-gpio = <0xc> <0xb1> <0x0>;
+					rst-gpio = <0xc> <0xb0> <0x0>;
+					pwdn-valid-value = <0x0>;
+					rst-valid-value = <0x0>;
+				};
+			};
+		};
+		/ {
+			compatible = <73 6f 6e 67 2c 66 72 6f 6e 74 73 65 6e 73 6f 72 00>;
+			#address-cells = <0x1>;
+			#size-cells = <0x0>;
+			/ {
+				compatible = <73 6f 6e 67 2c 6f 76 38 38 36 35 2d 62 61 6e 6b 73 00 73 6f 6e 67 2c 73 65 6e 73 6f 72 00>;
+				sensor-name = "song,ov8865";
+				i2c-dyn-ctrl = ;
+				reg = <0x10>;
+				adapter = <0x1>;
+				i2c-pos = <0x1>;
+				dphy-index = <0x2>;
+				sensor-pos = <0x2>;
+				mclk-rate = <0x16e3600>;
+				mclk-source = <0x1>;
+				vdd-analog-supply = <0x91>;
+				vdd-core-supply = <0x92>;
+				vdd-io-supply = <0x8f>;
+				/ {
+					pwdn-gpio = <0xc> <0xa0> <0x0>;
+					rst-gpio = <0xc> <0x60> <0x0>;
+					pwdn-valid-value = <0x0>;
+					rst-valid-value = <0x0>;
+				};
+			};
+		};
+	};
+	/ {
+		/ {
+			polling-delay-passive = <0x64>;
+			polling-delay = <0x3e8>;
+			sustainable-power = <0xdac>;
+			thermal-sensors = <0x93>;
+			governor = "power_allocator";
+			/ {
+				/ {
+					temperature = <0x1e848>;
+					hysteresis = <0x3e8>;
+					type = <63 72 69 74 69 63 61 6c 00>;
+				};
+				/ {
+					temperature = <0x14c08>;
+					hysteresis = <0x3e8>;
+					type = "passive";
+				};
+				/ {
+					temperature = <0x186a0>;
+					hysteresis = <0x3e8>;
+					type = "passive";
+					linux,phandle = <0x94>;
+					phandle = <0x94>;
+				};
+			};
+			/ {
+				/ {
+					trip = <0x94>;
+					cooling-device = <0x95> <0x0> <0x6>;
+				};
+			};
+		};
+		/ {
+			polling-delay-passive = <0x64>;
+			polling-delay = <0x3e8>;
+			sustainable-power = <0x5dc>;
+			thermal-sensors = <0x96>;
+			governor = "power_allocator";
+			/ {
+				/ {
+					temperature = <0x1e848>;
+					hysteresis = <0x3e8>;
+					type = <63 72 69 74 69 63 61 6c 00>;
+				};
+				/ {
+					temperature = <0xfde8>;
+					hysteresis = <0x3e8>;
+					type = "passive";
+				};
+				/ {
+					temperature = <0x124f8>;
+					hysteresis = <0x3e8>;
+					type = "passive";
+					linux,phandle = <0x97>;
+					phandle = <0x97>;
+				};
+			};
+			/ {
+				/ {
+					trip = <0x97>;
+					cooling-device = <0x87> <0x0> <0x3>;
+					contribution = <0x400>;
+				};
+				/ {
+					trip = <0x97>;
+					cooling-device = <0x83> <0x0> <0x3>;
+					contribution = <0x200>;
+				};
+				/ {
+					trip = <0x97>;
+					cooling-device = <0x7f> <0x0> <0x3>;
+					contribution = <0x333>;
+				};
+			};
+		};
+		/ {
+			polling-delay-passive = <0x64>;
+			polling-delay = <0x3e8>;
+			thermal-sensors = <0x98>;
+			governor = <75 73 65 72 5f 73 70 61 63 65 00>;
+			/ {
+				/ {
+					temperature = <0x1e848>;
+					hysteresis = <0x3e8>;
+					type = <63 72 69 74 69 63 61 6c 00>;
+				};
+			};
+		};
+		/ {
+			polling-delay-passive = <0x64>;
+			polling-delay = <0x3e8>;
+			thermal-sensors = <0x99>;
+			governor = <75 73 65 72 5f 73 70 61 63 65 00>;
+			/ {
+				/ {
+					temperature = <0x1e848>;
+					hysteresis = <0x3e8>;
+					type = <63 72 69 74 69 63 61 6c 00>;
+				};
+			};
+		};
+	};
+	/ {
+		compatible = <70 69 6e 65 63 6f 6e 65 2c 73 6f 6e 67 2d 63 61 72 64 00 73 69 6d 70 6c 65 2d 62 75 73 00>;
+		#address-cells = <0x1>;
+		#size-cells = <0x0>;
+		label = <72 74 35 36 36 35 00>;
+		conf-comps = <0x9a> <0x9b> <0x9c> <0x9d>;
+		conf-prefixs = <0x566f6963> <0x65005269> <0x67687400> <0x42540044> <0x4d696300>;
+		widgets = <4d 69 63 72 6f 70 68 6f 6e 65 00 49 6e 74 20 4d 69 63 00 4d 69 63 72 6f 70 68 6f 6e 65 00 42 54 20 4d 69 63 00 4d 69 63 72 6f 70 68 6f 6e 65 00 48 50 20 4d 69 63 00 4d 69 63 72 6f 70 68 6f 6e 65 00 44 4d 69 63 00 48 65 61 64 70 68 6f 6e 65 00 42 54 20 48 65 61 64 70 68 6f 6e 65 00 48 65 61 64 70 68 6f 6e 65 00 48 65 61 64 70 68 6f 6e 65 00 4c 69 6e 65 00 45 61 72 70 69 65 63 65 00 4c 69 6e 65 00 56 6f 69 63 65 20 44 6f 77 6e 6c 69 6e 6b 00 4c 69 6e 65 00 56 6f 69 63 65 20 55 70 6c 69 6e 6b 00 4c 69 6e 65 00 41 45 43 00 53 70 65 61 6b 65 72 00 53 70 65 61 6b 65 72 00>;
+		routing = <0x494e3150> <0x485020> <0x4d696300> <0x494e314e> <0x485020> <0x4d696300> <0x494e3250> <0x496e74> <0x204d6963> <0x494e32> <0x4e00496e> <0x74204d69> <0x6300494e> <0x33500049> <0x6e74204d> <0x69630049> <0x4e334e00> <0x496e7420> <0x4d696300> <0x494e3450> <0x496e74> <0x204d6963> <0x494e34> <0x4e00496e> <0x74204d69> <0x6300444d> <0x69632043> <0x61707475> <0x72650044> <0x4d696300> <0x496e7420> <0x4d696300> <0x4d494342> <0x49415332> <0x485020> <0x4d696300> <0x4d494342> <0x49415331> <0x416e61> <0x6c6f6720> <0x506c6179> <0x6261636b> <0x48504f> <0x4c00416e> <0x616c6f67> <0x20506c61> <0x79626163> <0x6b004850> <0x4f520048> <0x65616470> <0x686f6e65> <0x48504f> <0x55544100> <0x48656164> <0x70686f6e> <0x65004850> <0x4f555442> <0x456172> <0x70696563> <0x65004d4f> <0x4e4f4f55> <0x54004254> <0x20486561> <0x6470686f> <0x6e650042> <0x54204361> <0x70747572> <0x65004254> <0x20506c61> <0x79626163> <0x6b004254> <0x204d6963> <0x537065> <0x616b6572> <0x4f5554> <0x4c005370> <0x65616b65> <0x72005269> <0x67687420> <0x4f55544c> <0x414543> <0x204c6f6f> <0x70626163> <0x6b004145> <0x43005269> <0x67687420> <0x41454320> <0x4c6f6f70> <0x6261636b> <0x414543> <0x566f69> <0x63652055> <0x706c696e> <0x6b00566f> <0x69636520> <0x66383130> <0x37303030> <0x2e70636d> <0x2e706c61> <0x79626163> <0x6b00566f> <0x69636520> <0x66383130> <0x37303030> <0x2e70636d> <0x2e636170> <0x74757265> <0x566f69> <0x63652044> <0x6f776e6c> <0x696e6b00>;
+		controls = <49 6e 74 20 4d 69 63 00 42 54 20 4d 69 63 00 48 50 20 4d 69 63 00 44 4d 69 63 00 42 54 20 48 65 61 64 70 68 6f 6e 65 00 48 65 61 64 70 68 6f 6e 65 00 45 61 72 70 69 65 63 65 00 56 6f 69 63 65 20 44 6f 77 6e 6c 69 6e 6b 00 56 6f 69 63 65 20 55 70 6c 69 6e 6b 00 53 70 65 61 6b 65 72 00>;
+		/ {
+			format = "i2s";
+			frame-master = <0x9e>;
+			bitclock-master = <0x9e>;
+			/ {
+				sound-dai = <0x9f>;
+				linux,phandle = <0x9e>;
+				phandle = <0x9e>;
+			};
+			/ {
+				clocks = <0x2> <0x59>;
+				assigned-clocks = <0x2> <0x59>;
+				assigned-clock-rates = <0x1770000>;
+				sound-dai = <0xa0> <0x2>;
+			};
+		};
+		/ {
+			format = "i2s";
+			frame-master = <0xa1>;
+			bitclock-master = <0xa1>;
+			/ {
+				sound-dai = <0xa2>;
+			};
+			/ {
+				system-clock-frequency = <0x1770000>;
+				sound-dai = <0xa3> <0x0>;
+				linux,phandle = <0xa1>;
+				phandle = <0xa1>;
+			};
+		};
+		/ {
+			format = <64 73 70 5f 61 00>;
+			frame-master = <0xa4>;
+			bitclock-master = <0xa4>;
+			/ {
+				sound-dai = <0xa5>;
+			};
+			/ {
+				system-clock-frequency = <0x1770000>;
+				sound-dai = <0xa3> <0x1>;
+				linux,phandle = <0xa4>;
+				phandle = <0xa4>;
+			};
+		};
+		/ {
+			format = "i2s";
+			frame-master = <0xa6>;
+			bitclock-master = <0xa6>;
+			/ {
+				sound-dai = <0xa7>;
+				linux,phandle = <0xa6>;
+				phandle = <0xa6>;
+			};
+			/ {
+				sound-dai = <0xa8> <0x9b>;
+			};
+		};
+		/ {
+			format = <64 73 70 5f 61 00>;
+			frame-master = <0xa9>;
+			bitclock-master = <0xa9>;
+			hw-param = <31 36 4b 48 7a 20 34 63 68 00>;
+			/ {
+				sound-dai = <0x9a>;
+				linux,phandle = <0xa9>;
+				phandle = <0xa9>;
+			};
+			/ {
+				clocks = <0x2> <0x59>;
+				assigned-clocks = <0x2> <0x59>;
+				assigned-clock-rates = <0x1770000>;
+				sound-dai = <0xa0> <0x0>;
+			};
+		};
+		/ {
+			format = "pdm";
+			frame-master = <0xaa>;
+			bitclock-master = <0xaa>;
+			/ {
+				sound-dai = <0xab>;
+				linux,phandle = <0xaa>;
+				phandle = <0xaa>;
+			};
+			/ {
+				sound-dai = <0x9d>;
+			};
+		};
+		/ {
+			format = <64 73 70 5f 61 00>;
+			frame-master = <0xac>;
+			hw-param = <38 4b 48 7a 20 32 63 68 00>;
+			bitclock-master = <0xac>;
+			/ {
+				sound-dai = <0xa0> <0x4>;
+				linux,phandle = <0xac>;
+				phandle = <0xac>;
+			};
+			/ {
+				sound-dai = <0x9c>;
+			};
+		};
+		/ {
+			compatible = "pinecone,song-dummy";
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0x9c>;
+			phandle = <0x9c>;
+		};
+		/ {
+			compatible = "pinecone,song-dummy";
+			vdd-supply = <0x18>;
+			#sound-dai-cells = <0x0>;
+			linux,phandle = <0x9d>;
+			phandle = <0x9d>;
+		};
+	};
+};

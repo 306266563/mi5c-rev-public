@@ -1,0 +1,8202 @@
+`PA9? 
+@yF @yC$@y A
+$@y`R
+ @y`V
+C C9B
+y@ @y`N
+y@$@y`
+bB@y`>@yaJ@y@
+Q`N@y 
+4a"@9`:@y
+*a~@y
+4`v@y!
+S`z@y
+4`^@y
+S`b@y
+4`j@y
+S`n@y
+S`B@y
+S`J@y
+S`R@y
+S`Z@y
+@k`8`
+ h`8`
+ h"8{
+SBhux
+#`@y$d@y
+y@$@y 8
+58d@9
+9`.@y
+9`N@y
+*a&@9
+*a*@9
+*a.@9
+tb@y-
+`~@ya
+Kaz@y
+Ran@ybz@y
+Rcn@ybb@y
+Kcf@y
+ H`8a
+ H`8a
+TG8AQ
+TAL@Q
+TA$@Q
+4`B@9`
+*dJ@9
+*dJ@9
+5`B@9`
+*dJ@9
+*dJ@9
+j 8  %
+T%hd8
+T%hc8
+T&he8
+T%hc8
+vC9`vC9?
+5`BC9
+SB@@*
+SBx@*
+!H`8b
+ H`8a
+Sb`B*
+Sb@B*!
+H6`"@
+cNA9d
+RcBA9
+TsJBQ
+@yc*@9
+*B$@y
+B(@yo
+Rc(@y%
+RB$@y
+B$@yy
+Rc$@y
+B,@yY
+Rc,@y
+B0@yI
+Rc0@y
+RB$@y
+Rch{x
+RsB7Q
+T h`8
+T"h 8
+S"h x
+Bh`8`
+T! @9
+# @9#
+  E9 
+  E9 
+9  @9
+9  @9
+T ,@9
+  @9`2
+9 $@9`6
+9 (@9`:
+9 ,@9`N
+9  @9
+T $@9
+@9c<P
+b^8"Z
+c4@y%
+7a:@9
+7a>@9
+7aB@9
+!Xbxc
+ 7`2@
+T hc8
+(6`:A
+Tcj`8
+A`UJb
+*c@VJ
+abA9b
+T`bA9
+SFif8
+*#h"8
++@9cd
+!`C*" 
+!`C*c\P
+*B`A*!\P
+*B`A*!\P
+*c`B*
+*c`A*!\P
+!Hc8c
+bHb8c
+T@Kx8a
+ h:8Z
+*BP@9
+ah`8a
+$@@9?
+B9`Z@
+Tax@Lf
+L@x@L
+x(N!x(N
+T@x@L
+H(NBh(N@x
+q"H(NBh(NAx
+H(NBh(N@x@L"H(NB
+X(NBx(N@x
+q"X(NBx(NAx
+X(NBx(N@x@L"X(NB
+h(N&p
+L J(N
+h(N@H(N
+q`H(N
+y@L J(N
+h(Nqx@L
+h(NB@
+h(N`J(N
+h(N&p
+L J(N
+h(NB@
+h(N@J(N
+h(N`J(N
+Z(N!x(N
+Z(NRz(N
+q Z(N
+x(N!Z(N!x(N2Z(NRz(N
+Z(N!x(N
+Z(NRz(N
+x(N!Z(N!x(N2Z(NRz(Nq
+Z(N!x(N
+Z(NRz(N
+Z(N!x(N
+Z(NRz(N
+Z(N!x(N
+Z(NRz(N
+Z(N!x(N
+Z(NRz(N
+q!Z(N!x(N2Z(NRz(N
+Z(N!x(N
+Z(NRz(N!Z(N!x(N2Z(NRz(N
+Z(N!x(N
+Z(NRz(N_
+Z(N!x(N
+Z(NRz(N
+Z(N!x(N
+Z(NRz(Nq
+J(N!h(N
+J(NRj(N
+q J(N
+h(N!J(N!h(N2J(NRj(N
+J(N%h(N
+J(NRj(N
+N$J(N
+h(N%J(N
+2J(NQj(N
+J(N1j(Nc
+J(N1j(N 
+J(N1j(N
+J(N!h(N
+q J(N
+h(N!J(N!h(N
+J(N!h(N J(N
+h(N!J(N!h(N
+J(N!h(N
+J(N!h(NB
+J(N!h(Nc
+1|@L3
+OsVyO#B
+0NcTAORB
+@LsVyO1
+O6|@L
+LsVyO
+GHASH for ARMv8, CRYPTOGAMS by <appro@openssl.org>
+(@L$ 
+SHA1 block transform for ARMv8, CRYPTOGAMS by <appro@openssl.org>
+J))BJ
+JJ)CJ
+Jk)DJ
+J!(JJ
+JB(KJ
+Jc(LJ
+SHA256 block transform for ARMv8, CRYPTOGAMS by <appro@openssl.org>
+^qx@L
+D7q/;M
+SHA512 block transform for ARMv8, CRYPTOGAMS by <appro@openssl.org>
+$*Dh 8
+2Hi'8c|
+h$8B|
+@Ha8a
+@Xaxa
+ H`8a
+ H`8a
+ H`8a
+ X`xa
+TbHb8e
+AHa8b
+Tdha8!
+Tdha8!
+Tdha8!
+Tdha8!
+j|8"h 8
+j|8"h 8
+2`j!8
+T#hs8
+*a$@9
+*a @9
+*a,@9
+*a4@9
+*a0@9
+*a<@9
+aD@9`H@9
+*a@@9
+*aL@9
+*aT@9
+*aP@9
+*a\@9
+*ad@9
+*a`@9
+*al@9
+*at@9
+*ap@9
+*a|@9
+ X@9`
+T&hd8
+jc8`kc8
+R`k$8
+ H`8a
+T hb8
+4&hb8`
+4Dh`8
+h8!hd8h
+T#$@xB
+T#$@x
+T%h`8
+_80 _8r
+/0_8T
+-P_80
+T%h`8
+Z$hc8c
+T`B@9
+T`K`8a
+ CN9s
+Bhc8_
+ H`8a
+aj{8s
+Taj{8s
+*!`@*
+*!`@*
+*!`@*
+*!`@*
+*!`@*
+*!`@*
+T'hb8
+T&hb8
+T&x`x
+xbxex"xB
+hb8eh"8B
+@Ha8a
+q@ Cz
+`(Az` Dz`
+(6($A
+_8(hi8
+h"8?$
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4aj"8B
+4aj"8B
+5kj"8B
+he8ej 8
+*cj"8`
+dhd8D
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+Raj 8`
+h$8#h$8
+T#hs8
+T$hc8
+Bhd8C
+che8J
+usbc_abies
+vdd_display
+vdd_vsn
+vdd_vsp
+vdd_gpu
+vdd_cluster1
+vdd_ctp
+vdd_dsiphy
+abies-evb
+altun
+tanggula
+vdd_usbphy
+vdd_usbotg
+vdd_main
+mmc1_abies
+memctl_abies
+intr_abies
+gpio_key_volumedown
+gpio_key_volumeup
+dsi_isp_ctl_abies
+dsi_abies
+fb0_abies
+backlight
+usbc_banks
+vdd_ctp_io
+vdd_dsiphy_0p8
+banks-evb
+godwin
+jetfire
+mmc1_banks
+memctl_banks
+intr_banks_m
+intr_banks
+dsi_isp_ctl_banks
+dsi_banks
+fb0_banks
+uart3
+timer
+reset_mmc1_ds
+reset_mmc1
+power
+memblk
+efuse
+%s:%d: Unsupport format!
+%s:%d: interface backlight on failed!
+%s:%d: Can't allocate mem for display!
+%s:%d: disp: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: device = %s lcdid = 0x%x, lcd at %d!
+%s:%d: interface init failed!
+%s:%d: interface screen on failed!
+%s:%d: dsc fini !
+%s:%d: Error: picture = %dx%d has to be multiple of slice = %dx%d
+%s:%d: Invalid dsc parameters!
+%s:%d: Failed to get vdd_dsiphy!
+%s:%d: Failed to enable vdd_dsiphy!
+%s:%d: dsc: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: Failed to disable vdd_dsiphy!
+%s:%d: dsc0 init !
+%s:%d: dsc reg [0x%x] = 0x%x
+%s:%d: dsc1 init !
+%s:%d: dsi isp ctl fini !
+%s:%d: Failed to get %s!
+%s:%d: Failed to enable %s!
+%s:%d: Failed to disable %s!
+%s:%d: dsictl: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: Failed to power on display subsystem!
+%s:%d: dsi-ctl version is: 0x%x
+%s:%d: Failed to alloc interrupt mandatory param!
+%s:%d: dsi isp ctl init !
+%s:%d: reg [0x%x] = 0x%x
+%s:%d: Failed to find hsfreq mapping table!
+dsi_isp_ctl
+cpuid
+token
+orange
+logging
+enforcing
+/chosen/bootargs
+ androidboot.soc-class=%u
+ androidboot.soc-type=%u
+ androidboot.soc-id=%u
+ androidboot.soc-rev=%u
+serialno
+ androidboot.serialno=%s
+ androidboot.cpuid=%s
+secure-boot
+ androidboot.secureboot=%u
+ androidboot.cpub-freq=%u
+corner-info
+ androidboot.corner-info=%u
+ androidboot.gpu-volt=%u
+ androidboot.cpul-volt=%u
+/chosen/efuse-version
+/chosen/soc-class
+/chosen/soc-type
+/chosen/soc-id
+/chosen/soc-rev
+/chosen/speed-level
+/chosen/gpu-volt
+/chosen/gpu-freq
+/chosen/gpu-leak
+/chosen/cpul-volt
+/chosen/cpul-freq
+/chosen/cpul-leak
+/chosen/cpub-volt
+/chosen/cpub-volt-boost
+/chosen/cpub-freq
+/chosen/cpub-leak
+ androidboot.verifiedbootstate=%s
+ERROR: Can't append verifiedbootstate to /chosen/bootargs
+ androidboot.veritymode=%s
+ERROR: Can't append veritymode to /chosen/bootargs
+/soc-classes
+/soc-types
+/soc-ids
+0x%06x%08x
+0x00000012345678
+skip-verify
+0x%08x%06x
+die-y
+die-x
+wafer-id
+lot-id
+pubkey-hash
+oem-keystore
+unlock-keystore
+oem secureboot 
+Invalid pubkey hash
+gpio_key
+%s:%d: change clock: %d %d 0x%08x
+%s:%d: wake up failed
+/memory/reg
+%s:%d: memctl init timeout
+%s:%d: DDR TEST FAIL: addr:0x%llx read value:0x%llx, pattern:0x%llx
+%s:%d: read again:%llx
+%s:%d: test pattern pass:0x%llx, final addr=0x%llx
+%s:%d: clk setting before dvfs = %x
+clk setting after dvfs = %x
+%s:%d: read mr timeout
+Read memctl training result:
+%s:%d: ERROR: No ddr partition found
+Found memctl training result:
+Version: %d
+PVTP: 0x%x
+vddq: %d
+Not found memctl training result:
+gate result:
+%d %08x 
+gate window:
+rddqs rise result:
+s %d: %d %d %d %d %d %d %d %d
+rddqs fall result:
+rqdqs rise window:
+rqdqs fall window:
+write dqs result:
+%d %x 
+write dqs window:
+write dm result:
+write dm window:
+write dq result:
+write dq window:
+vref value: %x
+memctl
+%s:%d: gpu_volt:%d cpul_volt:%d cpub_volt:%d
+%s:%d: Failed to get vdd_main regulator
+vdd_ddr
+%s:%d: Failed to get vdd_ddr regulator
+%d: pad calibration value:%x
+%s:%d: PVTP_VALUE:%x
+training data in storage was damaged!!!
+vddq value:%d
+%s:%d: mr5 read error
+%s:%d: mr6 read error
+%s:%d: mr7 read error
+%s:%d: mr8 read error
+mid %x, rev1 %x, rev2 %x, density %x
+###############################################
+Freq in training result doesn't match %d %d
+%s:%d: freq select %d is not match with training copy %d
+RISE WINDOW TOO SMALL:%d
+FALL WINDOW TOO SMALL:%d
+F %d training failed! %d %d
+Training retries too many times, abort
+F %d c %d training result:
+%s:%d: unsupported density value
+%d: gate result too small! do the training again
+ddr test fail!!
+memctl_training_result
+print memctl training result
+%s:%d: freq %d clk %d div %d
+%s:%d: change clock: %d %d %d
+%s:%d: soc_class invalid:%d
+%s:%d: Failed to get vddq regulator
+%s:%d: soc_class: %d
+%s:%d: soc_type: %d
+%s:%d: soc_rev: %d
+%s:%d: P %8x 0x08
+%s:%d: P %8x 0x1da
+%s:%d: P %8x 0x00000017
+%s:%d: P %8x 0x87070707
+%s:%d: run training at freq: %d
+%s:%d: load firmware imem
+%s:%d: load firmware mb
+%s:%d: firmware mb is not found!!!
+%s:%d: load fw mb failed: %x
+%s:%d: mr mismatch in ctl and phy:%x ctl:%x phy:%x
+%s:%d: run firmware
+%s:%d: *******************CHAN %d******************
+[MAJOR MESSAGE]%08x
+[STREAM MESSAGE]%08x 
+%s:%d: ********************************************
+%s:%d: num of phy common registers:%d
+%s:%d: num of phy freq registers:%d
+c %d: %08x %08x
+c %d f %d: %08x %08x
+%s:%d: load pie image failed: %x
+%s:%d: wait SWSTAT complete
+%s:%d: wait reg 1bc complete
+%s:%d: STAT val: %x
+%s:%d: wait STAT complete
+checksum len:%d
+HWFFCSTAT: 0x%x
+%s:%d: read mr5 error
+%s:%d: mid %x
+%s:%d: read mr6 error
+%s:%d: rev1 %x
+%s:%d: read mr7 error
+%s:%d: rev2 %x
+%s:%d: density %x
+interleaved size %d
+interleaved verify pass
+%s:%d: ddr test start
+%s:%d: ddr test pass
+%s:%d: Ramdump bit set. Ignore ddr test
+%s:%d: load firmware dmem
+%s:%d: send command failed !
+%s:%d: Failed to screen off!
+%s:%d: Failed to screen on!
+%s:%d: Failed to send init command!
+%s:%d: Failed to get %s
+%s:%d: Failed to set %s voltage to %d uv!
+%s:%d: Failed to get %s voltage
+%s:%d: Set %s to %d uv!
+%s:%d: Not equal Set %s to %d uv, but get %d uv!
+%s:%d: Failed to enable %s
+%s:%d: Failed to disable %s
+%s:%d: dsi event %d occurred!
+%s:%d: phy reset !
+%s:%d: Failed in power off!
+%s:%d: Failed in power on!
+%s:%d: can't allocate mem for dsi component!
+%s:%d: can't allocate mem for dsi interface!
+%s:%d: display interface register failed!
+%s:%d: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: Can't find lcd setting!
+%s:%d: error opening DSI0 host instance %d
+%s:%d: error when DSI0 register event %d!
+%s:%d: error opening DSI1 host instance %d
+%s:%d: error when DSI1 register event %d!
+%s:%d: power on vdd_dsiphy_0p8 failed!
+%s:%d: dsi: frequency out of range!
+%s:%d: dsi0: error configurating video err %d!
+%s:%d: dsi1: error configurating video err %d!
+%s:%d: dsi0: error configurating cmd err %d
+%s:%d: dsi1: error configurating cmd err %d
+%s:%d: Failed to get led device!
+mipi version is 0x%x
+driver does not support this core version 0x%x
+invalid instance
+DSI 0x%x:0x%x
+invalid buffer
+invalid color coding
+resolution can't be sent to display through current settings!
+sent > input payload. complemented with zeroes
+Overflow - input > sent. payload truncated
+send cmd: Failed to wait for Payload Tx fifo not full!
+send cmd: Failed to wait for pad Tx fifo not full!
+send cmd: Failed to wait for fifo not full!
+send cmd: Failed to wait for command fifo empty!
+invalid DCS command
+read back: rx command timed out
+read back: wait fifo not full failed!
+invalid GEN command
+error setting up command video - colour depth
+error setting up command video - set column address
+error setting up command video - set page address
+stat %x, mask %x
+D-PHY: Approximated Frequency: %d KHz
+invalid colour configuration
+undefined DCS Read packet type
+undefined Generic Read packet type
+undefined type
+outvact_lpcmd_time = %d
+invact_lpcmd_time = %d
+%s:%d: Invalid argument: total phases = %d
+/chosen/storage
+/chosen/mmc-400k-rphase
+%s:%d: DMA_RESET reset timeout:0x%x
+%s:%d: Buffer allocate failed for write!
+%s:%d: mmc send command timeout:0x%x
+%s:%d: set mmc clock(%d) fail
+%s:%d: Can't alloc mem for host
+%s:%d: Failed to allocate dma buffer!
+%s:%d: Failed to allocate clock table array!
+%s:%d: CONTROLLER_RESET reset timeout:0x%x
+%s:%d: wait for data over time out status_word = 0x%x!
+%s:%d: error :0x%x, cmdidx = %d
+mmc-400k-sample-delay
+%s:%d: dll %d fail!
+%s:%d: dll %d pass!
+%s:%d: final start = %d, end = %d
+%s:%d: sdb_num = %d
+%s:%d: Wait for data strobe OK encoder = 0x%x!
+%s:%d: write sdn_num << 16 = 0x%x
+%s:%d: Wait for data strobe ready timeout!
+%s:%d: Final select encoder = 0x%x
+%s:%d: Failed to do dll tuning for HS400!
+platform_init0
+led_green
+led_red
+CRASH: starting debug shell... (reason = %d)
+%s:%d: dpi init called!
+%s:%d: dpi screen on!
+%s:%d: dpi screen off!
+%s:%d: dpi power up!
+%s:%d: dpi power off!
+%s:%d: can't allocate mem for dpi interface!
+DEBUG ASSERT FAILED at (%s:%d): %s
+platform/song/tzc400.c
+((filters >> tzc->num_filters) == 0) && (region < tzc->num_regions)
+((region_top <= ((9223372036854775807LL * 2ULL + 1ULL) >> (64 - tzc->addr_width))) && (region_base < region_top))
+((region_base | (region_top + 1)) & (4096 - 1)) == 0
+sec_attr <= TZC_REGION_S_RDWR
+%s:%d: read_dme: wait for DW_UFS_UIC_CMD_READY timeout!
+%s:%d: read_dme: wait for DW_UFS_UCCS timeout!
+%s:%d: read_dme: need check!
+%s:%d: Failed to set 0x4020 to 0
+%s:%d: Failed to set 0x3000
+%s:%d: Failed to set 0x3001
+%s:%d: Failed to set 0x4021
+%s:%d: Failed to set 0x4022
+%s:%d: Failed to set 0x4023
+%s:%d: Failed to set 0x4025
+%s:%d: Failed to set 0x402b
+%s:%d: Failed to set 0x4020 to 1
+%s:%d: Failed to set peer 0x4020 to 0
+%s:%d: Failed to set peer 0x3000
+%s:%d: Failed to set peer 0x3001
+%s:%d: Failed to set peer 0x4021
+%s:%d: Failed to set peer 0x4022
+%s:%d: Failed to set peer 0x4023
+%s:%d: Failed to set peer 0x4025
+%s:%d: Failed to set peer 0x402b
+%s:%d: Failed to set peer 0x4020 to 1
+%s:%d: UFS PMC txG %d rxG %d txL %d rxL %d mode %x rate %d
+%s:%d: reset usb controller timeout!
+%s:%d: DCD timeout
+%s:%d: port type = %d
+display_de_layer_set
+display_dev_init
+display_get_dc_cfg_id
+display_get_controller_config
+display_draw
+dsc_commit_setting
+dsc_get_para_config
+dsc_init_cfg
+dsc_dump_reg
+dsc_fini
+dsc_dphy_power_ctrl
+dsc_get_cfg_id
+dsi_isp_ctl_init
+dsc_init
+dsi_isp_ctl_get_hs_freq_index
+dsi_isp_ctl_dump_reg
+dsi_isp_power_ctrl
+dsi_isp_ctl_get_func_cfg_id
+dsi_isp_ctl_get_func_config
+dsi_isp_ctl_fini
+w1BU&
+California1
+San Narciso1
+Yoyodyne, Inc.1
+Yoyodyne Mobility1
+Yoyodyne1#0!
+yoyodyne@example.com0
+150922092921Z
+430207092921Z0
+California1
+San Narciso1
+Yoyodyne, Inc.1
+Yoyodyne Mobility1
+Yoyodyne1#0!
+yoyodyne@example.com0
+w1BU&
+Y.<K<
+keystore
+Kl&?}
+$[P>bZ
+oJ[!qr9
+California1
+Mountain View1
+Android1
+Android1
+Android1"0 
+android@android.com0
+151013033156Z
+430228033156Z0
+California1
+Mountain View1
+Android1
+Android1
+Android1"0 
+android@android.com0
+om&Kcse
+p;L+C
+keystore
+u]\kAY
+memctl_init_chan_start
+memctl_training
+memctl_change_freq_by_copy
+memory_test2
+memctl_write_training_result
+memctl_read_mr
+cmd_print_training_result
+memory_test2
+memctl_init_chan_prepare
+memctl_init
+memctl_change_clock
+dsi_param_init
+memctl_fill_parameter_reg_layout
+memctl_get_clk_setting
+memctl_init
+memctl_change_clock
+dsi_interface_power_ctrl
+memctl_load_fw_mb
+bcw_init_chan
+dsi_get_display_mode
+dsi_interface_backlight_ctrl
+dsi_phy_power_ctrl
+dsi_interface_power
+dsi_interface_cmds
+dsi_event_cb
+dsi_interface_screen
+dsi_init
+dsi_interface_init
+mmc_reset_idmac
+dsi_get_lcd_id
+dsi_ctrl_init
+mmc_select_phase
+mmc_set_clock
+mmc_reset_controller
+mmc_set_ios
+mmc_reset_fifo
+mmc_init
+mmc_send_cmd
+mmc_wait_ds_ready
+mmc_issue_cmd
+mmc_dll_tuning
+mmc_alloc_align_buffer
+dpi_interface_init
+dpi_interface_power
+dpi_interface_screen
+dpi_init
+ufs_send_dme_command
+ufs_set_power_mode
+ufs_connection_setup
+usbc_reinitialize
+usbc_reinitialize
+usbc_chgdet_transition
+arch/arm64/arch.c
+IS_ALIGNED(user_stack_top, 16)
+iframe %p:
+x0  0x%16llx x1  0x%16llx x2  0x%16llx x3  0x%16llx
+x4  0x%16llx x5  0x%16llx x6  0x%16llx x7  0x%16llx
+x8  0x%16llx x9  0x%16llx x10 0x%16llx x11 0x%16llx
+x12 0x%16llx x13 0x%16llx x14 0x%16llx x15 0x%16llx
+x16 0x%16llx x17 0x%16llx x18 0x%16llx x19 0x%16llx
+x20 0x%16llx x21 0x%16llx x22 0x%16llx x23 0x%16llx
+x24 0x%16llx x25 0x%16llx x26 0x%16llx x27 0x%16llx
+x28 0x%16llx x29 0x%16llx lr  0x%16llx usp 0x%16llx
+elr 0x%16llx
+spsr 0x%16llx
+unhandled syscall vector
+instruction abort: PC at 0x%llx
+data fault: PC at 0x%llx, FAR 0x%llx, iss 0x%x (DFSC 0x%lx)
+data fault: PC at 0x%llx, FAR 0x%llx, iss 0x%x
+unhandled synchronous exception
+ESR 0x%x: ec 0x%x, il 0x%x, iss 0x%x
+invalid exception, which 0x%x
+arch: 
+sp 0x%lx
+bad page table paddr 0x%lx
+%s:%d: not page aligned
+%s unimplemented
+%s:%d: page table entry already in use, index 0x%lx, 0x%llx
+%s:%d: failed to allocate page table
+arch/arm64/mmu.c
+aspace->tt_virt
+is_valid_vaddr(aspace, vaddr)
+index < MMU_KERNEL_PAGE_TABLE_ENTRIES_TOP
+index < MMU_USER_PAGE_TABLE_ENTRIES_TOP
+%s:%d: vaddr 0x%lx, size 0x%lx out of range vaddr 0x%lx, size 0x%lx
+%s:%d: page table is NULL
+IS_PAGE_ALIGNED(vaddr)
+IS_PAGE_ALIGNED(paddr)
+size > PAGE_SIZE
+base + size - 1 > base
+base == KERNEL_ASPACE_BASE
+size == KERNEL_ASPACE_SIZE
+base >= ~0UL << MMU_USER_SIZE_SHIFT
+(aspace->flags & ARCH_ASPACE_FLAG_KERNEL) == 0
+arm64_mmu_unmap
+arm64_mmu_get_page_table
+arch_mmu_query
+arm64_mmu_map_pt
+arm64_mmu_map
+top/init.c
+start_level > 0
+INIT: cpu %d, calling hook %p (%s) at level %#x, flags %#x
+top of bootstrap2()
+initializing platform
+initializing target
+calling apps_init()
+welcome to lk
+boot args 0x%lx 0x%lx 0x%lx 0x%lx
+initializing heap
+calling constructors
+creating bootstrap completion thread
+bootstrap2
+starting app %s
+flash write failure
+failed to erase partition
+ERROR: Fail to load recovery image
+ERROR: Fail to load boot image
+ERROR: Could not allocate the memory.
+ERROR: Could not do normal boot. Reverting to fastboot mode.
+erase:
+flash:
+continue
+stage
+secondboot
+boot image verify failure
+aboot
+writing %d bytes to '%s'
+partition '%s' updated
+usb_read() queue failed
+usb_read() transaction failed
+usb_write() queue failed
+usb_write() transaction failed
+rebooting the device(%d)
+fastboot: processing commands
+fastboot: %s
+unknown reason
+unknown command
+fastboot: oops!
+fastboot: idle for 60 seconds, rebooting now
+DATA%08x
+data too large
+Device unlocked: %s
+Device already : unlocked!
+Token verification failed
+Device already : locked!
+Device efuse secureboot disabled: always unlocked!
+device is locked, erasing is not allowed
+device is locked, flashing is not allowed
+fastboot_flash() out of memory
+fastboot_flash() dpc failed
+swordfish
+fastboot_init()
+max-download-size
+getvar:
+download:
+upload:
+reboot
+reboot-bootloader
+oem reboot-romboot
+oem reboot-recovery
+flashing unlock
+flashing lock
+oem unlock
+oem lock
+oem device-info
+product
+kernel
+fastboot
+Google
+Android
+shell
+src %p, dst %p
+src2 %p, dst2 %p
+failed to allocate all the buffers
+not enough arguments:
+%s validate <routine>
+%s bench <routine>
+validate
+memcpy
+testing memcpy for correctness
+srcalign %zu
+error! srcalign %zu, dstalign %zu, size %zu
+memset
+testing memset for correctness
+align %zd
+error! align %zu, c 0x%hhx, size %zu
+bench
+memcpy speed test
+srcalign %zu, dstalign %zu: 
+   null memcpy %u msecs
+libc memcpy %u msecs, %llu bytes/sec; 
+my memcpy %u msecs, %llu bytes/sec; 
+memset speed test
+libc memset %u msecs, %llu bytes/sec; 
+my memset %u msecs, %llu bytes/sec; 
+stringtests
+string
+memcpy tests
+failed to allocate buffer
+took %u cycles overhead to loop %u times
+took %u cycles to manually clear a buffer using wordsize %d of size %u %d times (%u bytes), %f bytes/cycle
+took %u cycles to manually clear a buffer of size %u %d times 8 words at a time (%u bytes), %f bytes/cycle
+took %u cycles to memset a buffer of size %u %d times (%u bytes), %f bytes/cycle
+took %u cycles to memcpy a buffer of size %u %d times (%u source bytes), %f source bytes/cycle
+buf %p, size %zu
+took %llu usecs to clean %d bytes (cold)
+took %llu usecs to clean %d bytes (hot)
+testing cache
+cache_tests
+test/bench the cpu cache
+running basic tests...
+%d != %d (%s:%d)
+app/tests/cbuf_tests.c
+abcdefgh
+ijklmnop
+XXXXXXXX
+running random tests...
+%d not <= %d (%s:%d)
+cbuf tests passed
+%u cycles per current_time()
+%u cycles per current_time_hires()
+making sure time never goes backwards
+testing current_time()
+WARNING: time ran backwards: %lu < %lu
+testing current_time_hires()
+WARNING: time ran backwards: %llu < %llu
+making sure current_time() and current_time_hires() are always the same base
+WARNING: current_time() ahead of current_time_hires() %lu %llu
+counting to 5, in one second intervals
+measuring cpu clock against current_time_hires()
+%u cycles per second
+fibo %lu
+error creating thread for fibo %d
+not enough args
+took %u msecs to calculate
+floating point test:
+creating %u floating point threads
+float %u
+float thread %u returns %d, val %f
+the above values should be close
+float_tests
+floating point test
+ERROR at %p: should be 0x%x, is 0x%x
+pattern 0x%08x
+test 1: simple address write, read back
+test 2: write patterns, read back
+test 3: moving inversions with patterns
+done with tests
+usage: %s <length>
+usage: %s <base> <length>
+invalid length
+memtest
+error %d allocating test region
+physical address 0x%lx
+got buffer at %p of length 0x%lx
+NOTE: leaked memory
+mem_test
+test memory
+numbers:
+int8:  %hhd %hhd %hhd
+uint8: %hhu %hhu %hhu
+int16: %hd %hd %hd
+uint16:%hu %hu %hu
+int:   %d %d %d
+uint:  %u %u %u
+long:  %ld %ld %ld
+ulong: %lu %lu %lu
+longlong: %lli %lli %lli
+ulonglong: %llu %llu %llu
+ssize_t: %zd %zd %zd
+usize_t: %zu %zu %zu
+intmax_t: %jd %jd %jd
+uintmax_t: %ju %ju %ju
+ptrdiff_t: %td %td %td
+ptrdiff_t (u): %tu %tu %tu
+uint8: %hhx %hhx %hhx
+uint16:%hx %hx %hx
+uint:  %x %x %x
+ulong: %lx %lx %lx
+ulong: %X %X %X
+ulonglong: %llx %llx %llx
+usize_t: %zx %zx %zx
+alt/sign:
+uint: %#x %#X
+int: %+d %+d
+int: % d %+d
+formatting
+int: a%8da
+int: a%9da
+int: a%-9da
+int: a%10da
+int: a%-10da
+int: a%09da
+int: a%010da
+int: a%6da
+a%1sa
+a%9sa
+a%-9sa
+a%5sa
+thisisatest
+%0+3d
+%010s
+%-10s
+%-010s
+ returned %d
+abcde
+abcdef
+0123456789abcdef012345678
+sprintf returns %d
+snprintf returns %d
+floating point printf tests
+0x%016llx %f %F %a %A
+printf_tests
+test printf
+printf_tests_float
+test printf with floating point
+thread_tests
+test the scheduler
+port_tests
+test the ports
+clock_tests
+test clocks
+miscellaneous benchmarks
+threaded fibonacci
+spinner
+create a spinning thread
+cbuf_tests
+test lib/cbuf
+%p: in this thread. rq %d
+sleeper %p
+join tester starting
+join tester exiting with result %ld
+mutex_zerotimeout_thread acquiring mutex %p with zero second timeout
+mutex_acquire_timeout returns with TIMEOUT
+mutex_acquire_timeout returns %d
+mutex_timeout_thread acquiring mutex %p with 1 second timeout
+event signaler pausing
+done signaling event
+took %u cycles to yield %d times, %u per yield, %u per yield per thread
+semaphore producer %p starting up, running for %d iterations
+testing thread_join/thread_detach
+creating and waiting on thread to exit with thread_join
+join tester
+thread magic is 0x%x (should be 0x%x)
+thread_join returns err %d, retval %d
+thread magic is 0x%x (should be 0)
+creating and waiting on thread to exit with thread_join, after thread has exited
+creating a thread, detaching it, let it exit on its own
+creating a thread, detaching it after it should be dead
+thread magic is 0x%x
+exiting join tester server
+semaphore consumer %p starting up, running for %u iterations
+semaphore consumer %p done
+event waiter starting
+%p: waiting on event...
+%p: event_wait() returned error
+%p: done waiting on event...
+%s:%d: add %d, %d iterations
+%s:%d: exiting, old count %d
+exiting ts %lld
+mutex tester thread %p starting up, will go for %d iterations
+someone else has messed with the shared data
+sleeper
+preinitialized mutex:
+mutex tester
+done with simple mutex tests
+testing mutex timeout
+mutex timeout tester
+done with mutex tests
+preinitialized event:
+event tests starting
+event signaler
+event waiter 0
+event waiter 1
+event waiter 2
+event waiter 3
+destroying event
+event tests done
+quantum tester 0
+quantum tester 1
+quantum tester 2
+quantum tester 3
+context switch idle
+context switch 2a
+context switch 2b
+context switch 4a
+context switch 4b
+context switch 4c
+context switch 4d
+preinitialized semaphore:
+semaphore consumer
+semaphore producer
+semaphore tests successfully complete
+semaphore tests failed: %d != %d
+testing spinlock:
+app/tests/thread_tests.c
+!arch_ints_disabled()
+seems to work
+%u cycles to acquire/release lock %u times (%u cycles per)
+%u cycles to acquire/release lock w/irqsave %u times (%u cycles per)
+testing atomic routines
+atomic tester 1
+atomic tester 2
+atomic count == %d (should be zero)
+testing preemption
+preempt tester
+done with preempt test, above time stamps should be very close
+testing real time preemption
+done with real-time preempt test, above time stamps should be 1 second apart
+creating thread join server thread
+join tester server
+thread_join returns err %d, retval %d (should be 0 and 55)
+usage: %s <priority> <rt>
+ping_port
+thread: could not open port, status = %d
+pong_port
+thread: could not read port, status = %d
+thread: could not write port, status = %d
+grp_ctrl
+could not make group, status = %d
+unknown context %p
+unknown command %d
+unexpected context count %d
+group watcher shutdown
+failed to close read port, status = %d
+could not create port, status = %d
+worker1
+worker2
+two_threads_basic test, %d passes
+unexpected data in packet, loop %d
+unexpected packet, status = %d
+two_threads_basic master shutdown
+could not close port, status = %d
+could not destroy port, status = %d
+child thread exited with %d
+g_watcher
+tst_port1
+tst_port2
+receiver
+sh_prt1
+sh_prt0
+expected not to find port, status = %d
+reading from port:
+bad context! = %p
+expected timeout, status = %d
+invalid read count = %d
+invalid write count = %d
+expected buffer error, status =%d
+expected bad handle error, status = %d
+could not close read port, status = %d
+could not close write port, status = %d
+single_thread_basic : ok
+all tests passed
+test failed at line %d
+atomic_tester
+dev/driver.c
+dev->driver
+block
+i2c%d
+netif
+battery
+gpio %u: %d
+gpio set <gpio #> <value>
+gpio get <gpio #>
+gpio cfg <gpio #> [flags: 
+commands for manipulating system gpios
+input
+output
+rising
+falling
+pullup
+pulldown
+%s read_reg <bus> <i2c address> <register>
+%s write_reg <bus> <i2c address> <register> <val>
+read_reg
+i2c_read_reg err %d, val 0x%hhx
+write_reg
+i2c_write_reg err %d
+unrecognized subcommand
+i2c read/write commands
+arm_gic_resume_cpu
+redistributor can't be found
+%s: distibutor is off, calling arm_gic_init instead
+arm_gic_resume_cpu
+arm_gic_suspend_cpu
+arm_gic_init_percpu
+Invalid keycode posted: %d
+Invalid keycode requested: %d
+HJJLNNNN
+mmc_set_drv_type
+mmc_do_tuning
+mmc_block_erase
+mmc_write_blocks
+mmc_block_init
+mmc_send_status
+%s:%d: Status Error: 0x%08X
+%s:%d: Timeout waiting card ready
+%s:%d: phase %d fail
+%s:%d: phase %d pass
+%s:%d: Too many phases pass, change to next drive type!
+%s:%d: raw drive strength = 0x%x
+%s:%d: set to drive type %d failed!
+%s:%d: set to drive type %d successfully!
+%s:%d: Failed to choose phase!
+%s:%d: Final select phase = %d
+%s:%d: no mmc device at slot %s
+%s:%d: MMC: block number 0x%llx exceeds max(0x%llx)
+%s:%d: mmc fail to send stop cmd
+%s:%d: mmc write failed
+%s:%d: switch to bus width %d failed
+%s:%d: offset or count not align with erase group size, pad it!
+%s:%d: pad_off_blk = %zd, pad_cnt_blk = %zd!
+%s:%d: No mem allocated for padding!
+%s:%d: pad offset write fail!
+%s:%d: pad size write fail!
+%s:%d: erase offset = %llx, erase_count = %ld
+%s:%d: 
+Caution! Your devices Erase group is 0x%x
+The erase range would be change to 0x%llx~0x%llx
+%s:%d: fail erase start!
+%s:%d: fail erase end!
+%s:%d: fail erase!
+%s:%d: mmc erase failed
+%s:%d: Fail to erase partition!
+%s:%d: No config found!
+%s:%d: Failed to allocate cacheline align buffer for ext_csd!
+%s:%d: MMC: no card present
+%s:%d: Card did not respond to voltage select!
+%s:%d: MMC: SET_DSR failed
+%s:%d: eMMC spec has not defined such sector size!
+%s:%d: card_caps & host_caps = 0x%x
+%s:%d: Failed to set bus width!
+%s:%d: Failed to switch to hs200 timing!
+%s:%d: Failed in tuning!
+%s:%d: switch to high-speed from hs200 failed
+%s:%d: switch to bus width for hs400 failed
+%s:%d: switch to hs400 failed
+%s:%d: Man %06x Snr %04x%04x
+%s:%d: %c%c%c%c%c%c
+%s:%d: %d.%d
+%s:%d: Failed to select hs400!
+mmc_erase_t
+mmc_berase
+mmc_block_read
+mmc_start_init
+mmc_select_hs400
+mmc_block_write
+mmc_startup
+mmc_read_blocks
+mmc_bread
+mmc_select_bus_width
+mmc_block_get_size
+mmc_block_get_count
+mmc_create
+lp8758_get_voltage
+lp8758_regulator_init
+%s:%d: i2c read%x fail%d
+%s:%d: i2c write%x fail%d
+%s:%d: gpio%d config fail%d
+%s:%d: enable regulator %s failed %d
+%s:%d: lp8758 bus=%d addr=%x ver=%x
+%s:%d: uV%d not valid
+lp8758
+%s:%d: invalid device id 0x%x
+%s:%d: set regulator %s failed %d
+%s:%d: write 0x29 failed: %d
+%s:%d: lp8759 bus=%d addr=%x ver=%x
+lp8759
+%s:%d: bus%d addr%x ver%x
+tps62366
+%s:%d: ctrl pin not set
+%s:%d: i2c read 0x0 fail%d
+%s:%d: bus=%d addr=%x
+tps65132
+%s:%d: brightness %d
+%s:%d: pwn enable failed %d
+%s:%d: pwm device not found
+%s:%d: tps61136 initiated
+tps61163
+%s:%d: i2c read version fail%d
+%s:%d: invalid vendor id:0x%x
+%s:%d: i2c read flag fail%d
+%s:%d: i2c write 0x9 fail%d
+%s:%d: i2c write 0x2 fail%d
+%s:%d: lm36274 bus=%d addr=%x
+%s:%d: invalid brightness %d
+%s:%d: i2c write 0x8 fail%d
+%s:%d: i2c write 0x4 fail%d
+%s:%d: i2c write 0x5 fail%d
+lm36274_bl
+lm36274_lcm
+%s:%d: invalid version %d
+%s:%d: i2c write 0x10 fail%d
+%s:%d: i2c write 0x16 fail%d
+%s:%d: i2c write 0x1c fail%d
+%s:%d: i2c write 0x17 fail%d
+%s:%d: i2c write 0x19 fail%d
+%s:%d: i2c write 0x1a fail%d
+%s:%d: i2c write 0xB4 fail%d
+%s:%d: i2c write 0x20 fail%d
+%s:%d: lm3697 bus=%d address=%x
+%s:%d: i2c write 0x24 fail%d
+%s:%d: i2c write 0x21 fail%d
+lm3697
+%s:%d: i2c read reg 0x0 fail %d
+%s:%d: i2c write reg 0x0 fail %d
+%s:%d: i2c read reg 0x8 fail %d
+%s:%d: i2c read reg 0x9 fail %d
+%s:%d: chg status %x last fault %x current fault %x
+%s:%d: en pin not found, exit
+%s:%d: i2c write reg 0x0 fail%d
+%s:%d: i2c write reg 0x5 fail %d
+%s:%d: bq24196/296 bus=%d addr=%x
+bq24296
+%s:%d: bq25601 bus=%d addr=%x
+bq25601
+%s:%d: i2c read reg 0xb fail %d
+%s:%d: i2c read reg 0xc fail %d
+%s:%d: i2c read reg 0x11 fail %d
+%s:%d: chg status 0x%x fault 0x%x vbus 0x%x
+%s:%d: i2c write reg 0x2 fail%d
+%s:%d: bq25890h bus=%d addr=%x
+bq25890h
+%s:%d: i2c write reg 0x1 fail%d
+%s:%d: i2c write reg 0x7 fail %d
+%s:%d: i2c write reg 0x3 fail %d
+%s:%d: bq25892 bus=%d addr=%x
+bq25892
+%s:%d: bq25898c bus=%d addr=%x
+bq25898c
+%s:%d: i2c transmit 0x4 fail %d
+%s:%d: i2c receive 0x4 fail %d
+%s:%d: bq27426 bus=%d addr=%x
+bq27426
+lp8758_regulator_enable
+bq24296_chg_set_ilimit
+bq25601_init
+lp8758_regulator_disable
+bq24296_init
+lp8758_set_voltage
+lp8759_get_voltage
+lp8759_regulator_init
+lp8759_regulator_enable
+lp8759_regulator_disable
+lp8759_set_voltage
+tps62366_regulator_init
+tps62366_set_voltage
+bq25890h_init
+tps62366_get_voltage
+tps65132_regulator_disable
+tps65132_init
+tps65132_regulator_enable
+tps61163_set_brightness
+tps61163_init
+lm36274_init
+lm36274_set_brightness
+lm36274_regulator_enable
+lm36274_regulator_disable
+lm3697_init
+lm3697_set_brightness
+spmu_init
+spmu_regulator_init
+spmu_adc_read
+spmu_set_boot_reason
+spmu_adc_init
+/board-ids
+%s:%d: invalid block: %d
+%s:%d: err: uV is null pointer
+%s:%d: read reg%x fail%d
+%s:%d: update reg%x fail%d
+%s:%d: update %x err %d
+%s:%d: read %x err %d
+%s:%d: adc busy %x, timeout %d
+%s:%d: read reg %x failed %d
+%s:%d: write reg %x failed %d
+%s:%d: spm100: bus=%d, addr=0x%x ver%x
+%s:%d: spm200: bus=%d, addr=0x%x ver%x
+%s:%d: update 0x%x err %d
+%s:%d: update 0x15 err %d
+%s:%d: update 0x4c err %d
+%s:%d: read 0x99 err %d
+%s:%d: update 0x8f err %d
+%s:%d: read 0x95 err %d
+%s:%d: update 0x95 err %d
+%s:%d: update 0x99 err %d
+%s:%d: update reg 0x%x err %d
+%s:%d: update 0xef err %d
+%s:%d: read 0x%x err %d
+boot-reason
+%s:%d: add pmic reason fail %d
+%s:%d: spmu reason %x
+%s:%d: set boot reason error %d
+%s:%d: set voltage %d failed %d
+%s:%d: enable voltage failed %d
+%s:%d: ERROR: fail to read adc:%d
+%s:%d: ERROR: fail to get board id, default val is used
+%s:%d: add board id fail %d
+%s:%d: adc %d %d, id=%d %s
+%s:%d: key not pressed, shutdown the device %x
+ androidboot.board-id=%u
+/chosen/board-id
+ androidboot.mode=charger
+/chosen/device
+ androidproduct.device=%s
+ androidboot.hardware=%s
+ androidproduct.name=%s
+spmu_pon
+spmu_led
+spmu_adc
+spmu_regulator
+%s:%d: spm201 bus=%d addr=%x ver=%x %x
+spm201
+spmu_regulator_disable
+spmu_set_voltage
+spmu_read_reg
+spmu_get_voltage
+spmu_write_reg
+spmu_regulator_enable
+spm201_get_voltage
+spm201_regulator_init
+spm201_regulator_enable
+spm201_regulator_disable
+spm201_set_voltage
+%s:%d: FAIL, off by %llu
+dev/timer/arm_generic/arm_generic_timer.c
+arg == NULL
+%s:%d: Failed to initialize timer, frequency is 0
+arm_generic_timer_resume_cpu
+arm_generic_timer_init_secondary_cpu
+arm_generic_timer_init
+test_time_conversion_check_result
+uart%d
+uart_16550
+ufs_get_partition_info
+ufs_block_init
+ufs_handle_scsi_completion
+ufs_block_get_size
+ufs_read_nop_rsp
+ufs_reset_dev
+ufs_block_get_count
+ufs_read_ufs_storage
+ufs_send_nop_out_cmd
+ufs_init_device
+%s:%d: scsi status = 0x%x
+%s:%d: The ocs val returned is %x
+%s:%d: No UFS dev exists!
+%s:%d: doorbell not cleared and time out!
+%s:%d: Failed to send read desc!
+%s:%d: Failed to read device descriptor!
+%s:%d: total num of lun: %d
+%s:%d: unit_offset: 0x%x unit_length: 0x%x
+%s:%d: iserialindex: 0x%x
+%s:%d: Failed to read serial descriptor!
+%s:%d: Failed to read geometry descriptor!
+%s:%d: Capacity: %llx
+%s:%d: Failed to read %d unit descriptor!
+%s:%d: unitIndex: 0x%x bootLunId: 0x%x, writeProtect: 0x%x, memoryType: 0x%x
+%s:%d: dataReliability: 0x%x, blksize: 0x%x, provtype: 0x%x, blkcnt = 0x%llx
+%s:%d: Failed to allocate ufs device!
+%s:%d: Failed to reset ufs host controller!
+%s:%d: UFS version: 0x%x
+%s:%d: time at %d reset hc
+%s:%d: reset ufs device!
+%s:%d: link up result err %d!
+%s:%d: Read from d095 = 0x%x
+%s:%d: UFS link up successfully!
+%s:%d: do dme connection setup failed!
+%s:%d: It is 64 bit addressing
+%s:%d: It is 32 bit addressing
+%s:%d: Failed to allocate ufs related desc buffer!
+%s:%d: ucdba  address: 0x%x
+%s:%d: ucdbau address: 0x%x
+%s:%d: resp_upiu_offset: 0x%x
+%s:%d: prdt_offset: 0x%x
+%s:%d: utrd_desc low: 0x%x
+%s:%d: utrd_desc high: 0x%x
+%s:%d: wait for cmd completion ret = %d
+%s:%d: resp_upiu->response = %d
+%s:%d: resp_upiu->trans_type = %d
+%s:%d: Failed to send nop out!
+%s:%d: Failed to do fdevice init!
+%s:%d: Failed to init ufs device !
+%s:%d: Failed to Power Mode Change to fast mode!
+%s:%d: Failed to get partition info!
+%s:%d: Failed to read configuration desc!
+%s:%d: Failed to send write desc!
+%s:%d: Failed to write configuration desc!
+%s:%d: Failed to edit partition info!
+%s:%d: Failed to get provisioned partition info!
+%s:%d: test for 3 times and link up failed!
+%s:%d: link up failed error = %d
+%s:%d: Failed to init ufs host !
+%s:%d: Not align address !
+%s:%d: send test unit command failed!
+%s:%d: send test uint command resp %d!
+%s:%d: send write 10 command failed!
+%s:%d: Failed in write 10 response ret = 0x%x!
+%s:%d: send SYNC command failed!
+%s:%d: Failed in SYNC response ret = 0x%x!
+%s:%d: Failed to write to ufs !
+%s:%d: send read 10 command failed!
+%s:%d: Failed in read 10 response!
+%s:%d: Failed to read from ufs !
+ufs_read_descriptor
+ufs_start_link_up
+ufs_create_cmd_upiu
+ufs_block_read
+ufs_edit_partition_info
+ufs_write_ufs_storage
+ufs_write_descriptor
+ufs_init_host
+ufs_block_write
+ufs_send_cmd_and_wait
+dev/usb/usb.c
+setup
+usb online
+usb offline
+usb.active == false
+usb.config
+usb.active == true
+thread stats (cpu %d):
+total idle time: %lld
+total busy time: %lld
+reschedules: %lu
+context_switches: %lu
+preempts: %lu
+yields: %lu
+interrupts: %lu
+timer interrupts: %lu
+timers: %lu
+thread list:
+cpu %u LOAD: %u.%02u%%, cs %lu, pmpts %lu, ints %lu, tmr ints %lu, tmrs %lu
+list kernel threads
+threadstats
+thread level statistics
+threadload
+toggle thread load display
+kernel/event.c
+e->magic == EVENT_MAGIC
+initializing mp
+initializing threads
+initializing timers
+initializing ports
+kernel/mutex.c
+m->magic == MUTEX_MAGIC
+mutex_destroy: thread %p (%s) tried to release mutex %p it doesn't own. owned by %p (%s)
+mutex_acquire_timeout: thread %p (%s) tried to acquire mutex %p it already owns.
+mutex_release: thread %p (%s) tried to release mutex %p it doesn't own. owned by %p (%s)
+kernel/thread.c
+t->magic == THREAD_MAGIC
+t->state == THREAD_READY
+spin_lock_held(&thread_lock)
+!list_in_list(&t->queue_node)
+t->state == THREAD_SLEEPING
+current_thread->state != THREAD_RUNNING
+newthread
+stack overrun at %p: thread %p (%s), stack %p
+current_thread->magic == THREAD_MAGIC
+current_thread->state == THREAD_RUNNING
+t->state != THREAD_DEATH
+current_thread->state == THREAD_BLOCKED
+!thread_is_idle(current_thread)
+t->state == THREAD_BLOCKED
+!thread_is_idle(t)
+dump_thread: t %p (%s)
+state %s, priority %d, remaining quantum %d
+stack %p, stack_size %zd, stack_used %zd
+entry %p, arg %p, flags 0x%x
+wait queue %p, wait queue ret %d
+aspace %p
+bad magic on thread struct %p, aborting.
+bootstrap
+idle %u
+wait->magic == WAIT_QUEUE_MAGIC
+t->state == THREAD_DEATH
+t->blocking_wait_queue == NULL
+wait->count == 0
+somehow fell through thread_exit()
+t->blocking_wait_queue != NULL
+t->blocking_wait_queue->magic == WAIT_QUEUE_MAGIC
+kernel/timer.c
+timer && timer->magic == TIMER_MAGIC
+TIME_GT(timer->scheduled_time, now)
+timer %p already in list
+lib/bio/bio.c
+!list_in_list(&dev->node)
+%s:%d: last ref, removing (%s)
+entry->ref > 0
+dev && dev->ref > 0
+block_size && ispow2(block_size)
+block devices:
+%s, size %lld, bsize %zd, ref %d
+ (no erase geometry)
+erase_region[%zu] : start %lld size %lld erase size %zu
+%s read <device> <address> <offset> <len>
+%s write <device> <address> <offset> <len>
+%s dump <device> <offset> <len>
+%s erase <device> <offset> <len>
+%s ioctl <device> <request> <arg>
+%s remove <device>
+%s test <device>
+%s crc32 <device> <offset> <len> [repeat]
+error opening block device
+bio_read returns %d, took %u msecs (%d bytes/sec)
+bio_write returns %d, took %u msecs (%d bytes/sec)
+read error %s %zu@%zu (err %d)
+lib/bio/debug.c
+(size_t)err <= amt
+short read from %s @%zu (wanted %zu, got %zu)
+erase
+bio_erase returns %d, took %u msecs (%d bytes/sec)
+ioctl
+bio_ioctl returns %d
+remove
+erasing device...
+validating erase...
+error %ld performing erase test
+discovered %ld error(s) while testing erase.
+not continuing to test writes.
+Discovered %ld error(s) while testing write.
+Testing sub-erase...
+Sampling the device %d times.
+Could not allocate %zu bytes for a temporary buffer. Aborting.
+Could not allocate %zu bytes for a temporary reference buffer. Aborting.
+Expected to erase at least %zu bytes but only erased %ld. Not continuing to test memory mapped mode.
+Error while writing test pattern to device. Expected to write %zu bytes but actually wrote %ld. Not continuing to test memory mapped mode.
+Device does not support linear mode. Aborting.
+BIO_IOCTL_GET_MEM_MAP returned error %d. Aborting.
+Data mismatch at position %d. Expected %d got %d. Aborting.
+Expected to read %zu bytes, actually read %ld. Aborting.
+Memory mapped test returned error %d
+Memory mapped mode tests returned successfully
+crc32
+repeat
+error reading at offset 0x%llx
+crc 0x%08lx
+Discovered errors while testing sub-erase.
+No errors while testing sub-erase.
+Testing memory mapped mode...
+block io debug commands
+Failed to open %s!
+Failed to open %s
+lib/bio/include/lib/bio.h
+container_end >= container_start
+contained_end >= contained_start
+bdev_dec_ref
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+ERROR: Invalid image header
+boot_verifier: Error while reading signature length.
+boot_verifier: Signature length exceeds size signature buffer
+boot_verifier: verification failure due to target name mismatch
+Fail to create certificate fingerprint.
+boot_verifier: image length is different. (%d vs %d)
+ERROR: Boot Invalid, RSA_KEY is NULL!
+DEBUG openssl: Return of RSA_public_decrypt = %d
+boot_verifier: Signature decrypt failed! Signature invalid = %d
+%s:%d: Keystore is null
+Verified boot.img with oem keystore success
+Verification with oem keystore failed.
+ANDROID!
+ERROR: Invalid image magic
+ERROR: Fail to verify image hash
+ERROR: Cannot find partition
+ERROR: Cannot read image header
+ERROR: Cannot read image data
+ERROR: Invalid device tree header
+ERROR: Can't find device tree
+ERROR: Can't open device tree
+ERROR: Can't append blank to /chosen/bootargs
+ERROR: Can't append cmdline to /chosen/bootargs
+ERROR: Can't append extra_cmdline to /chosen/bootargs
+/chosen/linux,initrd-start
+ERROR: Can't set /chosen/linux,initrd-start
+/chosen/linux,initrd-end
+ERROR: Can't set /chosen/linux,initrd-end
+ERROR: Can't pack device tree
+kernel  @ %08x (%d bytes)
+ramdisk @ %08x (%d bytes)
+second  @ %08x (%d bytes)
+devtree @ %08x (%d bytes)
+cmdline : %s
+ERROR: Cannot erase image
+ERROR: Cannot format storage
+ERROR: Cannot write sparse image
+ERROR: Cannot write image
+ERROR: Can't update device tree by %s
+sparse: bad magic
+sparse: section size %llu limit: exceeded
+sparse: incompatible format
+sparse: bad chunk size for chunk %u, type Raw
+sparse: write addr = 0x%llx, clen = %u
+sparse: Bogus chunk size for chunk type FILL
+sparse: fill addr = 0x%llx, len = %u
+sparse: bogus dont care or crc32 chunk
+sparse: unknown chunk id = %x
+sparse: Failed to allocate fill buf!
+sparse: Failed to do fill buf write
+Error: Length exceeding max size of uintmax
+Error: Len overflows UINT_MAX value
+Token RSA keystore length invalid
+ERROR: Token Verification Error, RSA_KEY is NULL!
+SN Decryptiton Failed
+cpuid = %s
+SN Verification Succesfully
+SN Verification Failed
+Token Decryptiton Failed
+Token Verification Succesfully
+Token Verification Failed
+KEYSTORE
+mykeybag
+KEYSTORE_INNER
+KEYBAG
+mykey
+algorithm_id
+key_material
+VERIFIED_BOOT_SIG
+auth_attr
+AUTH_ATTR
+target
+verify_image_with_sig
+sleep
+%s <address> <len> <val>
+unaligned address, cannot modify
+%s <address> <val>
+survived.
+%s [-l] [-b] [address] [length]
+unaligned address, cannot display
+ERROR: address 0x%lx is unmapped
+0x%08lx: 
+%08llx 
+%04hx 
+%02hhx 
+%s <base> <len>
+writing first pass...
+verifying...
+error at %p
+%s <address>
+%s <source address> <target address> <len>
+display memory in longwords
+display memory in words
+display memory in halfwords
+display memory in bytes
+modify longword of memory
+modify word of memory
+modify halfword of memory
+modify byte of memory
+fill range of memory by longword
+fill range of memory by word
+fill range of memory by halfword
+fill range of memory by byte
+copy a range of memory
+intentionally crash
+stackstomp
+intentionally overrun the stack
+simple memory test
+chain load another binary
+sleep number of seconds
+sleepm
+sleep number of milliseconds
+end1 >= start1
+end2 >= start2
+lib/ptable/ptable.c
+plength && ptable.bdev
+!(*plength & block_mask)
+!(region_start & block_mask)
+!(region_len & block_mask)
+region_end >= region_start
+plength
+(int64_t)region_len >= 0
+lastentry
+EFI PART
+mentry
+gptable
+gptable2
+%d: %16s off 0x%016llx len 0x%016llx flags 0x%08x
+entry && ptable.bdev
+bdev_name
+usage: %s scan <bio_device> <offset>
+usage: %s default <bio_device> <offset>
+usage: %s list
+usage: %s add <name> <length> <flags>
+usage: %s remove <name>
+usage: %s alloc <len>
+usage: %s allocend <len>
+usage: %s write
+ptable_scan returns %d
+default
+ptable_create_default returns %d
+ptable nuke failed (err %d)
+ptable nuke OK
+Failed to find ptable device
+ptable_add returns err %d
+allocend
+%s of 0x%lx failed (err %lld)
+%s of 0x%lx gives [0x%llx, 0x%llx)
+ptable_write result %d
+commands for manipulating the flash partition table
+lib/sysparam/sysparam.c
+len > 0
+(off_t)(offset + len) <= bdev->total_size
+(offset % bdev->block_size) == 0
+%s:%d: error allocating buffer to stage write
+system parameters:
+________%c%c %-16s : 
+total in-memory usage: %zu bytes
+ERROR not enough arguments
+usage: %s dump
+usage: %s reload
+usage: %s add <param> <string value>
+usage: %s addhex <param> <hex value>
+usage: %s addlong <param>
+usage: %s remove <param>
+usage: %s lock <param>
+usage: %s length <param>
+usage: %s read <param>
+reload
+addhex
+addlong
+erase returns %d
+ERROR unknown command
+ERROR out of memory
+ERROR already exists
+ERROR invalid argument
+ERROR not found
+ERROR not allowed (locked)
+ERROR generic error %d
+sysparam
+commands for manipulating system parameters
+sysparam_write
+%s. expected
+actual
+lib/unittest/all_tests.c
+elem->next == NULL
+SUCCESS!  All test cases passed!
+====================================================
+    CASES:  %d     SUCCESS:  %d     FAILED:  %d   
+test cases:
+unittest
+run unit test
+version:
+arch:     %s
+ARM64
+platform: %s
+target:   %s
+project:  %s
+SONG_SECONDBOOT
+buildid:  %s
+D7BE77E_201809201405
+print version
+HALT: spinning forever... (reason = %d)
+soft reset
+poweroff
+powerdown
+kernel/vm/pmm.c
+index < a->size / PAGE_SIZE
+list_in_list(&page->node)
+page->flags & VM_PAGE_FLAG_NONFREE
+!(p->flags & VM_PAGE_FLAG_NONFREE)
+list_in_list(&p->node)
+IS_PAGE_ALIGNED(arena->base)
+IS_PAGE_ALIGNED(arena->size)
+arena->size > 0
+usage:
+%s arenas
+%s alloc <count>
+%s alloc_range <address> <count>
+%s alloc_kpages <count>
+%s alloc_contig <count> <alignment>
+%s dump_alloced
+%s free_alloced
+arenas
+arena %p: name '%s' base 0x%lx size 0x%zx priority %u flags 0x%x
+page_array %p, free_count %zu
+free ranges:
+0x%lx - 0x%lx
+alloc returns %u
+page %p, address 0x%lx
+dump_alloced
+page %p: address 0x%lx flags 0x%x
+alloc_range
+alloc_kpages
+pmm_alloc_kpages returns %p
+alloc_contig
+pmm_alloc_contiguous returns %zu, address 0x%lx
+address %% align = 0x%lx
+free_alloced
+pmm_free returns %zu
+physical memory manager
+Could not find pa for va 0x%lx
+%s phys2virt <address>
+%s virt2phys <address>
+%s map <phys> <virt> <count> <flags>
+%s unmap <virt> <count>
+phys2virt
+paddr_to_kvaddr returns %p
+virt2phys
+ERROR: outside of any address space
+arch_mmu_query returns %d
+pa 0x%lx, flags 0x%x
+arch_mmu_map returns %d
+unmap
+arch_mmu_unmap returns %d
+vm_preheap
+vm commands
+kernel/vm/vmm.c
+size > 0 && IS_PAGE_ALIGNED(size)
+before != NULL
+count <= size
+IS_PAGE_ALIGNED(va)
+va <= r->base + r->size - 1
+IS_PAGE_ALIGNED(pa)
+unnamed
+thread_lock_held()
+%s aspaces
+%s alloc <size> <align_pow2>
+%s alloc_physical <paddr> <size> <align_pow2>
+%s alloc_contig <size> <align_pow2>
+%s free_region <address>
+%s create_aspace
+%s create_test_aspace
+%s free_aspace <address>
+%s set_test_aspace <address>
+aspaces
+aspace %p: name '%s' range 0x%lx - 0x%lx size 0x%zx flags 0x%x
+regions:
+region %p: name '%s' range 0x%lx - 0x%lx size 0x%zx flags 0x%x mmu_flags 0x%x
+alloc test
+vmm_alloc returns %d, ptr %p
+alloc_physical
+physical test
+vmm_alloc_physical returns %d, ptr %p
+contig test
+vmm_alloc_contig returns %d, ptr %p
+free_region
+vmm_free_region returns %d
+create_aspace
+vmm_create_aspace returns %d, aspace %p
+create_test_aspace
+free_aspace
+vmm_free_aspace returns %d
+set_test_aspace
+virtual memory manager
+external/lib/boringssl/src/crypto/aes/aes.c
+in && out && key
+external/lib/boringssl/src/crypto/aes/mode_wrappers.c
+(1 == enc) || (0 == enc)
+external/lib/boringssl/src/crypto/asn1/a_bitstr.c
+external/lib/boringssl/src/crypto/asn1/a_bool.c
+external/lib/boringssl/src/crypto/asn1/a_bytes.c
+external/lib/boringssl/src/crypto/asn1/a_d2i_fp.c
+external/lib/boringssl/src/crypto/asn1/a_dup.c
+external/lib/boringssl/src/crypto/asn1/a_enum.c
+external/lib/boringssl/src/crypto/asn1/a_gentm.c
+%04d%02d%02d%02d%02d%02dZ
+external/lib/boringssl/src/crypto/asn1/a_i2d_fp.c
+external/lib/boringssl/src/crypto/asn1/a_int.c
+'()+,-./:=?
+external/lib/boringssl/src/crypto/asn1/a_mbstr.c
+minsize=
+maxsize=
+external/lib/boringssl/src/crypto/asn1/a_object.c
+<INVALID>
+MASK:
+nombstr
+utf8only
+external/lib/boringssl/src/crypto/asn1/a_strnid.c
+ASN1_TIME
+external/lib/boringssl/src/crypto/asn1/asn1_lib.c
+(unknown)
+cons: 
+prim: 
+Error in encoding
+%5ld:
+d=%-2d hl=%ld l=%4ld 
+d=%-2d hl=%ld l=inf  
+priv [ %d ] 
+cont [ %d ]
+appl [ %d ]
+<ASN1 %d>
+length is greater than %ld
+:BAD OBJECT
+Bad boolean
+[HEX DUMP]:
+BAD INTEGER
+BAD ENUMERATED
+BIT STRING
+OCTET STRING
+OBJECT DESCRIPTOR
+EXTERNAL
+<ASN1 11>
+<ASN1 13>
+<ASN1 14>
+<ASN1 15>
+NUMERICSTRING
+VIDEOTEXSTRING
+GRAPHICSTRING
+<ASN1 29>
+external/lib/boringssl/src/crypto/asn1/asn_pack.c
+external/lib/boringssl/src/crypto/asn1/bio_asn1.c
+ctx->buflen <= ctx->bufsize
+external/lib/boringssl/src/crypto/asn1/bio_ndef.c
+0123456789ABCDEF
+external/lib/boringssl/src/crypto/asn1/f_enum.c
+external/lib/boringssl/src/crypto/asn1/f_int.c
+external/lib/boringssl/src/crypto/asn1/f_string.c
+ (Negative)
+%s %s%lu (%s0x%lx)
+%02x%s
+external/lib/boringssl/src/crypto/asn1/tasn_dec.c
+Field=
+, Type=
+external/lib/boringssl/src/crypto/asn1/tasn_new.c
+external/lib/boringssl/src/crypto/asn1/tasn_prn.c
+%*s%s OF %s {
+%*s%s:
+%*s<EMPTY>
+BOOL ABSENT
+FALSE
+<ABSENT>
+%s (%s)
+ (%ld unused bits)
+:EXTERNAL TYPE %s
+ERROR: selector [%d] invalid
+Unprocessed type %d
+ASN1_SET_ANY
+ASN1_SEQUENCE_ANY
+ASN1_OCTET_STRING_NDEF
+ASN1_FBOOLEAN
+ASN1_TBOOLEAN
+ASN1_BOOLEAN
+DIRECTORYSTRING
+DISPLAYTEXT
+ASN1_PRINTABLE
+ASN1_SEQUENCE
+ASN1_ANY
+ASN1_OBJECT
+ASN1_NULL
+ASN1_BMPSTRING
+ASN1_UNIVERSALSTRING
+ASN1_VISIBLESTRING
+ASN1_GENERALIZEDTIME
+ASN1_UTCTIME
+ASN1_GENERALSTRING
+ASN1_IA5STRING
+ASN1_T61STRING
+ASN1_PRINTABLESTRING
+ASN1_UTF8STRING
+ASN1_BIT_STRING
+ASN1_ENUMERATED
+ASN1_INTEGER
+ASN1_OCTET_STRING
+external/lib/boringssl/src/crypto/asn1/tasn_utl.c
+BIGNUM
+external/lib/boringssl/src/crypto/asn1/x_long.c
+ZLONG
+external/lib/boringssl/src/crypto/base64/base64.c
+ctx->length <= sizeof(ctx->enc_data)
+dst_len <= 2147483647
+n < sizeof(ctx->enc_data)
+external/lib/boringssl/src/crypto/bio/bio.c
+todo < 2147483647
+external/lib/boringssl/src/crypto/bio/bio_mem.c
+memory buffer
+external/lib/boringssl/src/crypto/bio/buffer.c
+external/lib/boringssl/src/crypto/bio/pair.c
+other_b != ((void *)0)
+b->peer != ((void *)0)
+peer_b != ((void *)0)
+peer_b->buf != ((void *)0)
+rest <= peer_b->len
+peer_b->offset + chunk <= peer_b->size
+peer_b->offset <= peer_b->size
+chunk == rest
+b->len <= b->size
+rest > 0
+b->len + rest <= b->size
+peer_b->peer == bio
+BIO_get_retry_flags(bio) == 0
+peer_b->offset + bytes_read <= peer_b->size
+b1->buf_externally_allocated == 0
+b2->buf_externally_allocated == 0
+BIO pair
+external/lib/boringssl/src/crypto/bio/printf.c
+out_len == requested_len
+external/lib/boringssl/src/crypto/bn/add.c
+external/lib/boringssl/src/crypto/bn/bn.c
+external/lib/boringssl/src/crypto/bn/convert.c
+%019llu
+external/lib/boringssl/src/crypto/bn/ctx.c
+external/lib/boringssl/src/crypto/bn/div.c
+external/lib/boringssl/src/crypto/bn/exponentiation.c
+external/lib/boringssl/src/crypto/bn/gcd.c
+external/lib/boringssl/src/crypto/bn/generic.c
+num >= 0
+external/lib/boringssl/src/crypto/bn/mul.c
+cl >= 0
+j <= al || j <= bl
+external/lib/boringssl/src/crypto/bn/prime.c
+external/lib/boringssl/src/crypto/bn/random.c
+external/lib/boringssl/src/crypto/bn/shift.c
+external/lib/boringssl/src/crypto/bn/sqrt.c
+external/lib/boringssl/src/crypto/buf/buf.c
+external/lib/boringssl/src/crypto/bytestring/cbb.c
+cbb->pending_len_len == 1
+external/lib/boringssl/src/crypto/bytestring/cbs.c
+external/lib/boringssl/src/crypto/cipher/aead.c
+external/lib/boringssl/src/crypto/cipher/cipher.c
+bl <= (int)sizeof(ctx->buf)
+b <= sizeof(ctx->buf)
+b <= sizeof(ctx->final)
+ctx->cipher->block_size == 1 || ctx->cipher->block_size == 8 || ctx->cipher->block_size == 16
+EVP_CIPHER_CTX_iv_length(ctx) <= sizeof(ctx->iv)
+3des-cbc
+aes-128-cbc
+aes-256-cbc
+aes-128-ctr
+aes-256-ctr
+aes-128-ecb
+aes-256-ecb
+external/lib/boringssl/src/crypto/cipher/derive_key.c
+nkey <= 64
+niv <= 16
+external/lib/boringssl/src/crypto/cipher/e_aes.c
+external/lib/boringssl/src/crypto/cipher/e_chacha20poly1305.c
+external/lib/boringssl/src/crypto/cipher/e_rc4.c
+external/lib/boringssl/src/crypto/cipher/e_ssl3.c
+total == in_len
+block_size <= 256
+EVP_CIPHER_CTX_mode(&ssl3_ctx->cipher_ctx) == 0x2
+mac_key_len + enc_key_len + EVP_CIPHER_iv_length(cipher) == key_len
+external/lib/boringssl/src/crypto/cipher/e_tls.c
+EVP_CIPHER_CTX_mode(&tls_ctx->cipher_ctx) == 0x2
+mac_key_len + enc_key_len + (implicit_iv ? EVP_CIPHER_iv_length(cipher) : 0) == key_len
+mac_key_len <= 64
+data_plus_mac_len >= HMAC_size(&tls_ctx->hmac_ctx)
+mac_len == HMAC_size(&tls_ctx->hmac_ctx)
+EVP_CIPHER_CTX_mode(&tls_ctx->cipher_ctx) != 0x2
+external/lib/boringssl/src/crypto/cipher/tls_cbc.c
+orig_len >= in_len
+in_len >= md_size
+data_plus_mac_plus_padding_size < 1024 * 1024
+mac_secret_length <= sizeof(hmac_pad)
+external/lib/boringssl/src/crypto/cmac/cmac.c
+ctx->block_used == 16
+external/lib/boringssl/src/crypto/conf/conf.c
+line 
+BoringSSL
+external/lib/boringssl/src/crypto/dh/dh.c
+priv_length
+external/lib/boringssl/src/crypto/dh/dh_impl.c
+external/lib/boringssl/src/crypto/digest/digest.c
+ctx->pctx == ((void *)0) || ctx->pctx_ops != ((void *)0)
+in->pctx == ((void *)0) || in->pctx_ops != ((void *)0)
+ctx->digest->md_size <= 64
+external/lib/boringssl/src/crypto/digest/digests.c
+MD4_Final(out, ctx->md_data)
+MD4_Update(ctx->md_data, data, count)
+MD4_Init(ctx->md_data)
+MD5_Final(out, ctx->md_data)
+MD5_Update(ctx->md_data, data, count)
+MD5_Init(ctx->md_data)
+SHA1_Final(md, ctx->md_data)
+MD5_Final(out, &ctx->md5) && SHA1_Final(out + 16, &ctx->sha1)
+SHA1_Update(ctx->md_data, data, count)
+MD5_Update(&ctx->md5, data, count) && SHA1_Update(&ctx->sha1, data, count)
+SHA1_Init(ctx->md_data)
+MD5_Init(&ctx->md5) && SHA1_Init(&ctx->sha1)
+SHA224_Final(md, ctx->md_data)
+SHA224_Update(ctx->md_data, data, count)
+SHA224_Init(ctx->md_data)
+SHA256_Final(md, ctx->md_data)
+SHA256_Update(ctx->md_data, data, count)
+SHA256_Init(ctx->md_data)
+SHA384_Final(md, ctx->md_data)
+SHA384_Update(ctx->md_data, data, count)
+SHA384_Init(ctx->md_data)
+SHA512_Final(md, ctx->md_data)
+SHA512_Update(ctx->md_data, data, count)
+SHA512_Init(ctx->md_data)
+sha224
+sha256
+sha384
+sha512
+MD5-SHA1
+md5-sha1
+DSA-SHA
+dsaWithSHA
+DSA-SHA1
+dsaWithSHA1
+ecdsa-with-SHA1
+RSA-MD5
+md5WithRSAEncryption
+RSA-SHA1
+sha1WithRSAEncryption
+RSA-SHA224
+sha224WithRSAEncryption
+RSA-SHA256
+sha256WithRSAEncryption
+RSA-SHA384
+sha384WithRSAEncryption
+RSA-SHA512
+sha512WithRSAEncryption
+external/lib/boringssl/src/crypto/dsa/dsa.c
+external/lib/boringssl/src/crypto/dsa/dsa_asn1.c
+pub_key
+priv_key
+external/lib/boringssl/src/crypto/dsa/dsa_impl.c
+external/lib/boringssl/src/crypto/ec/ec.c
+NIST P-521
+NIST P-384
+NIST P-256
+NIST P-224
+external/lib/boringssl/src/crypto/ec/ec_asn1.c
+EC_PRIVATEKEY
+privateKey
+publicKey
+ECPKPARAMETERS
+value.named_curve
+value.parameters
+ECPARAMETERS
+fieldID
+order
+cofactor
+X9_62_CURVE
+X9_62_FIELDID
+fieldType
+p.prime
+p.other
+external/lib/boringssl/src/crypto/ec/ec_key.c
+external/lib/boringssl/src/crypto/ec/ec_montgomery.c
+external/lib/boringssl/src/crypto/ec/oct.c
+external/lib/boringssl/src/crypto/ec/p256-64.c
+external/lib/boringssl/src/crypto/ec/simple.c
+external/lib/boringssl/src/crypto/ec/wnaf.c
+external/lib/boringssl/src/crypto/ecdh/ecdh.c
+external/lib/boringssl/src/crypto/ecdsa/ecdsa.c
+ECDSA_SIG
+external/lib/boringssl/src/crypto/engine/engine.c
+((struct openssl_method_common_st*) method_in)->is_static
+method->is_static
+external/lib/boringssl/src/crypto/err/err.c
+msg[msg_len] == '\0'
+fopen
+fclose
+fread
+fwrite
+socket
+setsockopt
+connect
+getaddrinfo
+malloc failure
+function should not have been called
+passed a null parameter
+internal error
+overflow
+lib(%u)
+func(%u)
+reason(%u)
+error:%08x:%s:%s:%s
+%lu:%s:%s:%d:%s
+invalid library (0)
+unknown library
+system library
+bignum routines
+RSA routines
+Diffie-Hellman routines
+public key routines
+memory buffer routines
+object identifier routines
+PEM routines
+X.509 certificate routines
+ASN.1 encoding routines
+configuration file routines
+common libcrypto routines
+elliptic curve routines
+SSL routines
+BIO routines
+PKCS7 routines
+PKCS8 routines
+X509 V3 routines
+random number generator
+ENGINE routines
+OCSP routines
+UI routines
+COMP routines
+ECDSA routines
+ECDH routines
+HMAC routines
+Digest functions
+Cipher functions
+User defined functions
+HKDF functions
+external/lib/boringssl/src/crypto/evp/algorithm.c
+external/lib/boringssl/src/crypto/evp/asn1.c
+external/lib/boringssl/src/crypto/evp/digestsign.c
+external/lib/boringssl/src/crypto/evp/evp.c
+algorithm %d (%s)
+%s algorithm "%s" unsupported
+Public Key
+Private Key
+external/lib/boringssl/src/crypto/evp/evp_ctx.c
+external/lib/boringssl/src/crypto/evp/p_dsa_asn1.c
+r:   
+s:   
+Private-Key
+Public-Key
+priv:
+%s: (%d bit)
+pub: 
+P:   
+Q:   
+G:   
+OpenSSL DSA method
+external/lib/boringssl/src/crypto/evp/p_ec.c
+ECDSA-Parameters
+external/lib/boringssl/src/crypto/evp/p_ec_asn1.c
+OpenSSL EC algorithm
+external/lib/boringssl/src/crypto/evp/p_hmac.c
+OpenSSL HMAC method
+external/lib/boringssl/src/crypto/evp/p_rsa.c
+publicExponent:
+modulus:
+Modulus:
+external/lib/boringssl/src/crypto/evp/p_rsa_asn1.c
+Private-Key: (%d bit)
+Public-Key: (%d bit)
+privateExponent:
+prime1:
+prime2:
+exponent1:
+exponent2:
+coefficient:
+ (INVALID PSS PARAMETERS)
+Hash Algorithm: 
+Mask Algorithm: 
+ with 
+INVALID
+mgf1 with sha1 (default)
+Salt Length: 0x
+14 (default)
+Trailer Field: 0x
+BC (default)
+OpenSSL RSA method
+external/lib/boringssl/src/crypto/ex_data.c
+external/lib/boringssl/src/crypto/hkdf/hkdf.c
+prk_len == digest_len
+external/lib/boringssl/src/crypto/hmac/hmac.c
+block_size <= sizeof(key_block)
+external/lib/boringssl/src/crypto/lhash/lhash.c
+lh->num_buckets >= kMinNumBuckets
+external/lib/boringssl/src/crypto/modes/cbc.c
+key != ((void *)0) && ivec != ((void *)0)
+len == 0 || (in != ((void *)0) && out != ((void *)0))
+inptr >= outptr || inptr + len <= outptr
+external/lib/boringssl/src/crypto/modes/cfb.c
+in && out && key && ivec && num
+*num == 0
+external/lib/boringssl/src/crypto/modes/ctr.c
+key && ecount_buf && num
+len == 0 || (in && out)
+*num < 16
+external/lib/boringssl/src/crypto/modes/ofb.c
+external/lib/boringssl/src/crypto/obj/obj.c
+UNDEF
+undefined
+rsadsi
+RSA Data Security, Inc.
+RSA Data Security, Inc. PKCS
+rsaEncryption
+RSA-MD2
+md2WithRSAEncryption
+PBE-MD2-DES
+pbeWithMD2AndDES-CBC
+PBE-MD5-DES
+pbeWithMD5AndDES-CBC
+directory services (X.500)
+commonName
+countryName
+localityName
+stateOrProvinceName
+organizationName
+organizationalUnitName
+pkcs7
+pkcs7-data
+pkcs7-signedData
+pkcs7-envelopedData
+pkcs7-signedAndEnvelopedData
+pkcs7-digestData
+pkcs7-encryptedData
+pkcs3
+dhKeyAgreement
+DES-ECB
+des-ecb
+DES-CFB
+des-cfb
+DES-EDE
+des-ede
+DES-EDE3
+des-ede3
+IDEA-CBC
+idea-cbc
+IDEA-CFB
+idea-cfb
+IDEA-ECB
+idea-ecb
+rc2-cbc
+RC2-ECB
+rc2-ecb
+RC2-CFB
+rc2-cfb
+RC2-OFB
+rc2-ofb
+RSA-SHA
+shaWithRSAEncryption
+DES-EDE-CBC
+des-ede-cbc
+DES-EDE3-CBC
+des-ede3-cbc
+DES-OFB
+des-ofb
+IDEA-OFB
+idea-ofb
+pkcs9
+emailAddress
+unstructuredName
+contentType
+messageDigest
+signingTime
+countersignature
+challengePassword
+unstructuredAddress
+extendedCertificateAttributes
+Netscape
+Netscape Communications Corp.
+nsCertExt
+Netscape Certificate Extension
+nsDataType
+Netscape Data Type
+DES-EDE-CFB
+des-ede-cfb
+DES-EDE3-CFB
+des-ede3-cfb
+DES-EDE-OFB
+des-ede-ofb
+DES-EDE3-OFB
+des-ede3-ofb
+DSA-old
+dsaEncryption-old
+PBE-SHA1-RC2-64
+pbeWithSHA1AndRC2-CBC
+PBKDF2
+DSA-SHA1-old
+dsaWithSHA1-old
+nsCertType
+Netscape Cert Type
+nsBaseUrl
+Netscape Base Url
+nsRevocationUrl
+Netscape Revocation Url
+nsCaRevocationUrl
+Netscape CA Revocation Url
+nsRenewalUrl
+Netscape Renewal Url
+nsCaPolicyUrl
+Netscape CA Policy Url
+nsSslServerName
+Netscape SSL Server Name
+nsComment
+Netscape Comment
+nsCertSequence
+Netscape Certificate Sequence
+DESX-CBC
+desx-cbc
+id-ce
+subjectKeyIdentifier
+X509v3 Subject Key Identifier
+keyUsage
+X509v3 Key Usage
+privateKeyUsagePeriod
+X509v3 Private Key Usage Period
+subjectAltName
+X509v3 Subject Alternative Name
+issuerAltName
+X509v3 Issuer Alternative Name
+basicConstraints
+X509v3 Basic Constraints
+crlNumber
+X509v3 CRL Number
+certificatePolicies
+X509v3 Certificate Policies
+authorityKeyIdentifier
+X509v3 Authority Key Identifier
+BF-CBC
+bf-cbc
+BF-ECB
+bf-ecb
+BF-CFB
+bf-cfb
+BF-OFB
+bf-ofb
+RSA-MDC2
+mdc2WithRSA
+rc4-40
+RC2-40-CBC
+rc2-40-cbc
+givenName
+surname
+initials
+crlDistributionPoints
+X509v3 CRL Distribution Points
+RSA-NP-MD5
+md5WithRSA
+serialNumber
+title
+description
+CAST5-CBC
+cast5-cbc
+CAST5-ECB
+cast5-ecb
+CAST5-CFB
+cast5-cfb
+CAST5-OFB
+cast5-ofb
+pbeWithMD5AndCast5CBC
+RSA-SHA1-2
+sha1WithRSA
+dsaEncryption
+ripemd160
+RSA-RIPEMD160
+ripemd160WithRSA
+RC5-CBC
+rc5-cbc
+RC5-ECB
+rc5-ecb
+RC5-CFB
+rc5-cfb
+RC5-OFB
+rc5-ofb
+zlib compression
+extendedKeyUsage
+X509v3 Extended Key Usage
+id-kp
+serverAuth
+TLS Web Server Authentication
+clientAuth
+TLS Web Client Authentication
+codeSigning
+emailProtection
+E-mail Protection
+timeStamping
+msCodeInd
+Microsoft Individual Code Signing
+msCodeCom
+Microsoft Commercial Code Signing
+msCTLSign
+Microsoft Trust List Signing
+msSGC
+Microsoft Server Gated Crypto
+msEFS
+Microsoft Encrypted File System
+nsSGC
+Netscape Server Gated Crypto
+deltaCRL
+X509v3 Delta CRL Indicator
+CRLReason
+X509v3 CRL Reason Code
+invalidityDate
+Invalidity Date
+SXNetID
+Strong Extranet ID
+PBE-SHA1-RC4-128
+pbeWithSHA1And128BitRC4
+PBE-SHA1-RC4-40
+pbeWithSHA1And40BitRC4
+PBE-SHA1-3DES
+pbeWithSHA1And3-KeyTripleDES-CBC
+PBE-SHA1-2DES
+pbeWithSHA1And2-KeyTripleDES-CBC
+PBE-SHA1-RC2-128
+pbeWithSHA1And128BitRC2-CBC
+PBE-SHA1-RC2-40
+pbeWithSHA1And40BitRC2-CBC
+keyBag
+pkcs8ShroudedKeyBag
+certBag
+crlBag
+secretBag
+safeContentsBag
+friendlyName
+localKeyID
+x509Certificate
+sdsiCertificate
+x509Crl
+PBES2
+PBMAC1
+hmacWithSHA1
+id-qt-cps
+Policy Qualifier CPS
+id-qt-unotice
+Policy Qualifier User Notice
+RC2-64-CBC
+rc2-64-cbc
+SMIME-CAPS
+S/MIME Capabilities
+PBE-MD2-RC2-64
+pbeWithMD2AndRC2-CBC
+PBE-MD5-RC2-64
+pbeWithMD5AndRC2-CBC
+PBE-SHA1-DES
+pbeWithSHA1AndDES-CBC
+msExtReq
+Microsoft Extension Request
+extReq
+dnQualifier
+id-pe
+id-ad
+authorityInfoAccess
+Authority Information Access
+caIssuers
+CA Issuers
+OCSPSigning
+OCSP Signing
+member-body
+ISO Member Body
+ISO-US
+ISO US Member Body
+X9-57
+X9.57
+X9.57 CM ?
+pkcs1
+pkcs5
+SMIME
+S/MIME
+id-smime-mod
+id-smime-ct
+id-smime-aa
+id-smime-alg
+id-smime-cd
+id-smime-spq
+id-smime-cti
+id-smime-mod-cms
+id-smime-mod-ess
+id-smime-mod-oid
+id-smime-mod-msg-v3
+id-smime-mod-ets-eSignature-88
+id-smime-mod-ets-eSignature-97
+id-smime-mod-ets-eSigPolicy-88
+id-smime-mod-ets-eSigPolicy-97
+id-smime-ct-receipt
+id-smime-ct-authData
+id-smime-ct-publishCert
+id-smime-ct-TSTInfo
+id-smime-ct-TDTInfo
+id-smime-ct-contentInfo
+id-smime-ct-DVCSRequestData
+id-smime-ct-DVCSResponseData
+id-smime-aa-receiptRequest
+id-smime-aa-securityLabel
+id-smime-aa-mlExpandHistory
+id-smime-aa-contentHint
+id-smime-aa-msgSigDigest
+id-smime-aa-encapContentType
+id-smime-aa-contentIdentifier
+id-smime-aa-macValue
+id-smime-aa-equivalentLabels
+id-smime-aa-contentReference
+id-smime-aa-encrypKeyPref
+id-smime-aa-signingCertificate
+id-smime-aa-smimeEncryptCerts
+id-smime-aa-timeStampToken
+id-smime-aa-ets-sigPolicyId
+id-smime-aa-ets-commitmentType
+id-smime-aa-ets-signerLocation
+id-smime-aa-ets-signerAttr
+id-smime-aa-ets-otherSigCert
+id-smime-aa-ets-contentTimestamp
+id-smime-aa-ets-CertificateRefs
+id-smime-aa-ets-RevocationRefs
+id-smime-aa-ets-certValues
+id-smime-aa-ets-revocationValues
+id-smime-aa-ets-escTimeStamp
+id-smime-aa-ets-certCRLTimestamp
+id-smime-aa-ets-archiveTimeStamp
+id-smime-aa-signatureType
+id-smime-aa-dvcs-dvc
+id-smime-alg-ESDHwith3DES
+id-smime-alg-ESDHwithRC2
+id-smime-alg-3DESwrap
+id-smime-alg-RC2wrap
+id-smime-alg-ESDH
+id-smime-alg-CMS3DESwrap
+id-smime-alg-CMSRC2wrap
+id-smime-cd-ldap
+id-smime-spq-ets-sqt-uri
+id-smime-spq-ets-sqt-unotice
+id-smime-cti-ets-proofOfOrigin
+id-smime-cti-ets-proofOfReceipt
+id-smime-cti-ets-proofOfDelivery
+id-smime-cti-ets-proofOfSender
+id-smime-cti-ets-proofOfApproval
+id-smime-cti-ets-proofOfCreation
+id-pkix-mod
+id-qt
+id-it
+id-pkip
+id-alg
+id-cmc
+id-on
+id-pda
+id-aca
+id-qcs
+id-cct
+id-pkix1-explicit-88
+id-pkix1-implicit-88
+id-pkix1-explicit-93
+id-pkix1-implicit-93
+id-mod-crmf
+id-mod-cmc
+id-mod-kea-profile-88
+id-mod-kea-profile-93
+id-mod-cmp
+id-mod-qualified-cert-88
+id-mod-qualified-cert-93
+id-mod-attribute-cert
+id-mod-timestamp-protocol
+id-mod-ocsp
+id-mod-dvcs
+id-mod-cmp2000
+biometricInfo
+Biometric Info
+qcStatements
+ac-auditEntity
+ac-targeting
+aaControls
+sbgp-ipAddrBlock
+sbgp-autonomousSysNum
+sbgp-routerIdentifier
+textNotice
+ipsecEndSystem
+IPSec End System
+ipsecTunnel
+IPSec Tunnel
+ipsecUser
+IPSec User
+id-it-caProtEncCert
+id-it-signKeyPairTypes
+id-it-encKeyPairTypes
+id-it-preferredSymmAlg
+id-it-caKeyUpdateInfo
+id-it-currentCRL
+id-it-unsupportedOIDs
+id-it-subscriptionRequest
+id-it-subscriptionResponse
+id-it-keyPairParamReq
+id-it-keyPairParamRep
+id-it-revPassphrase
+id-it-implicitConfirm
+id-it-confirmWaitTime
+id-it-origPKIMessage
+id-regCtrl
+id-regInfo
+id-regCtrl-regToken
+id-regCtrl-authenticator
+id-regCtrl-pkiPublicationInfo
+id-regCtrl-pkiArchiveOptions
+id-regCtrl-oldCertID
+id-regCtrl-protocolEncrKey
+id-regInfo-utf8Pairs
+id-regInfo-certReq
+id-alg-des40
+id-alg-noSignature
+id-alg-dh-sig-hmac-sha1
+id-alg-dh-pop
+id-cmc-statusInfo
+id-cmc-identification
+id-cmc-identityProof
+id-cmc-dataReturn
+id-cmc-transactionId
+id-cmc-senderNonce
+id-cmc-recipientNonce
+id-cmc-addExtensions
+id-cmc-encryptedPOP
+id-cmc-decryptedPOP
+id-cmc-lraPOPWitness
+id-cmc-getCert
+id-cmc-getCRL
+id-cmc-revokeRequest
+id-cmc-regInfo
+id-cmc-responseInfo
+id-cmc-queryPending
+id-cmc-popLinkRandom
+id-cmc-popLinkWitness
+id-cmc-confirmCertAcceptance
+id-on-personalData
+id-pda-dateOfBirth
+id-pda-placeOfBirth
+id-pda-gender
+id-pda-countryOfCitizenship
+id-pda-countryOfResidence
+id-aca-authenticationInfo
+id-aca-accessIdentity
+id-aca-chargingIdentity
+id-aca-group
+id-aca-role
+id-qcs-pkixQCSyntax-v1
+id-cct-crs
+id-cct-PKIData
+id-cct-PKIResponse
+ad_timestamping
+AD Time Stamping
+AD_DVCS
+ad dvcs
+basicOCSPResponse
+Basic OCSP Response
+OCSP Nonce
+CrlID
+OCSP CRL ID
+acceptableResponses
+Acceptable OCSP Responses
+noCheck
+OCSP No Check
+archiveCutoff
+OCSP Archive Cutoff
+serviceLocator
+OCSP Service Locator
+extendedStatus
+Extended OCSP Status
+trustRoot
+Trust Root
+rsaSignature
+X500algorithms
+directory services - algorithms
+directory
+Directory
+Management
+experimental
+Experimental
+Private
+security
+Security
+snmpv2
+SNMPv2
+enterprises
+Enterprises
+dcobject
+dcObject
+domainComponent
+domain
+selected-attribute-types
+Selected Attribute Types
+clearance
+RSA-MD4
+md4WithRSAEncryption
+ac-proxying
+subjectInfoAccess
+Subject Information Access
+id-aca-encAttrs
+policyConstraints
+X509v3 Policy Constraints
+targetInformation
+X509v3 AC Targeting
+noRevAvail
+X509v3 No Revocation Available
+ansi-X9-62
+ANSI X9.62
+prime-field
+characteristic-two-field
+id-ecPublicKey
+prime192v1
+prime192v2
+prime192v3
+prime239v1
+prime239v2
+prime239v3
+prime256v1
+CSPName
+Microsoft CSP Name
+AES-128-ECB
+AES-128-CBC
+AES-128-OFB
+aes-128-ofb
+AES-128-CFB
+aes-128-cfb
+AES-192-ECB
+aes-192-ecb
+AES-192-CBC
+aes-192-cbc
+AES-192-OFB
+aes-192-ofb
+AES-192-CFB
+aes-192-cfb
+AES-256-ECB
+AES-256-CBC
+AES-256-OFB
+aes-256-ofb
+AES-256-CFB
+aes-256-cfb
+holdInstructionCode
+Hold Instruction Code
+holdInstructionNone
+Hold Instruction None
+holdInstructionCallIssuer
+Hold Instruction Call Issuer
+holdInstructionReject
+Hold Instruction Reject
+pilot
+pilotAttributeType
+pilotAttributeSyntax
+pilotObjectClass
+pilotGroups
+iA5StringSyntax
+caseIgnoreIA5StringSyntax
+pilotObject
+pilotPerson
+account
+document
+documentSeries
+rFC822localPart
+dNSDomain
+domainRelatedObject
+friendlyCountry
+simpleSecurityObject
+pilotOrganization
+pilotDSA
+qualityLabelledData
+userId
+textEncodedORAddress
+rfc822Mailbox
+favouriteDrink
+roomNumber
+photo
+userClass
+documentIdentifier
+documentTitle
+documentVersion
+documentAuthor
+documentLocation
+homeTelephoneNumber
+secretary
+otherMailbox
+lastModifiedTime
+lastModifiedBy
+aRecord
+pilotAttributeType27
+mXRecord
+nSRecord
+sOARecord
+cNAMERecord
+associatedDomain
+associatedName
+homePostalAddress
+personalTitle
+mobileTelephoneNumber
+pagerTelephoneNumber
+friendlyCountryName
+organizationalStatus
+janetMailbox
+mailPreferenceOption
+buildingName
+dSAQuality
+singleLevelQuality
+subtreeMinimumQuality
+subtreeMaximumQuality
+personalSignature
+dITRedirect
+audio
+documentPublisher
+x500UniqueIdentifier
+mime-mhs
+MIME MHS
+mime-mhs-headings
+mime-mhs-bodies
+id-hex-partial-message
+id-hex-multipart-message
+generationQualifier
+pseudonym
+id-set
+Secure Electronic Transactions
+set-ctype
+content types
+set-msgExt
+message extensions
+set-attr
+set-policy
+set-certExt
+certificate extensions
+set-brand
+setct-PANData
+setct-PANToken
+setct-PANOnly
+setct-OIData
+setct-PI
+setct-PIData
+setct-PIDataUnsigned
+setct-HODInput
+setct-AuthResBaggage
+setct-AuthRevReqBaggage
+setct-AuthRevResBaggage
+setct-CapTokenSeq
+setct-PInitResData
+setct-PI-TBS
+setct-PResData
+setct-AuthReqTBS
+setct-AuthResTBS
+setct-AuthResTBSX
+setct-AuthTokenTBS
+setct-CapTokenData
+setct-CapTokenTBS
+setct-AcqCardCodeMsg
+setct-AuthRevReqTBS
+setct-AuthRevResData
+setct-AuthRevResTBS
+setct-CapReqTBS
+setct-CapReqTBSX
+setct-CapResData
+setct-CapRevReqTBS
+setct-CapRevReqTBSX
+setct-CapRevResData
+setct-CredReqTBS
+setct-CredReqTBSX
+setct-CredResData
+setct-CredRevReqTBS
+setct-CredRevReqTBSX
+setct-CredRevResData
+setct-PCertReqData
+setct-PCertResTBS
+setct-BatchAdminReqData
+setct-BatchAdminResData
+setct-CardCInitResTBS
+setct-MeAqCInitResTBS
+setct-RegFormResTBS
+setct-CertReqData
+setct-CertReqTBS
+setct-CertResData
+setct-CertInqReqTBS
+setct-ErrorTBS
+setct-PIDualSignedTBE
+setct-PIUnsignedTBE
+setct-AuthReqTBE
+setct-AuthResTBE
+setct-AuthResTBEX
+setct-AuthTokenTBE
+setct-CapTokenTBE
+setct-CapTokenTBEX
+setct-AcqCardCodeMsgTBE
+setct-AuthRevReqTBE
+setct-AuthRevResTBE
+setct-AuthRevResTBEB
+setct-CapReqTBE
+setct-CapReqTBEX
+setct-CapResTBE
+setct-CapRevReqTBE
+setct-CapRevReqTBEX
+setct-CapRevResTBE
+setct-CredReqTBE
+setct-CredReqTBEX
+setct-CredResTBE
+setct-CredRevReqTBE
+setct-CredRevReqTBEX
+setct-CredRevResTBE
+setct-BatchAdminReqTBE
+setct-BatchAdminResTBE
+setct-RegFormReqTBE
+setct-CertReqTBE
+setct-CertReqTBEX
+setct-CertResTBE
+setct-CRLNotificationTBS
+setct-CRLNotificationResTBS
+setct-BCIDistributionTBS
+setext-genCrypt
+generic cryptogram
+setext-miAuth
+merchant initiated auth
+setext-pinSecure
+setext-pinAny
+setext-track2
+setext-cv
+additional verification
+set-policy-root
+setCext-hashedRoot
+setCext-certType
+setCext-merchData
+setCext-cCertRequired
+setCext-tunneling
+setCext-setExt
+setCext-setQualf
+setCext-PGWYcapabilities
+setCext-TokenIdentifier
+setCext-Track2Data
+setCext-TokenType
+setCext-IssuerCapabilities
+setAttr-Cert
+setAttr-PGWYcap
+payment gateway capabilities
+setAttr-TokenType
+setAttr-IssCap
+issuer capabilities
+set-rootKeyThumb
+set-addPolicy
+setAttr-Token-EMV
+setAttr-Token-B0Prime
+setAttr-IssCap-CVM
+setAttr-IssCap-T2
+setAttr-IssCap-Sig
+setAttr-GenCryptgrm
+generate cryptogram
+setAttr-T2Enc
+encrypted track 2
+setAttr-T2cleartxt
+cleartext track 2
+setAttr-TokICCsig
+ICC or token signature
+setAttr-SecDevSig
+secure device signature
+set-brand-IATA-ATA
+set-brand-Diners
+set-brand-AmericanExpress
+set-brand-JCB
+set-brand-Visa
+set-brand-MasterCard
+set-brand-Novus
+DES-CDMF
+des-cdmf
+rsaOAEPEncryptionSET
+JOINT-ISO-ITU-T
+joint-iso-itu-t
+international-organizations
+International Organizations
+msSmartcardLogin
+Microsoft Smartcardlogin
+msUPN
+Microsoft Universal Principal Name
+AES-128-CFB1
+aes-128-cfb1
+AES-192-CFB1
+aes-192-cfb1
+AES-256-CFB1
+aes-256-cfb1
+AES-128-CFB8
+aes-128-cfb8
+AES-192-CFB8
+aes-192-cfb8
+AES-256-CFB8
+aes-256-cfb8
+DES-CFB1
+des-cfb1
+DES-CFB8
+des-cfb8
+DES-EDE3-CFB1
+des-ede3-cfb1
+DES-EDE3-CFB8
+des-ede3-cfb8
+street
+streetAddress
+postalCode
+id-ppl
+proxyCertInfo
+Proxy Certificate Information
+id-ppl-anyLanguage
+Any language
+id-ppl-inheritAll
+Inherit all
+nameConstraints
+X509v3 Name Constraints
+id-ppl-independent
+Independent
+identified-organization
+certicom-arc
+wap-wsg
+id-characteristic-two-basis
+onBasis
+tpBasis
+ppBasis
+c2pnb163v1
+c2pnb163v2
+c2pnb163v3
+c2pnb176v1
+c2tnb191v1
+c2tnb191v2
+c2tnb191v3
+c2onb191v4
+c2onb191v5
+c2pnb208w1
+c2tnb239v1
+c2tnb239v2
+c2tnb239v3
+c2onb239v4
+c2onb239v5
+c2pnb272w1
+c2pnb304w1
+c2tnb359v1
+c2pnb368w1
+c2tnb431r1
+secp112r1
+secp112r2
+secp128r1
+secp128r2
+secp160k1
+secp160r1
+secp160r2
+secp192k1
+secp224k1
+secp224r1
+secp256k1
+secp384r1
+secp521r1
+sect113r1
+sect113r2
+sect131r1
+sect131r2
+sect163k1
+sect163r1
+sect163r2
+sect193r1
+sect193r2
+sect233k1
+sect233r1
+sect239k1
+sect283k1
+sect283r1
+sect409k1
+sect409r1
+sect571k1
+sect571r1
+wap-wsg-idm-ecid-wtls1
+wap-wsg-idm-ecid-wtls3
+wap-wsg-idm-ecid-wtls4
+wap-wsg-idm-ecid-wtls5
+wap-wsg-idm-ecid-wtls6
+wap-wsg-idm-ecid-wtls7
+wap-wsg-idm-ecid-wtls8
+wap-wsg-idm-ecid-wtls9
+wap-wsg-idm-ecid-wtls10
+wap-wsg-idm-ecid-wtls11
+wap-wsg-idm-ecid-wtls12
+anyPolicy
+X509v3 Any Policy
+policyMappings
+X509v3 Policy Mappings
+inhibitAnyPolicy
+X509v3 Inhibit Any Policy
+Oakley-EC2N-3
+ipsec3
+Oakley-EC2N-4
+ipsec4
+CAMELLIA-128-CBC
+camellia-128-cbc
+CAMELLIA-192-CBC
+camellia-192-cbc
+CAMELLIA-256-CBC
+camellia-256-cbc
+CAMELLIA-128-ECB
+camellia-128-ecb
+CAMELLIA-192-ECB
+camellia-192-ecb
+CAMELLIA-256-ECB
+camellia-256-ecb
+CAMELLIA-128-CFB
+camellia-128-cfb
+CAMELLIA-192-CFB
+camellia-192-cfb
+CAMELLIA-256-CFB
+camellia-256-cfb
+CAMELLIA-128-CFB1
+camellia-128-cfb1
+CAMELLIA-192-CFB1
+camellia-192-cfb1
+CAMELLIA-256-CFB1
+camellia-256-cfb1
+CAMELLIA-128-CFB8
+camellia-128-cfb8
+CAMELLIA-192-CFB8
+camellia-192-cfb8
+CAMELLIA-256-CFB8
+camellia-256-cfb8
+CAMELLIA-128-OFB
+camellia-128-ofb
+CAMELLIA-192-OFB
+camellia-192-ofb
+CAMELLIA-256-OFB
+camellia-256-ofb
+subjectDirectoryAttributes
+X509v3 Subject Directory Attributes
+issuingDistributionPoint
+X509v3 Issuing Distribution Point
+certificateIssuer
+X509v3 Certificate Issuer
+SEED-ECB
+seed-ecb
+SEED-CBC
+seed-cbc
+SEED-OFB
+seed-ofb
+SEED-CFB
+seed-cfb
+id-PasswordBasedMAC
+password based MAC
+id-DHBasedMac
+Diffie-Hellman based MAC
+id-it-suppLangTags
+caRepository
+CA Repository
+id-smime-ct-compressedData
+id-ct-asciiTextWithCRLF
+id-aes128-wrap
+id-aes192-wrap
+id-aes256-wrap
+ecdsa-with-Recommended
+ecdsa-with-Specified
+ecdsa-with-SHA224
+ecdsa-with-SHA256
+ecdsa-with-SHA384
+ecdsa-with-SHA512
+hmacWithMD5
+hmacWithSHA224
+hmacWithSHA256
+hmacWithSHA384
+hmacWithSHA512
+dsa_with_SHA224
+dsa_with_SHA256
+whirlpool
+cryptopro
+cryptocom
+id-GostR3411-94-with-GostR3410-2001
+GOST R 34.11-94 with GOST R 34.10-2001
+id-GostR3411-94-with-GostR3410-94
+GOST R 34.11-94 with GOST R 34.10-94
+md_gost94
+GOST R 34.11-94
+id-HMACGostR3411-94
+HMAC GOST 34.11-94
+gost2001
+gost89
+GOST 28147-89
+gost89-cnt
+gost-mac
+GOST 28147-89 MAC
+prf-gostr3411-94
+GOST R 34.11-94 PRF
+id-GostR3410-2001DH
+GOST R 34.10-2001 DH
+id-GostR3410-94DH
+GOST R 34.10-94 DH
+id-Gost28147-89-CryptoPro-KeyMeshing
+id-Gost28147-89-None-KeyMeshing
+id-GostR3411-94-TestParamSet
+id-GostR3411-94-CryptoProParamSet
+id-Gost28147-89-TestParamSet
+id-Gost28147-89-CryptoPro-A-ParamSet
+id-Gost28147-89-CryptoPro-B-ParamSet
+id-Gost28147-89-CryptoPro-C-ParamSet
+id-Gost28147-89-CryptoPro-D-ParamSet
+id-Gost28147-89-CryptoPro-Oscar-1-1-ParamSet
+id-Gost28147-89-CryptoPro-Oscar-1-0-ParamSet
+id-Gost28147-89-CryptoPro-RIC-1-ParamSet
+id-GostR3410-94-TestParamSet
+id-GostR3410-94-CryptoPro-A-ParamSet
+id-GostR3410-94-CryptoPro-B-ParamSet
+id-GostR3410-94-CryptoPro-C-ParamSet
+id-GostR3410-94-CryptoPro-D-ParamSet
+id-GostR3410-94-CryptoPro-XchA-ParamSet
+id-GostR3410-94-CryptoPro-XchB-ParamSet
+id-GostR3410-94-CryptoPro-XchC-ParamSet
+id-GostR3410-2001-TestParamSet
+id-GostR3410-2001-CryptoPro-A-ParamSet
+id-GostR3410-2001-CryptoPro-B-ParamSet
+id-GostR3410-2001-CryptoPro-C-ParamSet
+id-GostR3410-2001-CryptoPro-XchA-ParamSet
+id-GostR3410-2001-CryptoPro-XchB-ParamSet
+id-GostR3410-94-a
+id-GostR3410-94-aBis
+id-GostR3410-94-b
+id-GostR3410-94-bBis
+id-Gost28147-89-cc
+GOST 28147-89 Cryptocom ParamSet
+gost94cc
+GOST 34.10-94 Cryptocom
+gost2001cc
+GOST 34.10-2001 Cryptocom
+id-GostR3411-94-with-GostR3410-94-cc
+GOST R 34.11-94 with GOST R 34.10-94 Cryptocom
+id-GostR3411-94-with-GostR3410-2001-cc
+GOST R 34.11-94 with GOST R 34.10-2001 Cryptocom
+id-GostR3410-2001-ParamSet-cc
+GOST R 3410-2001 Parameter Set Cryptocom
+LocalKeySet
+Microsoft Local Key set
+freshestCRL
+X509v3 Freshest CRL
+id-on-permanentIdentifier
+Permanent Identifier
+searchGuide
+businessCategory
+postalAddress
+postOfficeBox
+physicalDeliveryOfficeName
+telephoneNumber
+telexNumber
+teletexTerminalIdentifier
+facsimileTelephoneNumber
+x121Address
+internationaliSDNNumber
+registeredAddress
+destinationIndicator
+preferredDeliveryMethod
+presentationAddress
+supportedApplicationContext
+member
+owner
+roleOccupant
+seeAlso
+userPassword
+userCertificate
+cACertificate
+authorityRevocationList
+certificateRevocationList
+crossCertificatePair
+enhancedSearchGuide
+protocolInformation
+distinguishedName
+uniqueMember
+houseIdentifier
+supportedAlgorithms
+deltaRevocationList
+dmdName
+id-alg-PWRI-KEK
+id-aes128-GCM
+aes-128-gcm
+id-aes128-CCM
+aes-128-ccm
+id-aes128-wrap-pad
+id-aes192-GCM
+aes-192-gcm
+id-aes192-CCM
+aes-192-ccm
+id-aes192-wrap-pad
+id-aes256-GCM
+aes-256-gcm
+id-aes256-CCM
+aes-256-ccm
+id-aes256-wrap-pad
+AES-128-CTR
+AES-192-CTR
+aes-192-ctr
+AES-256-CTR
+id-camellia128-wrap
+id-camellia192-wrap
+id-camellia256-wrap
+anyExtendedKeyUsage
+Any Extended Key Usage
+RSASSA-PSS
+rsassaPss
+AES-128-XTS
+aes-128-xts
+AES-256-XTS
+aes-256-xts
+RC4-HMAC-MD5
+rc4-hmac-md5
+AES-128-CBC-HMAC-SHA1
+aes-128-cbc-hmac-sha1
+AES-192-CBC-HMAC-SHA1
+aes-192-cbc-hmac-sha1
+AES-256-CBC-HMAC-SHA1
+aes-256-cbc-hmac-sha1
+RSAES-OAEP
+rsaesOaep
+dhpublicnumber
+X9.42 DH
+brainpoolP160r1
+brainpoolP160t1
+brainpoolP192r1
+brainpoolP192t1
+brainpoolP224r1
+brainpoolP224t1
+brainpoolP256r1
+brainpoolP256t1
+brainpoolP320r1
+brainpoolP320t1
+brainpoolP384r1
+brainpoolP384t1
+brainpoolP512r1
+brainpoolP512t1
+PSPECIFIED
+pSpecified
+dhSinglePass-stdDH-sha1kdf-scheme
+dhSinglePass-stdDH-sha224kdf-scheme
+dhSinglePass-stdDH-sha256kdf-scheme
+dhSinglePass-stdDH-sha384kdf-scheme
+dhSinglePass-stdDH-sha512kdf-scheme
+dhSinglePass-cofactorDH-sha1kdf-scheme
+dhSinglePass-cofactorDH-sha224kdf-scheme
+dhSinglePass-cofactorDH-sha256kdf-scheme
+dhSinglePass-cofactorDH-sha384kdf-scheme
+dhSinglePass-cofactorDH-sha512kdf-scheme
+dh-std-kdf
+dh-cofactor-kdf
+NEW CERTIFICATE REQUEST
+X509 CRL
+RSA PRIVATE KEY
+RSA PUBLIC KEY
+DSA PRIVATE KEY
+DSA PARAMETERS
+EC PRIVATE KEY
+external/lib/boringssl/src/crypto/pem/pem_info.c
+X509 CERTIFICATE
+TRUSTED CERTIFICATE
+strlen(objstr)+23+2*iv_len+13 <= sizeof buf
+ENCRYPTED
+MIC-CLEAR
+MIC-ONLY
+BAD-TYPE
+Proc-Type: 4,
+DEK-Info: 
+external/lib/boringssl/src/crypto/pem/pem_lib.c
+Proc-Type: 
+-----BEGIN 
+-----
+-----END 
+iv_len <= (int)sizeof(iv)
+Expecting: 
+ANY PRIVATE KEY
+ENCRYPTED PRIVATE KEY
+X9.42 DH PARAMETERS
+PKCS7
+PKCS #7 SIGNED DATA
+external/lib/boringssl/src/crypto/pem/pem_oth.c
+external/lib/boringssl/src/crypto/pem/pem_pk8.c
+external/lib/boringssl/src/crypto/pem/pem_pkey.c
+%s PRIVATE KEY
+%s PARAMETERS
+CERTIFICATE PAIR
+external/lib/boringssl/src/crypto/pkcs8/p5_pbe.c
+PBEPARAM
+external/lib/boringssl/src/crypto/pkcs8/p5_pbev2.c
+PBKDF2PARAM
+keylength
+PBE2PARAM
+keyfunc
+PKCS8_PRIV_KEY_INFO
+pkeyalg
+attributes
+TYPE=
+external/lib/boringssl/src/crypto/pkcs8/pkcs8.c
+out_p12 == ((void *)0)
+external/lib/boringssl/src/crypto/rsa/blinding.c
+external/lib/boringssl/src/crypto/rsa/padding.c
+emLen >= 1
+external/lib/boringssl/src/crypto/rsa/rsa.c
+RSA_OAEP_PARAMS
+hashFunc
+maskGenFunc
+pSourceFunc
+RSA_PSS_PARAMS
+hashAlgorithm
+maskGenAlgorithm
+saltLength
+trailerField
+external/lib/boringssl/src/crypto/rsa/rsa_impl.c
+No old-style OpenSSL locks anymore
+external/lib/boringssl/src/crypto/x509/a_digest.c
+external/lib/boringssl/src/crypto/x509/a_sign.c
+\W%08lX
+\U%04lX
+\%02X
+external/lib/boringssl/src/crypto/x509/a_verify.c
+external/lib/boringssl/src/crypto/x509/asn1_gen.c
+Char=
+ASCII
+BITLIST
+string=
+GENTIME
+OCTETSTRING
+BITSTR
+BITSTRING
+UTF8String
+VISIBLE
+TELETEXSTRING
+GeneralString
+GENSTR
+NUMERIC
+EXPLICIT
+IMPLICIT
+OCTWRAP
+SEQWRAP
+SETWRAP
+BITWRAP
+FORMAT
+external/lib/boringssl/src/crypto/x509/by_file.c
+Load file into cache
+external/lib/boringssl/src/crypto/x509/i2d_pr.c
+external/lib/boringssl/src/crypto/x509/pkcs7.c
+inp == CBS_data(&cert) + CBS_len(&cert)
+inp == CBS_data(&crl_data) + CBS_len(&crl_data)
+Certificate Revocation List (CRL):
+%8sVersion %lu (0x%lx)
+%8sIssuer: %s
+%8sLast Update: 
+%8sNext Update: 
+CRL extensions
+Revoked Certificates:
+No Revoked Certificates.
+    Serial Number: 
+        Revocation Date: 
+CRL entry extensions
+external/lib/boringssl/src/crypto/x509/t_crl.c
+        Subject OCSP hash: 
+        Public key OCSP hash: 
+    Signature Algorithm: 
+%s %2d %02d:%02d:%02d%.*s %d%s
+Bad time value
+%s %2d %02d:%02d:%02d %d%s
+Certificate:
+    Data:
+%8sVersion: %lu (0x%lx)
+        Serial Number:
+%12s%s
+%02x%c
+        Issuer:%c
+        Validity
+            Not Before: 
+            Not After : 
+        Subject:%c
+        Subject Public Key Info:
+%12sPublic Key Algorithm: 
+%12sUnable to load Public Key
+%8sIssuer Unique ID: 
+%8sSubject Unique ID: 
+X509v3 extensions
+external/lib/boringssl/src/crypto/x509/t_x509.c
+%*sTrusted Uses:
+%*sNo Trusted Uses.
+%*sRejected Uses:
+%*sNo Rejected Uses.
+%*sAlias: %s
+%*sKey Id: 
+%s%02X
+external/lib/boringssl/src/crypto/x509/x509_att.c
+name=
+external/lib/boringssl/src/crypto/x509/x509_cmp.c
+/etc/ssl/private
+/etc/ssl
+/etc/ssl/certs
+/etc/ssl/cert.pem
+SSL_CERT_DIR
+SSL_CERT_FILE
+external/lib/boringssl/src/crypto/x509/x509_lu.c
+NO X509_NAME
+external/lib/boringssl/src/crypto/x509/x509_obj.c
+external/lib/boringssl/src/crypto/x509/x509_r2x.c
+external/lib/boringssl/src/crypto/x509/x509_req.c
+external/lib/boringssl/src/crypto/x509/x509_trs.c
+compatible
+SSL Client
+SSL Server
+S/MIME email
+Object Signer
+OCSP responder
+OCSP request
+TSA server
+unable to get issuer certificate
+unable to get certificate CRL
+unable to decrypt certificate's signature
+unable to decrypt CRL's signature
+unable to decode issuer public key
+certificate signature failure
+CRL signature failure
+certificate is not yet valid
+CRL is not yet valid
+certificate has expired
+CRL has expired
+format error in certificate's notBefore field
+format error in certificate's notAfter field
+format error in CRL's lastUpdate field
+format error in CRL's nextUpdate field
+out of memory
+self signed certificate
+self signed certificate in certificate chain
+unable to get local issuer certificate
+unable to verify the first certificate
+certificate chain too long
+certificate revoked
+invalid CA certificate
+invalid non-CA certificate (has CA markings)
+proxy path length constraint exceeded
+proxy certificates not allowed, please set the appropriate flag
+unsupported certificate purpose
+certificate not trusted
+certificate rejected
+application verification failure
+subject issuer mismatch
+authority and subject key identifier mismatch
+authority and issuer serial number mismatch
+key usage does not include certificate signing
+unable to get CRL issuer certificate
+unhandled critical extension
+key usage does not include CRL signing
+key usage does not include digital signature
+unhandled critical CRL extension
+invalid or inconsistent certificate extension
+invalid or inconsistent certificate policy extension
+no explicit policy
+Different CRL scope
+Unsupported extension feature
+RFC 3779 resource not subset of parent's resources
+permitted subtree violation
+excluded subtree violation
+name constraints minimum and maximum not supported
+unsupported name constraint type
+unsupported or invalid name constraint syntax
+unsupported or invalid name syntax
+CRL path validation error
+Suite B: certificate version invalid
+Suite B: invalid public key algorithm
+Suite B: invalid ECC curve
+Suite B: invalid signature algorithm
+Suite B: curve not allowed for this LOS
+Suite B: cannot sign P-384 with P-256
+Hostname mismatch
+Email address mismatch
+IP address mismatch
+error number %ld
+external/lib/boringssl/src/crypto/x509/x509_v3.c
+external/lib/boringssl/src/crypto/x509/x509_vfy.c
+OPENSSL_ALLOW_PROXY_CERTS
+smime_sign
+ssl_client
+ssl_server
+external/lib/boringssl/src/crypto/x509/x509name.c
+external/lib/boringssl/src/crypto/x509/x509spki.c
+X509_ALGORS
+X509_ALGOR
+X509_ATTRIBUTE
+value.set
+value.single
+external/lib/boringssl/src/crypto/x509/x_crl.c
+X509_CRL
+sig_alg
+X509_CRL_INFO
+lastUpdate
+nextUpdate
+X509_REVOKED
+revocationDate
+X509_EXTENSIONS
+X509_EXTENSION
+critical
+external/lib/boringssl/src/crypto/x509/x_info.c
+external/lib/boringssl/src/crypto/x509/x_name.c
+X509_NAME_INTERNAL
+X509_NAME_ENTRIES
+X509_NAME_ENTRY
+external/lib/boringssl/src/crypto/x509/x_pkey.c
+external/lib/boringssl/src/crypto/x509/x_pubkey.c
+X509_PUBKEY
+public_key
+X509_REQ
+req_info
+X509_REQ_INFO
+subject
+pubkey
+X509_SIG
+digest
+NETSCAPE_SPKI
+spkac
+sig_algor
+NETSCAPE_SPKAC
+challenge
+X509_VAL
+notBefore
+notAfter
+cert_info
+X509_CINF
+validity
+issuerUID
+subjectUID
+X509_CERT_PAIR
+forward
+reverse
+X509_CERT_AUX
+trust
+reject
+alias
+keyid
+always
+external/lib/boringssl/src/crypto/x509v3/v3_akey.c
+serial
+AUTHORITY_KEYID
+external/lib/boringssl/src/crypto/x509v3/v3_alt.c
+othername
+X400Name
+EdiPartyName
+DirName
+IP Address
+Registered ID
+othername:<unsupported>
+X400Name:<unsupported>
+EdiPartyName:<unsupported>
+email:%s
+DNS:%s
+URI:%s
+DirName: 
+IP Address:%d.%d.%d.%d
+IP Address:<invalid>
+dirName
+pathlen
+external/lib/boringssl/src/crypto/x509v3/v3_bcons.c
+section:
+,name:
+,value:
+BASIC_CONSTRAINTS
+external/lib/boringssl/src/crypto/x509v3/v3_bitst.c
+Digital Signature
+digitalSignature
+Non Repudiation
+nonRepudiation
+Key Encipherment
+keyEncipherment
+Data Encipherment
+dataEncipherment
+Key Agreement
+keyAgreement
+Certificate Sign
+keyCertSign
+CRL Sign
+cRLSign
+Encipher Only
+encipherOnly
+Decipher Only
+decipherOnly
+Object Signing
+objsign
+Unused
+reserved
+SSL CA
+sslCA
+S/MIME CA
+emailCA
+Object Signing CA
+objCA
+critical,
+ASN1:
+external/lib/boringssl/src/crypto/x509v3/v3_conf.c
+,section=
+, value=
+%*sCPS: %s
+%*sUser Notice:
+%*sOrganization: %s
+%*sNumber%s: 
+%*sExplicit Text: %s
+%*sUnknown Qualifier: 
+%*sPolicy: 
+external/lib/boringssl/src/crypto/x509v3/v3_cpols.c
+ia5org
+policyIdentifier
+userNotice
+explicitText
+noticeNumbers
+Non Critical
+%*s%s
+%*sNo Qualifiers
+NOTICEREF
+noticenos
+USERNOTICE
+noticeref
+exptext
+POLICYQUALINFO
+pqualid
+d.cpsuri
+d.usernotice
+d.other
+POLICYINFO
+policyid
+qualifiers
+CERTIFICATEPOLICIES
+%*s%s:
+%*sFull Name:
+%*sRelative Name:
+%*sCRL Issuer:
+%*sOnly User Certificates
+%*sOnly CA Certificates
+%*sIndirect CRL
+Only Some Reasons
+%*sOnly Attribute Certificates
+external/lib/boringssl/src/crypto/x509v3/v3_crld.c
+CRLissuer
+onlyuser
+onlyCA
+onlyAA
+indirectCRL
+onlysomereasons
+ISSUING_DIST_POINT
+distpoint
+onlyattr
+CRL_DIST_POINTS
+CRLDistributionPoints
+DIST_POINT_NAME
+name.fullname
+name.relativename
+unused
+Key Compromise
+keyCompromise
+CA Compromise
+CACompromise
+Affiliation Changed
+affiliationChanged
+Superseded
+superseded
+Cessation Of Operation
+cessationOfOperation
+Certificate Hold
+certificateHold
+Privilege Withdrawn
+privilegeWithdrawn
+AA Compromise
+AACompromise
+Unspecified
+unspecified
+Remove From CRL
+removeFromCRL
+external/lib/boringssl/src/crypto/x509v3/v3_extku.c
+EXTENDED_KEY_USAGE
+GENERAL_NAMES
+GeneralNames
+GENERAL_NAME
+d.otherName
+d.rfc822Name
+d.dNSName
+d.x400Address
+d.directoryName
+d.ediPartyName
+d.uniformResourceIdentifier
+d.iPAddress
+d.registeredID
+EDIPARTYNAME
+nameAssigner
+partyName
+OTHERNAME
+type_id
+external/lib/boringssl/src/crypto/x509v3/v3_ia5.c
+external/lib/boringssl/src/crypto/x509v3/v3_info.c
+AUTHORITY_INFO_ACCESS
+ACCESS_DESCRIPTION
+location
+external/lib/boringssl/src/crypto/x509v3/v3_lib.c
+%d.%d.%d.%d/%d.%d.%d.%d
+Permitted
+Excluded
+permitted
+excluded
+external/lib/boringssl/src/crypto/x509v3/v3_ncons.c
+NAME_CONSTRAINTS
+permittedSubtrees
+excludedSubtrees
+GENERAL_SUBTREE
+minimum
+maximum
+external/lib/boringssl/src/crypto/x509v3/v3_pci.c
+file:
+text:
+%*sPath Length Constraint: 
+infinite
+%*sPolicy Language: 
+%*sPolicy Text: %s
+PROXY_CERT_INFO_EXTENSION
+pcPathLengthConstraint
+proxyPolicy
+PROXY_POLICY
+policyLanguage
+Require Explicit Policy
+Inhibit Policy Mapping
+external/lib/boringssl/src/crypto/x509v3/v3_pcons.c
+requireExplicitPolicy
+inhibitPolicyMapping
+POLICY_CONSTRAINTS
+Not After: 
+PKEY_USAGE_PERIOD
+external/lib/boringssl/src/crypto/x509v3/v3_pmaps.c
+POLICY_MAPPINGS
+POLICY_MAPPING
+issuerDomainPolicy
+subjectDomainPolicy
+%*s<Parse Error>
+%*s<Not Supported>
+%*s%s
+external/lib/boringssl/src/crypto/x509v3/v3_purp.c
+SSL client
+sslclient
+Netscape SSL server
+nssslserver
+S/MIME signing
+smimesign
+S/MIME encryption
+smimeencrypt
+crlsign
+Any Purpose
+OCSP helper
+ocsphelper
+Time Stamp signing
+timestampsign
+external/lib/boringssl/src/crypto/x509v3/v3_skey.c
+%*sVersion: %ld (0x%lX)
+%*sZone: %s, User: 
+external/lib/boringssl/src/crypto/x509v3/v3_sxnet.c
+SXNET
+SXNETID
+ ' ) - 3 G M Q _ c e i w } 
+!5!A!I!O!Y![!_!s!}!
+"!"%"+"1"9"K"O"c"g"s"u"
+#'#)#/#3#5#E#Q#S#Y#c#k#
+$)$=$A$C$M$_$g$k$y$}$
+%'%1%=%C%K%O%s%
+&'&)&5&;&?&K&S&Y&e&i&o&{&
+'5'7'M'S'U'_'k'm's'w'
+(!(1(=(?(I(Q([(](a(g(u(
+)!)#)?)G)])e)i)o)u)
+*%*/*O*U*_*e*k*m*s*
++'+1+3+=+?+K+O+U+i+m+o+{+
+,#,/,5,9,A,W,Y,i,w,
+-;-C-I-M-a-e-q-
+.%.-.3.7.9.?.W.[.o.y.
+/'/)/A/E/K/M/Q/W/o/u/}/
+0#0)070;0U0Y0[0g0q0y0}0
+1!1'1-191C1E1K1]1a1g1m1s1
+2)252Y2]2c2k2o2u2w2{2
+3%3+3/353A3G3[3_3g3k3s3y3
+474E4U4W4c4i4m4
+5-535;5A5Q5e5o5q5w5{5}5
+6#6165676;6M6O6S6Y6a6k6m6
+7?7E7I7O7]7a7u7
+8!83858A8G8K8S8W8_8e8o8q8}8
+9#9%9)9/9=9A9M9[9k9y9}9
+:':+:1:K:Q:[:c:g:m:y:
+;!;#;-;9;E;S;Y;_;q;{;
+<)<5<C<O<S<[<e<k<q<
+=!=-=3=7=?=C=o=s=u=y={=
+>#>)>/>3>A>W>c>e>w>
+?7?;?=?A?Y?_?e?g?y?}?
+@!@%@+@1@?@C@E@]@a@g@m@
+A!A3A5A;A?AYAeAkAwA{A
+B#B)B/BCBSBUB[BaBsB}B
+C%C'C3C7C9COCWCiC
+D#D)D;D?DEDKDQDSDYDeDoD
+E+E1EAEIESEUEaEwE}E
+Ag*g*
+0123456789ABCDEF
+0123456789ABCDEF
+lib/cbuf/cbuf.c
+ispow2(len)
+len < valpow2(cbuf->len_pow2)
+pos > 0
+cbuf && regions
+cbuf->tail < sz
+ret <= sz
+buffer at %p, size %u
+took %llu usecs to crc32 %d bytes (%lld bytes/sec)
+took %llu usecs to adler32 %d bytes (%lld bytes/sec)
+usage: %s <address> <size>
+0x%hx
+crc16
+adler32
+bench_cksum
+benchmark the checksum routines
++9JXiy
+command_loop
+command history:
+argc %d, argv %p
+%d: str '%s', i %ld, u %#lx, b %d
+command list:
+%-16s: %s
+error: line too long
+lib/console/console.c
+c != '\0'
+c == '"'
+c == '$'
+c == ';'
+command not found
+%s: not enough memory
+entering main console loop
+exiting main console loop
+[%d/%d]
+terminating repeat loop, command exited with status %d
+Usage: repeat <times> <delay in ms> <cmd> [args..]
+block->next == NULL
+entering panic shell loop
+this list
+test the command processor
+command history
+repeats command multiple times
+panic (caller %p): 
+         
+0x%016llx: 
+0x%08llx: 
+libdpc
+#address-cells
+#size-cells
+linux,phandle
+/aliases
+<valid offset/length>
+<no error>
+<unknown error>
+FDT_ERR_NOTFOUND
+FDT_ERR_EXISTS
+FDT_ERR_NOSPACE
+FDT_ERR_BADOFFSET
+FDT_ERR_BADPATH
+FDT_ERR_BADSTATE
+FDT_ERR_TRUNCATED
+FDT_ERR_BADMAGIC
+FDT_ERR_BADVERSION
+FDT_ERR_BADSTRUCTURE
+FDT_ERR_BADLAYOUT
+lib/gfx/gfx.c
+target->format == source->format
+gfx_surface_blend: unimplemented colorspace combination (source %d target %d)
+width > 0
+height > 0
+stride >= width
+format < GFX_FORMAT_MAX
+invalid graphics format
+invalid graphics format)
+%s display_info : output information bout the current display
+%s rgb_bars   : Fill frame buffer with rgb bars
+%s test_pattern : Fill frame with test pattern
+%s fill r g b   : Fill frame buffer with RGB888 value and force update
+%s mandelbrot   : Fill frame buffer with Mandelbrot fractal
+no display to draw on!
+display_info
+display:
+framebuffer %p
+width %u height %u stride %u
+format %u
+rgb_bars
+test_pattern
+mandelbrot
+gfx commands
+caller %p malloc %zu -> %p
+caller %p memalign %zu, %zu -> %p
+caller %p calloc %zu, %zu -> %p
+caller %p realloc %p, %zu -> %p
+caller %p free %p
+%s info
+%s trace
+%s trim
+%s alloc <size> [alignment]
+%s realloc <ptr> <size>
+%s free <address>
+delayed free list:
+node %p
+pass %d
+lib/heap/heap_wrapper.c
+((addr_t)ptr[index] % align) == 0
+trace
+heap trace is now %s
+memalign returns %p
+realloc
+realloc returns %p
+unrecognized command
+heap debug commands
+Page allocator is based on pmm
+lib/heap/page_alloc.c
+IS_PAGE_ALIGNED((uintptr_t)ptr)
+page_alloc
+page allocator debug commands
+0X0P+0
+0x0p+0
+0.000000
+<range>
+<null>
+General Error
+No Error
+0123456789abcdef0123456789ABCDEFlib/heap/miniheap/miniheap.c
+(len % sizeof(void *)) == 0
+chunk_end <= (vaddr_t)next_chunk
+Heap dump (using miniheap):
+base %p, len 0x%zx
+free list:
+base %p, end 0x%lx, len 0x%zx
+(chunk->len % sizeof(void *)) == 0
+chunk->len >= size
+%s:%d: failed to grow kernel heap by 0x%zx bytes
+as->magic == HEAP_MAGIC
+end > start
+end_page <= end
+start_page >= start
+heap_grow
+lib/io/io.c
+io->magic == IO_HANDLE_MAGIC
+x,pLplpMpmp
+<3i @
+qU$@8@
+:opLp
+=Ia_!
+z\z\z:b 
+=ia_!
+{|{|{;c 
+V$A>iaD%
+U$@8*`
+y C(C
+LsltA
+LulrC
+|`Z&C
+ @[yD!
+y=y=y=y=y=y_!
+,pLulsC
+,pLuV
+,pLuC
+Lwc@,q@CR
+xlpLp
+=HG8C
+Lp_ @
+Lp_ @
+lpLpS 
+0L`,q
+2awlp
+,pLulvC
+LulvC
+E C @F
+<yOxy 
+,p_ @
+6{[c2#
+y=y=y=y
+,pLpC
+,pLp|
+,pLu@
+LvltC
+Ih0Jpp
+,pLs"
+,pLs"
+,pLs"
+LqltA
+LsltC
+LultC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLp^
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+C(F @,shG
+_#O6Lp_ 
+z]z]z
+|`Z&C
+y=y=y=y
+y=z]zS%
+}{S%~
+#@0H 
+0B#[0
+G@@hEHFn
+Yc/ A
+LultC
+ALrltC
+,pLpltC
+ALrltC
+,pLpltb
+ALrltC
+ALrltC
+ALqltC
+,pLpltC
+ALqltC
+,pLplt
+ALqltC
+ALqltC
+,pLu0
+,pLuC
+,pLulrC
+,pLuC
+,pLulrC
+,pLqC
+,pLuT 
+,pLuP
+,pLs"
+,pLs"
+ALqltC
+LsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+,pLu0
+?J8`,q
+op_&A
+  B]}
+0B#[0
+0B'_0
+J'@2,q
+[`Z$B
+_#@6Lp_!
+Lqlq%x
+^`Z%B
+p,p_!
+DtE{ 
+,pLuC
+LulrC
+,pLulsC
+c@,p>
+/x,pz
+qgq/%
+b,s<!A
+LulrC
+,pLp(
+,pLulr
+LvltC
+,pLuA
+LultC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+LplrB
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLplr
+8`Z%A
+8`Z%A
+qdq%~
+0B#[0
+,pLpcC
+{}{}{}{}{
+,pLpcC
+z]z]z]z]|
+{NzxGn{PKT#
+{ey;x
+,pLuC
+,pLuC
+LultB
+LultC
+,pLuC
+LultC
+Lqlp%xv
+01234567
+amesc
+$!$!$!
+IBMcQ|v
+C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!C!
+:FBFB
+R([HcHcHcHcHcHcHcHcIcHcIcHcIcH[HcIcIcIcHcHcIcI[H[([
+JfB%:
+)c)C!
+:FBfB
+[([H[HcicicicicicicicicicicicicicIcHcH[H[IcIcHcIcIcHcHcI[IcHcH[IcHcIcIcHcHcIcH[H[HcicicicicicicIcIcH[([
+[([IcicicicicicicicicicicicicicicicicicicicicIcIcH[H[([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[H[H[IcicicicicicicIc([([
+IB$!Y
+[([([H[icicicicicIcH[H[H[H[([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[H[([H[H[([([([([H[H[H[H[([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[H[HcIcIcIcicicicIcIcIc([
+[([IcicicIcIcIcIcH[H[([([([([([([([([([([([([([H[([([([([H[H[H[H[([([([([H[H[H[H[H[([H[H[([([([([([([([([([([([([([([([([([([([([([I[H[H[([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[H[H[H[H[IcIcicIcH[([
+[([HcIcIcI[I[H[H[H[H[H[([([([([([([([([([([([([([([([([([([([([
+R([([H[H[Hc([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[H[H[IcI[IcIc([
+SH[icIcIcHcHcH[H[H[([([([([([([([([([([([([([([([([([([
+BeBeBeBeBeBeBeBeB
+BeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeB
+S([([([H[H[([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[Icicicic
+[([IcicicIcH[H[([([([([([([([([([([([([H[([([([([([([
+BeBeBeBeBeBeB
+BeBeBeBeBeBeBeBeB
+BeBeBeBeB
+BeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+[([([([([([H[([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([([H[([([H[icicH[
+SicicicHcIcH[H[([([([([([([([([([([([([H[([([([([
+BeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeB
+BeBeB
+BeBeBeBeBeBeBeBeBeBeB
+BeBeBeB
+BeBeBeBeBeB
+[([([([([([H[([([([([([([([([([([([([([([([([([([([([([([([([H[([H[([([H[ic
+S%Bc)
+[IcicicicHc([([([([([([([([([([([([H[H[([([([
+BeBeBeBeBeBeBeBeBeBeBeBeBeB
+BeBeB
+BeBeBeBeBeBeBeB
+[([([H[([([H[([([([([([([([([([([([([([([([([([([([([([([H[H[([([([Icicic
+[FB#!a
+cIcH[H[([([([([([([([H[([([([([([
+BeBeBeBeB
+BeBeB
+BeBeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBeB
+[([H[H[H[([([([([([([([([([([([([([([([([([([([([([([([([([([([Ic
+cicH[([([([([([([H[H[I[H[H[([([
+BeBeB
+BeBeBeBeBeBeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBeBeB
+S([H[H[H[([([([([([([([([([([([([([([([([([([([H[H[([H[([([([H[ic
+c([FBC)
+cIc([([([([([([H[H[H[H[([
+BeBeBeBeBeBeBeBeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeB
+BeBeBeB
+BeBeBeBeBeB
+[([I[I[H[([([([([([([([([([([([([([([([([([([([H[([H[([([([([ic
+cicHc([([([([H[IcH[H[H[([
+BeBeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBeB
+[([H[H[([([([([([([([([([([([([([([([([([([([([H[([([([([([Hc
+[icicH[([([([([([H[I[([([
+BeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+R([I[H[([([([([([([([([([([([([([([([([([([([H[([([([([([([H[
+RHcicIcH[([([([([([I[H[([
+BeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+[H[I[H[([([([([([([([([([([([([([([([([([([([([([([([ic
+#!FB([icicH[([([([([([([([H[
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+R([([H[([([([([([([([([([([([([([([([([([H[([([H[
+JH[IcH[H[([([([([([([H[H[
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+R([([([([([([([([([([([([([([([([([([([([([Ic([
+RicIcH[H[([([([([([([H[([
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+S([H[H[([([([([([([([([([([([([([H[([
+[icH[([([([([([([([([H[([
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+R([([([([([([([([([([([([([([([H[
+#!fBH[icH[([([([([([([H[H[([
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+[([([([([([([([([([([([([icH[
+JicicH[([([([([([H[H[([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+S([([([([([([([([H[([
+cH[([([([([([([H[([
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeB
+S([([([([([([H[
+kHc([([([([([([H[H[
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+J([H[([([([ic
+kic([([([([([([I[([
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeB
+JH[H[([([
+Jicic([([([([([([H[([
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeBeBeB
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+RIc([IcH[
+JIcicH[([([([([([I[([
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+J([([
+RicicIc([([([([H[H[([
+JeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+[Icic
+JicicH[([([([([([I[H[
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeBeBeBeB
+1([icHc([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+fBicIcH[([([([([([([
+JeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BH[([
+RicH[([([([([H[([
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+JicFB
+1IcHc([([([([([H[([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+fBicH[([([([([([([
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BH[FB
+Ric([([([([H[([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+1icic([([([H[([
+JeBeB
+BeBeBeB
+BeBeB
+BeBeB
+cIc([([H[I[([
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+JHcicC!
+cH[([([H[([
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeBeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+FBicic([([([I[
+JeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeBeBeB
+BeBeB
+BeBeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+cIc([([H[([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeB
+BeBeBeB
+BeBeB
+BeBeB
+fB"!b
+c)([ic([([([I[
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+1Hcic([([H[H[
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+FBIcI[([([H[([
+JeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+JicH[([([([
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+[icH[([([H[
+BeBeB
+BeBeB
+BeBeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+)HcIc([([([H[
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+1icH[([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+9icH[([([([([([
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+cHc([([([([([
+JeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+cHc([([([([H[
+JeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+cIc([([([([H[
+ReBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+cH[([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+cH[([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+9icH[([([([([([H[
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+)icH[([([([([([Ic
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+!([H[([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+JIc([([([([([([H[
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+:ic([([([([([([H[
+ReBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+M[iBz
+1IcH[([([([([([I[
+BeBeB
+BeBeBeB
+BeBeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+cIcIcc)
+1IcH[([([([([([H[([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+1ic([H[icfB 
+)icIc([([([([([([H[
+ReBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+#!IcIc([H[ic
+#!H[Ic([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+Sic([([H[IcIcd)
+([ic([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+Jic([([([H[H[
+c([([([([([([H[([
+ReBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+9ic([([([([H[([ic
+kH[([([([([([([([
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeB
+BeBeBeBH[
+C!H[Ic([([([([([([ic
+cH[([([([([([([([([
+JeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBEBE:%:%:E:E:$:%:%:E:%:%:%:%:%:%:%:E:E:E:EBEBeBeB
+BeBeB
+c([([([([([([([icH[#!
+#!Icic([([([([([([([([
+BeBeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBEBE:E:E:%:%:$:$:$:$:$:$:$:%:$:%:$:$:$:$:$:$:$:$:$:%:$:$:$:%:$:E:eBeB
+BeBeB
+Ric([([H[([([([([H[ic
+c([([([([([([([([([
+BeBeBEBeBE:E:E:%:E:%:%:$:%:$:$:%:$:%:%:$:%:%:$:%:%:%:%:%:%:E:E:E:E:%:%:%:$:$:$:$:$:%:$:%:EBeB
+%:icH[([([([([([([H[
+)ic([([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBEBEBE:E:$:%:$:$:%:$:%:$:%:$:$:$:%:$:%:$:%:$:%:$:E:%:$:$:$:$:$:E:E:EBE:E:%:E:EBE:%:$:%:$:%:E:$:%:$:E:EBeBeB
+1icH[([([([([([([H[
+[Ic([([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBE:EBE:E:E:E:D:%:$:%:%:%:$:$:$:%:$:%:%:%:%:$:E:E:E:E:eBEBE:E:%:$:E:EBEBE:$:%:%:E:EBEBeBeBeBEBEBeBeBEBE:$:%:EBEBEBE:E:E:E:$:$:E:eBeBeBeB
+)IcIc([([([([([([([
+c([([([([([([([([([
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeBeBeBeBeBeBeBeBEBEBE:$:E:E:$:$:%:%:$:%:$:%:%:$:%:$:$:$:$:E:%:$:%:E:EBeBE:
+)c!$:EB
+JeBEBEB
+JeBEBEBE:EBEBeBeJ
+JeBeB
+JeB%:$:EBeBeBEBEBEBEB%:%:%:$:E:eB
+JeB"! 
+1icIc([([([([([([([ic
+RHc([([([([([([([H[([
+BeBEBeBEB
+BeBeB
+BeBeBeBeBeBeBeBeBE:EBE:EBE:E:E:%:D:E:E:E:%:$:$:$:$:$:$:$:$:$:$:$:$:%:$:$:$:%:E:%:$:%:eBEBEB$:EB
+JeJEBEB
+JeBeBeBeBEB%:%:$:%:E:eBeB
+%:icH[H[([([([([([([ic([
+)ic([([([H[IcH[H[([
+BeBeBeBE:E:eB
+BeBeB
+BE:E:eBEB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBeBeBEBEBEBE:E:E:%:E:%:%:$:$:$:%:%:%:$:$:$:$:%:%:$:$:%:$:$:%:$:$:%:%:%:$:$:$:$:$:E:E:$:EBeBEBeB
+eB'['c
+%BEBc)
+khkHc
+JeBEB$:E:E:%:%:E:EBeB
+BeBeB
+JeBeB
+fBic([H[([([([([([([IcI[#!
+JicI[HcHcicicicic
+BE:$:$:$:eBeBE:%:$:eBeBE:E:E:EB
+BeBeBeBEBEBEBEBeBeBeBeBeBeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeBeBEBEBE:EBE:E:E:D:$:$:$:%:$:%:$:$:$:$:$:%:%:%:%:$:%:%:$:%:%:$:%:%:%:$:%:%:E:E:$:$:$:$:$:%:$:%:$:EBeBE:E:EB
+REBB!
+9is#!@
+JeBEBeBEBE:E:E:%:E:eB
+JeBC!`
+R)[([([([([([([Icicd)
+kikik
+JEB$:E:EBEB$:$:$:%:%:EBEBE:%:eBeBE:E:E:$:$:%:$:$:%:E:%:E:E:E:E:E:EBE:EBeBeBeBeBeBeBeBeBeBeBeBeBEBEBE:E:E:E:E:E:E:E:E:E:E:E:E:E:E:E:E:E:E:EBE:E:EBeBeBEBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBeBEBeBEBEBEBE:EBEBE:E:E:E:$:$:%:$:%:%:$:%:$:$:$:%:$:$:$:$:%:%:$:$:%:$:%:$:$:$:$:$:%:E:$:%:E:E:E:$:eBeBE:E:%:$:%:E:E:$:$:eBeBEBEBEBeB
+!hk"!
+ &Jis
+JeBE:EBE:%:$:E:eBeB
+J%:c!
+1(:jB
+JiB(:
+J([([([([([([([H[ic
+1IcfJ
+ReBE:E:
+1EBE:%:E:eB
+JEBEBeBeBEBE:E:E:E:%:E:$:%:%:%:%:%:$:$:%:$:$:%:E:%:$:$:$:$:$:$:%:$:$:$:$:$:$:%:$:$:$:%:%:$:$:$:%:$:$:$:$:$:%:$:$:%:$:$:$:$:$:$:$:$:$:$:$:$:$:%:%:E:%:%:%:%:%:%:E:eBE:%:%:E:%:E:E:%:$:$:$:$:$:$:%:$:%:%:E:$:%:E:$:E:E:%:$:E:E:E:eBeBE:E:EBE:%:%:E:E:%:%:E:E:E:EBeB
+BeBEBEBeB
+9EBEB
+1E:eB
+&B(k 
+FJhsfJ
+JeBEBE:%:$:%:E:eB
+BeBeB
+J([([([([([([([([
+JeBeBeB
+ReBEBEBeBEBEBEBEBeBE:E:E:EBE:E:E:E:E:E:E:%:$:%:%:%:$:$:$:%:$:%:E:$:%:E:$:$:%:$:%:E:eBE:$:$:$:$:%:$:$:%:$:$:%:$:$:$:$:%:%:E:%:%:$:%:E:E:EBEBE:%:%:EB
+1%:eBEBeBeBE:EBEB%:%:E:E:%:$:E:E:%:eB
+BEB$:E:EBEBEBEBEBeBEBeB
+:E:EB
+JeBE:eB
+BEBEB
+1EJHk
+JEB%:%:$:$:$:E:eBeB
+BeBeB
+)B!"!
+SeBeB
+J([([([([([([([([
+!eJ'[
+BeBeB
+JeBeBEBEBEBEBEBeBeBE:E:eBEB%:%:%:$:$:%:%:eBE:$:%:E:EBEB$:$:E:$:
+:%:$:eBE:$:E:E:E:E:$:%:E:%:$:%:E:E:EBEBEBEBE:E:EBeBeBeBEBE:%B%:
+1eBeBeBE:EB
+JeBE:eB
+JeBeB
+1c!eBeB%:
+:eBeB
+eBeBC)
+:eB$:%:E:%:$:$:EB
+JeBc)
+BeBeBeB
+[([([([([([([([ic
+1Hc'c
+JeBeBeBEBeBE:
+1EB%:eBeBE:E:%:
+:EB%:E:EB
+1E:$:eB
+)eBE:
+2EBE:EBeB%:$:%:EBeBeB
+1"!EB$:
+Rhk"!
+BeBEBEBD:%:$:$:eB
+BeBeB
+S([([([([([([([icH[
+(cC!eJ
+eBeBa
+"!eB%:a
+Zhchk
+1hkEJ
+1Hcc)
+"!hkeJ
+JeBEBE:%:$:$:E:eB
+:E:eBeBeBeBeBEBE:$:
+JeBeBeBeBeB
+RH[([([([([([([IcicC!
+RhkHc
+Hk(c@
+ishk@
+JEB$:$:%:%:%:E:eB
+JeB$:
+BeBeB
+R([([([([([([([([ic
+1GceBa
+JEBE:%:$:%:$:E:eBeB
+BeBeB
+J([([([([([([([H[
+c)Hkc1
+JEB%:$:$:%:E:eBeB
+BeBeB
+BEB%:
+:%:E:eB
+J([([([([([([H[H[
+)kC)l
+9Hkhk
+ReB%:%:$:$:%:EBeB
+BeBeB
+BeBeB
+BeBeB
+J([([([([([([([([
+ReBE:%:$:$:$:%:eB
+BeBeB
+BeBeBeBeB
+[H[([([([([([([
+EBeB%:%:%:$:$:eB
+BeBeB
+S([([([([([([([ic
+B%:$:$:$:%:eB
+BeBeB
+BeBeBeBeB
+R([([([([([([([ic
+[eBD:$:%:$:%:E:eB
+JH[([([([([([H[icH[
+RE:%:%:%:%:E:EB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+J([([([([([([([Icic#!
+ReB$:$:$:$:%:E:
+BeBeB
+BeBeBeB
+B([([([([([([([H[
+JE:%:%:$:$:E:
+BeBeB
+BeBeB
+SH[([([([([([([
+JE:$:$:%:%:E:eB
+BeBeB
+R([([([([([([H[
+REB$:$:$:$:E:eB
+J([([([([([([([
+1eB$:%:%:%:$:eBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+[H[([([([([([ic
+:EB%:%:$:%:E:eB
+BeBeB
+BeBeB
+[([([([([([([ic
+c!EB%:$:%:$:E:eB
+BeBeB
+BeBeB
+BeBeB
+SH[([([([([([ic
+hk%:@
+"!eBE:$:%:$:$:eB
+BeBeB
+BeBeB
+S([([([([([([ic
+REBE:$:%:$:$:$:eB
+BeBeB
+BeBeB
+BeBeBeB
+[([([([([([([ic
+JE:$:$:$:$:%:EB
+[([([([([([([ic
+%:eB%:%:%:$:%:E:
+BeBeB
+[([([([([([([ic
+EBEB$:$:$:%:E:eBeB
+BeBeBeBeB
+BeBeB
+BeBeBeB
+S([([([([([([ic
+c)EB%:$:%:%:$:EB
+BeBeB
+BeBeB
+BeBeBeB
+SH[([([([([([Ic
+:E:%:%:$:%:EB
+BeBeB
+BeBeB
+BeBeBeB
+SH[([([([([([ic
+:E:$:$:$:$:E:eB
+BeBeB
+BeBeB
+SH[([([([([([ic
+!EBeBEB%:%:%:%:$:E:
+BeBeBeBeB
+BeBeB
+S([([([([([([ic
+BE:%:$:%:%:E:eB
+BeBeB
+R([([([([([([ic
+$:E:%:%:$:E:eB
+R([([([([([([ic
+:%:%:$:$:eB
+BeBeB
+SH[([([([([([ic
+:E:$:$:$:E:eB
+BeBeBeB
+R([([([([([([ic
+1%:E:$:$:%:$:E:eB
+BeBeB
+BeBeB
+RH[([([([([([ic
+1EB$:$:%:%:%:EB
+BeBeB
+RH[([([([([([
+FJC)@
+%:%:$:$:%:%:eB
+BeBeB
+JH[([([([([([
+R%BfJC)C!%:%:$:$:%:%:E:
+BeBeB
+BeBeBeB
+BeBeB
+JH[([([([([([
+JE:$:%:$:%:$:EB
+BeBeBeB
+BeBeB
+JH[([([([([H[ic#!
+)E:$:$:$:%:$:E:
+BeBeB
+BeBeB
+BeBeBeB
+J([H[([([([ic([
+2E:$:%:$:$:E:
+BeBeB
+BeBeB
+J([H[([([([H[ic#!
+$:E:%:$:%:$:E:eB
+S([([([([([icfB 
+:%:%:%:$:$:E:eB
+BeBeB
+RH[([([([([H[icc)
+$:%:$:$:$:%:eB
+BeBeB
+JH[([([([H[([IcH[
+$:$:$:$:%:$:EB
+BeBeB
+BeBeB
+J([H[([([([([H[ic
+ReBE:$:$:%:%:$:%:E:
+BeBeB
+BeBeB
+BeBeBeBeB
+B([I[([([([([H[H[icC!
+9%BeJ
+1$:$:$:$:$:%:EB
+BeBeB
+S([([([([H[([H[icC!
+1E:$:%:$:$:EB
+BeBeB
+BeBeB
+BeBeB
+RH[([([H[([([I[Ic#!
+2E:%:$:$:$:EB
+BeBeBeB
+JH[([([([H[H[Ic
+9js&J
+REBeBE:$:$:$:$:$:EBeB
+BeBeB
+J([([([([H[([
+d1)k.
+:$:E:%:$:$:%:E:
+BeBeBeB
+BeBeBeB
+J([([([([([ic
+)EB$:%:%:%:E:
+BeBeB
+BeBeB
+BeBeBeB
+J([H[([([H[
+1EB%:$:$:$:E:eB
+BeBeB
+BeBeB
+BeBeB
+JI[([([([
+1icic
+ZfJeB%:%:$:$:$:E:eB
+BeBeB
+J([H[([([Icic#!
+[Hc([([ic
+JEBE:%:$:$:%:%:eB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+SH[([([H[
+9ic([([([H[
+E:%:$:%:$:%:eB
+BeBeB
+BeBeBeB
+RIcH[([([
+[H[([([([([([
+)EBE:%:$:$:%:eB
+BeBeBeB
+RH[([
+R([hc([#!
+BIc([([([([([([H[ic
+JeBE:E:%:$:$:E:
+)FBH[G[
+)HcIc([([H[([([([([IcI[
+$:eBEB%:$:$:E:
+BeBeB
+BeBeB
+SB!"!eB
+Sic([
+J([([([([([([
+BEBE:%:$:E:
+BeBeBH[
+Jic([
+JeBeB
+RH[([([([([H[icc)
+ReBE:$:$:%:E:
+BeBeB
+%BicIc
+ReBeBeB
+[I[([([([([Ic([
+:EB$:$:$:E:eB
+E:E:E:
+1icIc
+ReBeB
+J([I[([([([([
+)eB$:$:$:E:eB
+BeBeBeB
+BeBeB
+E:E:E:B!
+#!I[ic
+BeBeBeB
+J([H[([([([([ic
+BEB$:%:$:%:eB
+EBE:EB
+BeBeB
+BeBeB
+J([H[([([([([
+1%:E:$:$:E:eB
+BeBeB
+BeBeBeB
+BeBeB
+E:E:E:
+J([I[([([([H[H["!
+EBE:%:$:%:eB
+BeBeB
+BeBeB
+B!eBE:E:$:
+BeBeB
+BeBeB
+J([H[([([([Ic
+1EB%:%:%:E:eB
+BeBeB
+B!eBE:E:eB
+JeBeB
+BeBeB
+J([H[([([([ic
+JEBE:$:$:%:eB
+B!EBE:%:eB"!
+#!icIc
+JeBeB
+R([([([([H[ic
+Hk(chcE:
+1D:%:%:%:EB
+c)eBD:$:eBc!
+JeBeB
+[([([([([ic([
+c)eB$:$:EBeB
+)eBE:$:eB
+JeBeB
+BeBeB
+BeBeB
+R([([([([([ic
+c!EB$:$:EB
+BeB"!
+2E:$:$:eB
+BeBeB
+S([([([([H[ic
+1%:%:$:$:E:
+$:E:$:$:eB
+JeBeB
+BeBeB
+J([([([([([Icic
+ikikik
+ReBE:$:$:$:E:eBeB
+"!E:E:$:%:eB%:
+BeBeB
+RH[([([([([ic([
+JEBE:$:%:$:E:eBeB
+)E:%:$:E:
+JeBeBeB
+BeBeB
+J([H[([([([([ic
+!c)$:E:%:$:E:eBeB
+BeBeBeB
+1eB$:%:E:
+J([([([([([([
+eB$:$:E:eB
+BeBeBeB
+$:EB$:E:eB
+BeBeBeBeB
+RH[([([([([IcIcC!
+E:E:$:E:eBeB
+)E:E:E:eBeB
+BeBc!
+BeBeB
+[H[([([([([ic([
+1$:$:%:E:eB
+BeBeB
+c)$:eBE:E:eB
+BeBeB
+BeBeB
+J([([([([([([
+JEB%:$:%:E:eB
+BeBeBeB
+BeBeBE:
+)$:eBeBeBeB
+JE:C!
+JeBeB
+BeBeB
+BeBeBeB
+RH[([([([([([icFB 
+JEB%:%:$:E:eB
+BeBE:%:$:$:EBeBeBeB
+BeBeB
+[([([([([([H[
+eBE:%:%:E:eB
+BE:$:$:$:E:E:eBeB
+BeBeB
+BeBeB
+RIc([([([([([icFB
+1eB$:$:$:eB
+BeBE:EBEBeBeB
+BeBeB
+BeBeB
+BeBeB
+[H[([([([([H[([
+1eB%:$:%:eBeBeBeB
+BeBeB
+BeBeB
+J([H[([([([([ic%:
+%BEB%:E:$:$:%:eB
+BeBeB
+BeBeB
+RI[([([([([([
+J%:%:$:E:eB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+J([H[([([([([ic
+EBeBE:%:E:eB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+RH[([([([([Ic
+1d1c1C)
+JEBE:eB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+J([H[([([([H[Ic
+BEBE:
+BeBeB
+BeBeB
+BeBeB
+RI[([([([([H[
+EBeB$:E:eB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+B([([([([([([Hc([([&B 
+c)eB%:E:eBeB
+BeBeB
+BeBeB
+BeBeB
+J([([([([([([Hc
+c)E:E:
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+BeBeBeB
+S([([([([([([([
+BeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+J([H[([([([([([([
+D)fRfR
+B!EB([
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+RH[([([([([H[([%:fJC)
+J([Ic([
+BeBeB
+BeBeB
+BeBeB
+J([([([([([H[H[#!@
+RH[([H[([
+BeBeBeB
+BeBeB
+BeBeBeB
+RH[([([([([ic
+SI[([([H[
+BeBeB
+J([([([([([H[
+Ad1d1
+J([H[([([([H[
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+RH[([([([([ic([
+[icHcH[([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+J([([([([([([
+!FRFR#!
+sicH[([([([([
+BeBeB
+BeBeB
+SH[([([([([IcHc
+kicIcH[([([([
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+J([([([([([([
+k([([([H[
+ReBeB
+BeBeB
+[I[([([([([H[ic
+c&B&B
+R(cIc([([([([
+BeBeB
+BeBeBeB
+BeBeB
+RIcHcH[([([ic
+BFRd1
+C)icHc([([H[
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeB
+J([Hc([([([ic
+kH[([([([
+BeBeB
+BeBeB
+BeBeB
+RI[([([([([ic
+sicHcH[([([
+ReBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+J([H[([([([HcIc
+sHc([([([([
+JeBeB
+BeBeBeB
+RIc([([([([ic
+!D)'J
+$)D)v
+sIc([([([H[
+BeBeB
+BeBeB
+BeBeB
+J([Hc([([([([
+D)ksA
+|ikIc([([([([
+ReBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+RIc([([([H[fB
+JKZ+Z
+sicHc([([H[([
+BeBeB
+BeBeB
+BeBeBeBeB
+S([([([Ic
+kHc([([([I[
+BeBeB
+BeBeBeB
+SH[([icfB 
+sHc([([([([H[
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+J([([([
+sic([([([([([H[
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+[([H[
+IHA*Z
+sikHc([([([([H[([
+BeBeB
+BeBeBeB
+BeBeB
+R([ic
+(G9gA&1
+IhAJZKs`
+kIc([([([([([I[
+ReBeB
+BeBeB
+J([ic
+)kZf9
+kicH[([([([([([H[
+BeBeB
+BeBeB
+BeBeB
+J([H[icc)
+9)kFJ@
+Zjb&1
+sicH[([([([([([I[
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+J([([Ic
+ kZf9
+sIc([([([([([([([([
+JeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeBeBeB
+J([([I[
+k&Jd1
+n{hAG9gA
+kH[([([([([([([([([
+ReBeB
+R&Jd1
+kH[([([([([([([([([([
+JeBeB
+BeBeB
+BeBeBeB
+BeBeB
+b)kFJ
+Ic([([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+kHcH[([([([([([([([([
+BeBeB
+BeBeB
+J([ic
+!E)(B
+9e)e)
+1icic([([([([([([([([
+BeBeBeB
+BeBeB
+B([I[
+b(kC)!
+B(B(B
+B(B(B(B(B
+B(B(B
+c)Hcic([([([([([([H[([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+"!%Bl
+Z)kC)A
+BiJiJIJIJHJHBIJ(B(BIJIJ)B)B)B)B(B(B)B(BIBIJIJIJ
+1icH[([([([([([([([
+BeBeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+BeBeB
+b(kC!!
+JiJiJiJiJiJiJiJiJiJiJiJiJIJiJIJiJiJIJiJiJIJiJ
+BIJiJe)
+'BLke1
+#)e1D)
+R(B(BiJIJ
+c)icIc([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeBeB
+Z(k"!!
+ZiJiJ
+Z,cMkMkMk
+C)HcIc([([([([([([([I[
+BeBeB
+BeBeB
+BeBeB
+R,c,cmkmk
+kmkMk,c
+gAgAA
+I&9&1gA%)+cr
+:ic([([([([([([([([([
+ReBeB
+BeBeB
+BeBeB
+!HBMk
+B(BIJIJ
+!$!E)E)e)
+c,cMkMkMcLk,kMk,c
+FBicIc([([([([([([([([([
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeBeB
+1Mk,c,c
+c,c,c,c
+c,c,c,c,c,c,c,c,c,c,c,c
+c,c,c,c
+c,c,c,c
+1$!$!e)iJMk
+ZIJiJ
+B(JIJjJ
+RIJIJ)J
+RiJIB
+9e)E)e)e)
+cMkMkmkmkmkmkMkMk
+B(B(BIJ
+cHc([([([([([([([([H[
+ReBeB
+BeBeB
+e)mkmkMk,kMkMkMkMkMkMkMkmkmkMkmkmkMkMkmkmkMkMkMkMkMkmkMkMk,c
+:E)E)e)(BMkLc
+RIJIJIJ
+RjRiJIJ(B
+)E!E)
+B(B(B(B
+ZiJIJ(B(BIJiJiJIJIJiJiJ
+9e)E)E)e)e)e)
+cmkmk
+kmkms
+J(B(B(B(B(B(B(B)B(B(BIJIJiR
+)Icic([([([([([([([([H[([
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+smkmkmkmkms
+smk-c,cmk0
+1(BMk
+RiJIJHB(B
+B(B(B(B
+B(B(B
+B(B(B(B(B(B(B
+)f)e)$!%!E)e)e)
+B(BHBIJIJIJIJHJIJIJIJHJ(B)J
+RiJIJIJIJjR
+R,cns
+RIJIJIJIJIJIJIJIJiJIJIJiJiJ
+Ric([([([([([([([([([H[
+BeBeB
+BeBeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+smkmk
+c,c,c
+RiJiJIJ(J(B(B
+BIJiJIJIJIJIJIJIJIJIJIJIJiJIJiJIJIJiJIJIJIJIJIJIJIJ(B(B(B
+B(B(B(BIJIJIJiJiJiJ
+Z-c,c
+RiJiJiJiJiJ
+Ric([([([([([([([([([H[
+BeBeB
+BeBeBeB
+BeBeBeB
+s,cMk
+c,c,c,c
+RiJIJIJIJIJIJ(B(B(BIJ
+RiJiJiJiJIJIJIJ(J(B(B(B(B(B(B(B(BIJIJIJIJIJiJiJiJiJ
+c,c,c-c,c
+{+|icHcH[([([([([([([([([H[([
+BeBeBeBeB
+BeBeBeBeB
+BeBeB
+smk,k,cMcMkMk,k
+RiRiJiJiJiJiJiJ
+RiRiJiJiJiJiJiJjJiR
+{Mk,cMkmk
+B(BIJ
+kHcH[([([([([([([([([([
+ReBeB
+BeBeB
+BeBeB
+BeBc!%B
+sMkMkmk
+kmkMk,k
+c,c,c,c,cMcMkmkMkmkMkmkmkMkmk
+B(B(B(B(B(BIJIJiJ
+1ikicH[([([([([([([([([I[
+BeBeB
+ d1C)a
+MkIJ(B(BiJmsQ
+smkmk
+smkMk
+Z,cLc,c,cMkMk,c,cMkMc,cMk,cMkMkMkMkMkMkMkMkMkmkMkMkMkMk,c,c,c
+c,c,c,c,c,cLk,k-kMkMkmkmkmkmkmsmkmk
+cIJ(B(BIBIJIJ)BIJIJIJiJ
+c,cMk
+hJ'Bv
+#!([Ic([([([([([([([([([([
+BeBeB
+BeBeB
+BeBeBeB
+JHJIJIJ
+smk,c,c,c
+Z,cmkmkmkmkmkmkmkmkmsmkmkmk
+smsmk
+smkmkMkmkmkmkmkmkmkmsmsms
+RIJIJIJIJiJiJiJiJ
+c,c,cLk,c
+Ric([([([([([([([([([H[
+BeBeB
+BeBeB
+BeBeB
+BeBeB
+b)k&J
+ZiJIJiJ
+smkMkLcLc,c,c,c
+c,cmk
+JiJjR
+c,c,c,c,c,c,cMkMkmk,ca
+kicIc([([([([([([([([([([H[
+JeBeBeB
+JC!fJ
+JiJiJ
+smkMkmkMkMk,c,c,c,c,c,c,k,c,cMkMk
+c,c,c,c,c,cMk
+c,c,c,c
+c,c,cMk,k,c,cMcMkMkMkMcMkMk
+kI[([([([([([([([([([H[([
+BeBeB
+BeBeB
+smkmkmkmkmkMkMkMkMkMkMkMkmk
+smk,k
+1iJ,c
+c,c,c,c,c,k,cLcLcMkMkMkMkMkMkmkmkMkMkMk
+c)%B([([([([([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+smsmkmkmkmkmkmkmkmkmkmk
+s,cHJD)
+c,c,c,c,cLcMkMkMkMkMcLcMkMkMkmkMkmkmkmkmkMkMk
+RIc([([([([([([([([([([H[
+BeBeBeB
+BeBeBeB
+BeBeB
+smkmkmkmkmkmkmkmkmkmk
+{mk,c
+k,c,c,c,c,c,cMkMkMkmkmkmkMkMkMkmkMkmkmkmkmkMkmkmkmk
+J([I[([([([([([([([([([([([
+BeBeBeB
+BeBeBeBeB
+BeBeB
+BeBeB
+ C)#) 
+*R*Ra
+smkmkmkmkms
+smkmkms
+s.{O{
+s*RF1b
+{ns,c,c,c,k,c,c-kMkMkmkmkmkMkMkmkmkmkmkmkMkmkmkMkmkmk
+kic([([([([([([([([([([([([([
+BeBeBeB
+smkmkmkmk
+R*R*R*Z*R*RJZJZKZkb
+sMk,cMkMkMkMkMkMkmkmkmkmkMkMkmkmkmkmkmkmkMkmkmkmkmkmk
+1icH[([([([([([([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+smkmkmkmk
+b*R*R*ZKZKZKZkZkZkZkZkZkZkZkZkZKZKZ*ZKZKZkb
+smkMkMcmk
+sMkLcMkMkMkMkMkMkmkmkmkmkmkmkmkmsmkmkmsmsmkmsmkmkmsmsmk
+s*ZkZ
+RicHc([([([([([([([([([([([([H[
+BeBeB
+BeBeBeB
+smsmkmkmk
+R*ZKZkZkZkZkZKZkZkZkZkZkZkZkZkZkZkZkZKZKZkZkZKZkZ
+sMk,cMkMkMkmkMkMkmkmkmkmkmkmkmkmkmk
+kmsmsmk
+smkmkms
+*ZkZKZ
+kIc([([([([([([([([([([([([([([
+BeBeB
+BeBeB
+BeBeB
+BB!c1
+Qkbkb
+smkmkmk
+*Z*ZKZkZkZkZKZkZkZkZkZkZKZkZkZkZkZkZkZKZkZkZkZkZkZkZkZkZlbKZ%)
+sMkLkMkMkMkmkmkmkMkmk
+smkmkmkmsmsmkmkmk
+smsmkmsmkmk
+*RkZKZ
+RI[([([([([([([([([([([([([H[
+BeBeB
+BeB%:
+smkmkmkmk
+*ZKZkZkZKZkZkZkZkZkZkZkZkZkZkZkZkZKZkZKZkZkZkZkZkZkZkZkZkZkZkb
+smkMkmk
+sMkMkMkmkmkmkmkmkmkmkmkmsmkmkmkmkmkmkmkmkmk
+smkmkmkmkmkms
+bKZkZkZ
+Jic([([([([([([([([([([([([H[([
+BeBeB
+BeBeB
+smkmkmkmkms
+JZ*ZkZkZkZKZKZKZkZkZKZKZkZkZkZkZkZkZkZkZkZKZkZkZkZKZkZkZKZkZkZKZkbkb
+sMk,cMk
+smkMkmkmkmkmkmkmkmkmkmk
+smsmkmkmkmkmkmkmkmkmk
+smkmkmk
+*ZKZkZkbkb%1
+[([([([([([([([([([([([([([H[
+SeBeB
+smkmkmkmk
+RkZkZkZkZkZkZkZKZkZkZkZkZkZkZkZkZkZkZKZkZkZkZkZKZkZkZkZkZkZkZkZkZlbkb
+sMkMkmkmkMkmkmkmkmkmkmkmkmkmkmkmkmsmkmkmsms
+smkmk
+sKZkZkZkbkZ
+Sic([([([([([([([([([([([([H[([
+BeBeB
+smkmkmkmk
+IkZkZkZkZkZkZkZkZkZkZkZkZkZkZkZkZkZkZkZKZkZkZkZkZkZkZkZkZkZkZkZKZKZkZ
+sMkMkmkmkmkmkmkmkmkmkmsmsmsmsmsmkmkmkmkmsms
+smkmk
+kZKZkZKZlbKZ
+[Ic([([([([([([([([([([([([([I[
+BeBeBeB
+IkZkb
+smkmkmkmknk
+b*RkZkZkZkZkZkZKZkZkZkZkbkb
+bkbkZkZkZKZKZkZkZkZkZkZkZkZkZkZ
+smkmkmkmkmkmkmkmkmkmkmkmkmkmsmkmkmkmkmk
+*ZKZkZkZ
+C!Ic([([([([([([([([([([([([([H[([
+QKZkZ
+smsmkmkmkmkmk
+QkZkZkZkZkZkZkZkZ
+bKZ*R
+bkZKZkZKZkZkZkZkZkZkZkZkb
+c,cmk0
+smkmkmkmkmkmkmkmkmkmkmkmkmkmkmkmkmkmkmk
+smkmkns
+j*ZkZkZkZ
+9FBHcH[([([([([([([([([([([([([([([
+BeBeB
+BeBeB
+BeBeBeB
+KZ*ZkZkblb
+smkmkmkms
+IkZKZKZkZkZkZkZ
+bkbKZkZkZkZkZkZkZkZKZkZ
+sMkmkmkmkmkmkmkmkmkmk
+smsmkmk
+smsmsmkms
+smsmkmkms
+JZKZKZkZkZlb
+|Ic([H[([([([([([([([([([([([([([H[
+BeBeB
+BeBeB
+IsC)@
+d)FJfRFJ
+RkZkZ
+smsmkmkmkmk
+j*RkZkZkZkZkZKZ
+bKZkZkZkZKZkZkZkZkZkb
+s,cMk
+smkMkmkmkmkmkmkmkmkmkmk
+smsmkmkns
+smkms
+smkmkms
+*RkZKZKZkZ
+sIc([([([([([([([([([([([([([([H[([
+JeBeB
+BeBeB
+BeBeB
+J$:"!
+IkbkZ
+smsmkmkmkmk
+QKZkZkZkZkZkZ
+bkZkZkZkZkZkZkZkZKZ
+sLk,cMk
+{mkmkmkmkmkmkmkmsmkmkmkmkmkmsmsmk
+smsms
+.s*ZKZkZkZkb
+icHc([([([([([([([([([([([([([([H[
+BeBeB
+BeBeB
+RKZKZkZ
+smkmkmkmkmkmk
+IkZkZkZkZkZkbkb
+1&1&1
+bkZkZkZkZkZkZkZkZkZ
+s,k,c
+{msmk
+{nkmkmkmkmkmkmkmkmkmkmkmkmkmknkmsms
+bJZkZKZkZkbkb
+kHcH[([([([([([([([([([([([([([H[
+BeBeB
+BeBeBeBeB
+s*RkZkZ
+s,c,c,cmk
+smkmkmkmkmkms
+r*RkZkZkZkZKZ
+bkZkZkZkZkZkZKZkZ
+smkmkmkmkmkmkmkmkmkmkmkmsmkmkmk
+smsmkmkmsmkmk
+*ZKZkZkZkZkbKZ
+kIc([([([([([([([([([([([([([([([
+BeBeBeB
+BeBeB
+*RkZkZKZ
+mk,c,c-k
+smkmkmkmkmkms
+RKZKZkZkZkZkbkb
+bkZkZKZkZKZkZKZkZ
+smkmkmkmkmkmkmkmkmsmkmkmkmkmsmsmk
+smkmkmsmsmsmkms
+RkZKZkZkZkbKZ
+{icH[([([([([([([([([([([([([([([H[
+BeBeB
+BeBeB
+jKZkZkZkZ
+{,c,c,cMk
+smkmkmkmkmkmk
+RkZKZKZkZKZ
+)kZkZkZkZkZkZkZKZkZ
+smkmkmkmkmkmkmkmkmkmkmkmkmsmkms
+smkms
+smkmkmk
+kbJZkZKZkZkZkb*Z
+kH[([([([([([([([([([([([([([([([([
+rKZkZKZKZkZkZ
+ms,c,c,cmk
+smsMkmkmkmkmkmk
+kZKZkZkZkZkZkb
+bKZkZkZkZkZKZkZkZ
+smkMkmkmkmkmkmkmkmkmkmkmkmkmsmsmkns
+smkmsms
+RkZkZkZkZkZlb
+[fJicH[H[([([([([([([([([([([([([([([([([
+BeBeB
+BeBeB
+BE:c!eBB! 
+1#)c)
+bKZkZkZkZkbJRb
+{MkLk,cMk
+smkmkmkmk
+*RkZKZkZkZkZ
+bkZkZkZkZkZkZkZKZ
+smkmkMkmkmkmkmsmkmkmkmkmsmkmkmk
+smsmk
+RKZkZkZkZkZkblb
+k([([([([([([([([([([([([([([([([([([
+BeBeB
+1fRFJ
+bkbKZkZkZkZ
+sLcMkMkmk
+smkmkmkmkmk
+KZkZkZkZkZKZkZ
+bKZkZkZkZkZkZkZkZ
+smkmkmkmkmkmkmkmkmkmsms
+smsms
+RkZkZkZkZkZkbkb
+kHc([([([([([([([([([([([([([([([([([H[([
+BeBeBeB
+bkZkZkZkZkZ
+smkmkMk
+smkns
+smsmkmkMkmkmkns
+r*ZkZkZKZkZkZ
+1&1G9gAb
+bkZkZkZkZkZkZkZkZkb*RA
+{mk,c
+smkmkmkmkmkmkmkmkmkmkmk
+smsmsmkmkmsmkmkms
+smsms
+IKZkZKZkZkZkZkbJZ
+:Hcic([([([([([([([([([([([([([([([([([([Ic([
+BeBeB
+BeBeB
+bkZKZkZkZkbkZ
+sMkmkmk
+smkmkmkmkmk
+*RkZkZkZkZkZkb
+(&9hA
+bkZkZkZkZkZkZkZKZ
+smkmkmkmkmsmkmkmkmkmkmkmsmkmsmkms
+smsmsmk
+KZ*ZkZkZkZkZkZkZ
+kH[([([([([([([([([([([([([([([([([([([([H[([
+KZkbkZkZkZKZ
+bkbg9A
+smkMkMk
+smkmkmkmkmk
+{mkIJE)a
+RkZkZkZkZkZkZ
+bkZkZKZkZkZkZkZkZ
+{mkMkmkmkmsmkmkmkmkmkmkmkmsmkmsmkmk
+QkZkZkZkZkZkZkZkbF1
+kIc([H[IcicH[([([([([([([([([([([([([([([IcIc([Hchc
+S([hcHchc
+bkZKZKZKZkZ
+sMkiJ
+*RKZkZkZkZkZkZkbkb
+jkZkZkZKZkZkZkZkZkb
+Z,cmk
+{mkmkmkmkmkmkmkmkmkmkmkmkmsmkmkmkmsmk
+IkZkZkZkZkZkZkZkbkZ
+RHcHcic
+RFB([H[([([([([([([([([([([Ic([([([Hcicic
+bkZKZkZkZkZkb
+j*Rf9
+RKZKZkZkZkZkZkZ
+bkZkZkZKZKZkZkZKZkZ
+ZMk,c
+{msMkMkmkmkmkmkmkmkmkmkmkmkmsmkmkms
+smsmkms
+RKZkZkZkZkZKZkZkZ
+d)hJ 
+kicH[([([([([([([([H[H[([Icicic
+bkZKZkZkZkZkZkb
+ &1gA
+b*ZkZkZkZkZKZkZkZkbkb
+jkbkZkZkZkZkZkZkZkZkZ
+bkbf9 
+Z,cmk
+sMkMkMkmkmkmkmkmkmkmk
+smsmkmkmkmsmk
+smkms
+RJZkZKZkZkZKZKZkZ
+kIc([I[
+kicic
+JIc([
+#!#)fR
+bkZkZkZkZKZKZkb
+AG9&9
+{KZJZKZkZkZkZkZkZkZkZ
+bkZkZkZkZKZkZkZkZkZkZlb
+c,c,c
+sMkMkmkmkmkmkmkmkmkms
+smsmk
+smkmkmkms
+*Z*ZkZkZkZkZkZkZkZkbKZ
+bkZkZkZkZkZKZJZ
+b*ZKZkZkZkZkZKZkZkZKZkbkb
+bkZkZkZkZkZkZkZkZKZkZkb
+c,c,cLc
+kMkmkMkmkmsmkmsmkmsmkms
+smkmsmkmk
+RKZkZkZkZkZkZkZkZkZ
+9C)FJ
+s([C!A
+bkbKZkZKZkZkZKZKZ
+jkZKZKZkZKZKZkZkZkZkZkZkZkZ
+bkZKZkZkZkZkZkZkZkZkZkZ
+ F9g9
+sMkMkmkmkmkmkmkmkmkmsmkmsmk
+smkmkms
+ZIJe)
+.{KZ*ZKZKZkZkZkZkZkZkZkZ
+bkZKZkZKZkZKZKZ*ZKZ
+jkbKZKZKZkZkZkZkZkZKZkZkZKZKZKZ
+bkZkZkZkZkZkZkZkZkZkZKZkZkbkb
+kb*Z*ZKZkZkZkZkZkZkZkZKZkZ
+jkbKZKZKZkZkZKZKZKZ*ZKZ
+sKZ*ZKZkZkZkZkZkZkZkZkZkZKZkZkZKZkZ
+bkbkZkZkZKZkZKZKZkZkZkZkZkZkbkZ
+kb*ZKZkZKZKZkZKZKZkZkZkZKZkZ
+.{kbKZ*Z*Z*Z*Z*ZKZKZJZ*Z
+Q*RkZKZkZkZkZkZkZkZkZkZKZkZkZkZkZ
+9kZlbkbKZKZkZkZkZkZkZKZkZkZkZkb
+kb*RKZkZkZKZkZkZkZkZkZkZkZkZkZ
+E!1t9
+jO{O{O{
+b*Z*ZKZkb.{;
+RJZkZkZkZkZkZkZkZkZkZkZkZkZkZkZ
+b*Z%1 
+QlbkbkZkZkZKZkZkZkZkZkZkZkZkZKZkb
+bkb*R
+kb*R*RKZkZkZkZKZkZkZkZkZkZkZkZkZkZ
+kb*RkbkZKZKZkZkZkZkZkZkZkZkZkZkb
+bkZkZKZKZkZkZkZKZkZkZkZkZkZkZkZkZlb
+RKZkZkZkZKZKZkZkZKZkZKZkZkZKZkZkb
+*R*RkbKZkZkZkZkZkZkZKZkZkZkb
+bkbkZkZkZkZKZkZkZkZKZKZkZkZkZKZkZkZkZ
+bkbKZJZJZKZkb
+bJZkZ
+RKZkZkZkZKZkZkZkZkZkZkZKZkZkZkZkZ
+IKZkZkZKZKZkZkZkZkZkbkb
+g9*Rkb
+bkbkZKZkZkZkZkZkZkZkZkZkZKZKZkZKZkZkZkZkZkZlb
+R*ZKZKZkZkZkZKZkZkZkZkZkZkZkZkZkZKZkZkZ
+bKZ*R
+bkbkZKZkZkZkZkZkZkZKZkZkZkZkZkZkZkZKZkZkZkZkZKZkZKZKZKZ*ZKZKZkZKZ*ZJZJZ*R
+R*R*R*R*ZKZkZkZkZkZkZkZkZkZkZkZKZKZkZkZKZKZkZkZkZ
+(f9F1
+9F1F1F1%)
+bkZKZkZKZkZkZkZKZkZkZkZkZkZKZKZKZKZkZKZkZkZkZkZkZkZKZkZkZKZKZkZkZkZkZkZkZkZkZkZkZkZKZkZkZkZkZkZkZkZKZkZkZkb
+bkbkZKZkZkZkZkZkZkZkZKZkZkZkZkZkZKZKZkZKZkZKZKZkZkZKZKZKZKZkZKZKZKZKZKZKZKZKZKZKZKZKZkZkb
+E!E!E!
+A*Rkb
+bkbkbkbkbKZkZkZkZkZKZkZkbkZkZkbkZkbkZkbkbkZkZkZkZkbkbkbkb
+blbkZ*Z
+Ig9%1
+I*R*ZJZKZkZKZKZKZkb
+blbkbkZKZKZKZKZKZKZkZKZKZKZKZKZKZKZ*Z
+9F1%)
+-[e!a
+)E!$!
+Jn[0t
+SM[m[M[n[m[m[n[n[m[m[n[n[n[m[
+B)kfRd1
+1&J#)
+E!mcp
+bgRFJ)k)k
+1C)#)
+D1'Jd)
+bIsFR@
+k)kc)
+1FJ&J
+,[,[T
+b(kC)
+iBqtv
+):1tU
+r|f) 
+c(kIs
+e)iBnc1|
+Pb8  
+Pa0  
+JM[0t
+RjBIB(:
+)(:I:IBIBIBIBIBIBIBIBIBIBIBIBIBIBIBiBIBIBIBIBIB
+Pb8A 
+Ha8A0 
+)iB-[0|
+E!nc5
+Q|0|1|
+aeq$q
+A a(a8
+Jmc1|
+  (a8
+A(A A
+ljdgC
+;GCe*@
+l)\'C
+;';';"
+djdgC
+d)\';
+;';GC
+ljdGC
+ljdgK
+;'CE*
+l)\'C
+E!jB1|
+E!jBM[
+lJdgC
+JB%!E!
+ChKGC
+;GC$*
+E!,[U
+S)\J\
+tJ\gC
+T)\j\
+ljdjd
+djdJ\JdJdJdJdjd
+;'Ce2 
+I:0te!
+S)\jd
+djdjdjdjdJ\JdJdJdJdJ\
+ljdJdJdJdJdJdJdJ\JdJdjd
+;';GCB
+djdJdjdJdJ\JdJdJdJdJdJdJdJdJdJdjdJdJdJdJd
+lJdJdJdJdJdjdJdJdJdjdJdjdjdB
+tJ\gK
+lJ\JdJ\jd
+S)\jd
+djdjdJdJdJdJdJdJdJdJdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJd
+ljdJdJdJdJdJdJdJdjdJdJdJdJdjd
+J\jdJdjdJdJdJ\jd
+\'C$*B
+K)\jd
+djdjdJdJdJdJdJdJdJdjdjdJdJdjdjdJdJdjdJdJdjdJdJdJdJdJdJdJdjdJd
+djdJdJdJdJdJdJdJdJdJdJdjdJdJd
+lJdJdjdJdjdJdJdJdJdjd
+djdjdjdjdJdJdJdjdjdJdJdjdJdjdjdJdJdjdJdJdJdjdJdJdjdjdJdJdJdJdJdJdJdjd
+djdJdJdjdJdJdJdjdJdjdjdJdjdJdjd
+;'CGC"
+JdjdJ\jdJdJdjdJdJdJdJdJdJdjdjd
+ !9!9
+djdjdjdJdjdJdJdjdjdJdJ\JdjdJ\jdjdJdJdjdJdjdjdJdJdjdJdjdJdJdjdJdJdJdJdjdjdJdJdjd
+dJdJdjdJdjdjdjdjdJdjdJdJdJdjdJdJd
+:GC'CGCGC
+lJdJ\JdjdJdJdjdjdJdJdJdjdJdJdjdJdjdjd
+ljdjdjdJdJdjdJdjdJdjdJdjdjdjdJdJdJdjdJdJdJdJdJdjdjdJdjdJdJdJdJdjdjdjdjdJdJdJdJdjdJdJdjd
+lJdjdJdJdJdJdjdJdJdJdJdJdJdJdjdjdJdjdJdc
+*e2$*"
+!jdjdJdjdJdJdjdJdjdJdJdJdJdjdJdJdJdJdJdJdJdjdjd
+RO[oc.[.[
+E2GCJ\
+ljdJdjdJdJdJdJdjdJdJdJdjdjdJdjdJdjdjdJdjdJdJdjdJdJdjdJdjdjdJdJdJdJdJdJdJdjdJdJdjdJdJdJdJdjdjd
+lJdJdJdJdjdJdJdJdJdJdJdJdJdJdJdjdJdJdjd
+dJdjdjdJdjdjdJdJdJdJ\JdjdJdJdjdJdJdJdJdjdjdJdJdjd
+*gKjd
+ljdJdjdJdjdJdjdjdjdJdjdJdJdJdJdJdjdjdjdJdJdJdJdJdJdJdJdJdjdJdJdJdjdjdJdJdJdjdJdJ\JdjdjdJdjdjdJdjd
+djdJdJdJdJdjdjdjdJdJdJdJdJdjdJ\JdjdjdJdJdjd
+lJdjdJdJdjdjdJdJdjdJdJdJdJdJdJdjdJdJdjdJdjdjdJdJdjdJdjd
+ljdJdJdjdJdjdJdJdjdJdJdJdJdJdJdjdJdjdJdjdjdJdjdJdJdJdJdJdJdJdJdjdJdJdjdjdJdJdJdJdJdJdJdjdjdJdJdJdJdjdjdjd
+lJdJdjdJdJdjdjdJdJdJdjdjdJdJdjdjdJ\JdjdjdJdJd
+ljdJdJdjdjdJdJdJdJdJdJdJdJdJdJdJdjdJdjdjdJdjdjdjdJdJdJdjdJdjd
+*gKjd
+ljdJdjdJdJdJdJdjdJdJdJdJ\JdjdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJdJdJdJdJdjdjdJdJdjdjdJdJdJdjdJdJdJdjdjdJdJdJdJdjd
+lJdJdjdJdjdJdjdJdJdjdJdJdJdJdJdJdjdjdjdjdJdJdJdJdJd
+lJdJdJdJdjdJdJ\JdJdJdJdjdJdjdJdJdjdJdjdJdJdJdJdjdjdJdjdJdJdjdjdJdjd
+dJ\JdJdJdJdJdjdjdJdJdJdjdJdjdjdJdJdJ\jdJdJdJdjdJdJdJdjdJdjdJdJdjdJdjdJdjdJdJdJdJdJdJdJdJdJdJdjdJdJdJdJdjdJdJd
+lJdJdjdJdjdJdJdJdJdJdJdJdJdJdJdJdJdJdJdJdJdjdJdJdJdJdJdJdJdjdjdJdJdJdjdjdJdJdjdJdJdjdJdJdjdjdjdjdJdjdJdJdJdJdJdJdJdJdJdjdJdJdJ\jd
+ljdJdJdJdJdJdjdJdjdJdJdJdjdJdjdJdJdJdJdjdjdJdJdJdJdjdJdJdjdJdjdjdjdJdJdJdjdjdJdjdJdJdJdJdJdJdjdJdjdJdjdjdJdjdJdJdJd
+lJdJdJdjdjdJdJdJdjdjdJdjdJdjdJdJdJdJdJdJdJdJdjdJdjdJdJdjdJdJdJdJdJdJdjdJdJdJdJdjdjdJdjdJ\JdJdJdJdJdJdjdjdJdJdJ\JdJdjdjdjdjdjdJdJdJd
+!hKjd
+lJdJdJdjdJdJdjdJdJdJdJdjdJdjdJdJdJdJdJdJdjdjdjdJdJdJdjdJdjdjdjdjdJdJdjdJdJdjdJdjdJdjdJdJdJdJdJ\JdJdJdJdjdJdjdjdJdjdJdjd
+dJdjdjdjdJdJdJdJdjdJdjdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJdjdJdjdJdJdJdJdJdJdjdJdjdjdJdJdjdJdJdjdJdjdJdJdjdJdJdjdjdJdJdJdJdJdJdJdJdjdjdJdJ\jd
+djdJdJdjdJdJdJdjdJdjdJdJdJdjdjdJdJdJdJdJdjdjdjdJdJdjdJdJdJdjdJdJdJdJdJdJdJdJ\JdJdJdJdJdjdjdJdJdJdJdJdJdjdjdjdJdJdJdJdJdJdjd
+dJdJdJdJdjdjdJdJdJdjdjdJdJdjdJdjdJdjdJdJdJdJdJdJdJ\JdJdJdJdjdJdjdjdJdJdJdjdjdJdjdjdJdJdJdjdjdJdJdJdJdjdJdJdJdJdjdJdjdJdjdjdJdJdJdjdjdJdJd
+dJdJdjdjdJdJdjdJdJdjdJdJdJdjdjdJdJdJdjdJdjdJdjdJdJdJdjdJdJdjdjdJdjdJdJdJdJdJdJ\J\JdJdjdjdJdJdjdJdjdJdJdJdjdJdJdJdJdJ\JdjdJdjdjd
+lJdJdjdJdjdjdjdjdJdJdjdJdJdJdjdJdjdJdJdJdjdJdjdJdjdJdJ\J\JdJdJdJdJdJdJdJdjdJdjdjdjdJdJdjdjdJdJdJdjdJdJdJdJdJdJdJdJdJdjdJdJdJdJdJdJdjdJdJdJdjd
+djdJdJdJdJdJdJdJdjdJdJdjdJdJdJdJdJdJ\jdJdjdJdJdJdJdJdJdJdJdjdjdJdjdJdjdJdJdjdjdjdJdjdjdJdJdJdjdjdJdJdJdjdJdJdJdJdJdJdJdjdjdJ\JdJdJd
+lJdJdJdJdjdJdJdJdJdJdJdJdJdJdjdJdjdjdJdJdJdjdJdJdJ\JdJdJdJdJdjdJdjdJdJdJdjdJdJdjdJdjdJdJdJdJdJdjdJdjdJdJdJdjdJdJdJ\JdJdJdJdjdjdJdJdJdJdJ\jdJdjd
+)kB*:kBkB
+djdjdJdjdJdJ\JdJdJdJdjdJdjdJdJdjdjdJdjdJ\JdJdJdJdJdJdjdjdjdjdjdjdjdjdjdjdjdjdJdJdJdJ\J\JdJdJdJdjdjdjdjdjdjdjdjdjdjdjdjdJdJdJdjdJ\JdJdJdjd*\
+ljdJdjdJdjdJdjdjdJdJdJdJdJdJdjdjdJdJdJdJdjdJdjdjdJ\JdjdJdjdJdJdjdJdjdjdJdJdjdjdjdJdjdJdJdJdJdjdjdJdjdjdJdjdJdjdJdJdJdJdJdJdJdJdJdjdJdjdJdJdJdJdJd
+djdJdjdjdJdjdJdJdjdjdjdJdjdJdjdJdJdJdJdJdJdJdJdjdjdjdjdjdJdJ\J\)\)\
+\)\J\JdjdjdjdJdjdJdjdJdjdjd
+lJdJdJdjdJdjdjdJdJdjdJdjdJdJdJdJdJdJdJdJdjdjdJdJdJdJdJdJ\JdJdJdJdJdJdJdJdjdjdJdjdJdJdJdjdJdjdJdjdJdJdJdjdJdjdJdjdJ\J\JdJdjdJdJdJdJdJdjdJdJdJdjdjdjd
+ljdJdJdjdJdjdjdJdjdJdJdJdjdJdJdJdjdJdJ\JdjdjdjdjdjdJd*\
+CgCGC'C';'C
+;';GChC
+SJ\Jdjdjdjdjdjd
+ljdJdJdJdJdjdJdjdJdjdJdJdjdJdJdJdJdJdJdJdjdJdJdJdjdJdjdJdJdjdjdJdJdjdJdJdJdjdJdjdJdJdjdJdjdjdjdJdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJdjdJdjdJdjdjdJdJdJdjd
+;';GCGC
+ljdJdJdjdJdJdJdJdJdJdjdJdJdjdJdJdjdjdjdjdJ\jdjd*\)\
+CGC';
+;'CgC
+\J\J\jd
+lJdJdjdJdJdJdJdJdJdJdJdjdjdJdJdjdJdJdJdJdJdjdjdjdJdJ\JdJdJdjdjdJ\JdJdJdjdJdJdjdjdJdJdJdJdJdJdjdJ\jdjdJdJdJdJdJdJdJdJdJdJdJdJdJ\JdJdJdjdjdJdJdJdJdjd
+BkBkB
+;'CGCe*
+lJdJdJdjdjdJdJdJdJdjdjdJdJdJdjdjdjdjdjdjdJ\)\
+KgC';';
+;'CGC
+dJdjdJdjdJdjdJdJdJdJdJdJ\JdjdJdJdJdJ\JdjdJdJdjdJdjdJdJdJdJdJdJdJdJdjdJdJdjdJdjdJdJdJ\jdjdjdJdjdJdjdJdJdJdJdjdJdJdjdJdJdJdJdJdjdJdJdJdJdJdJdJdjdJdJd
+lJ\JdjdJdJdJdjdJdJdjdJdJdJdJdJdjdjdJd*\
+KgCGC';
+;)\E2
+ljdjdjdJdJdjdjdJdjdJdJdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJdjdJdjdJdjdjdJdJdJdJdjdJdJdJdJdJdjdJdJdJ\JdjdjdjdJdJdJdJdJdjdJdJdjdjdJdjdjdJdJdJdjdJdjdjdjdJdJdJd
+JkBkB
+;GC';
+dJdjdjdJdJdJdJdJdJdJdJdjdjdjdJd)\
+KGC'C';
+:gC)\C
+:)\J\jdjdjdjdJdJdJdjdJdJdjdJdJdjdJdJdjdJdJdJdJdJdJdjdJdJdjdJdjdJdJdJdjdJdJdJdJdjdJdjdJdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJdJdJdJdJdjdJdJdJdjdjdJdjdjdJdJdJdJ\
+;'CgC
+jdjdJdjdJdjdJdJdjdJdjdjdjdJ\
+KGC'C';
+T)\jdjdJdjdjdJdJdJdJdjdJdjdJdjdJdJdJdJdjdjdJdJdjdjdjdJdJdjdJdJdjdJdJdJdjdjdJdJdJdJdJdJdjdJdJdJdJdJdJdJdjdJdjdJdJdJdJdJdjdjdjdJdjdjdJdJdjdjdJdJdJd
+;';gC
+ljdJ\
+dJdjdjdJdJdJdjdjdjd*\
+!&;GCGC
+KJdjdjdJdJdjdJdjdjdjdjdjdJdJdJdJdJdjdjdjdJdjdJdjdjdJdJdJdJdJdJdjdJdJdJdjdJdJdJ\jdJdJdJdjdjdJdJdjdJdjdJdJdjdJdJdJdjdjdJdjdJdJdjdjdjdJdJdJdJdJdjd
+RkBkB
+!GC'C
+lJdJdJd
+lJdJdjdJdjdjdjd)\
+SGC';
+\jdjdJdJdjdJdjdJdJdJdjdJdjdjdjdJdjdjdJdJdJdJdJdjdJdjdJdJdjdjdJdJdJdjdJdJdJdjdJdJ\jdJdJdJdJdjdJdJdJdjdjdJdJdJdJdJdJdJdjdJdJdJdJdJdJdJ\jdjdJd
+!GC'C
+dJdjdJdJdjd
+lJdjdjdjdjd)\
+djdJdJdJdJdJdjdjdjdJdjdjdjdJdJdjdJdjdjdjdJdjdJdJdJdjdJdJdJdJdJdJdJdJdjdJdJdjdjdJdJdJdJdJdjdjdJdJdJdJdJdJdJdJdJdJdJdJdjdjdJdJdjdJdJdjdjd
+!GC';
+dJ\JdJdjdJdjd
+lJdjdjd*\
+:GC)\hK
+KJdjdJdJdjdJdJdJdjdJdJdJdJdjdjdJdJdJdjdjdjdJdjdJdJdJdJdJdJdJdJdJdJdJdJdJ\JdJdjdjdJdJdJdJdJdjdJdJdJdJdJdjdJdjdJdJdJ\JdjdJdjdJdJdJdJdJdJd
+JkBkB
+!'C'C
+;GC';c
+ljdJdjdJdjdJdJd
+ljd)\
+;gC*\jdjdjdJ\JdJdJdjdJdJdjdJdJdJdjdJdJdjdJdjdjdJdJdJdJdjdJdJdJdJdjdjdJdJdjdJdjdJdJdJdJdjdjdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJdjdjdJdjdjdJdjdjd
+SkBkB
+!'C';
+ljdJdjdJdJdjdJdJ\
+SjdjdJdjdJdjdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJdJdjdJdjdjdjdJdJdJdJdjdJdJdjdjdJdJ\JdjdJdJdjdJ\JdjdjdJdjdJ\J\JdjdJdJdjdJdJdjdJdJdJdJdJdJd
+c):$!
+;'C'Cc
+ljdJdJdJdJdjdjdJdJd
+E*GC';
+K)\jdjdJdjdJdjdJdjdjdJdJdJdJdjdJdJdJdJdjdJdjdJdJdJdJdjdJdJdJdJdJdJdjdjdJdJdJdjdJdjdJdjdJdJdJdJdJdjdjdJdJdJdJdJdJdjdJdJdJdJdjdJdJdjdJ\
+c,[E!4
+;';GC
+ljdJdJ\JdjdJdjdjdJd
+2'C';';
+K*\jdjdjdJdJdJdjdjdJdjdJdJdJdJdjdJdJdJdjdjdJdJdjdJdJdJdJdJdJdjdJdJdjdJdjdjdJdJdjdJdJdjdjdJdjdJdJdJdjdJdjdJdjdJdjdJdJdJdjdJdjdjd
+2'C'CGCE*@
+dJdJdJdjdJdJdJdJdJd
+S*\jdjdJdjdjdJdjdjdjdJdJdjdJdjdjdJdJdjdJdJdJdJdJdjdJdJdJdJdJdjdjdjdJdJdJdJdJdJdJdJdJdJdJdjdJdjdjdJdjdJdjdJdJdjdJdJdJdJdJdJdjd
+djdJdJdjdJdJdjdjdJ\jd
+SjdjdJdJdJdJdJdJdjdJdJdjdJdJdJdJdjdJdJdjdjdJdJdJdJdJdjdJdjdJdJdJdJdJdJ\JdjdJdJdJdJdJdJdJdJdJdjdJdJdjdJdJdjdJdJdJdJdJdjdJd
+I#bDjdrdjdjCj
+ljdJdJdjdjdJdJdjd)\)\)\c
+KJ\jdjdJdJdJdJdjdJdJdJdJdjdJdjdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJdJdJdjdJdJdjdjdJdjdJdjdJdJdjdJdJdJdJdJdJdjdjdJdJdjdJdjdJdJd
+ljdJdjdJdJdJdjdJ\
+S)\%* 
+:GC)\jdjdJdJdJdJdJdJdjdjdJdJdJdjdjdJdjdjdjdJ\jdJdJdjdjdJdJdjdJdJdJdJdJdJdJdJdJdJdjdJdjdJdjdJdJdJdJdJdJdJdJdJdJdJdJdJdjdjdjdB
+lJdjdJdjdjdJdJ\
+E*GC'CGC
+TjdjdJdJdJdjdjdJdjdJdJdjdJdJdjdJdJdJdJdJ\JdjdJdJdJdJdJdjdJdJdjdjdjdjdjdJdJdJdJdJdJdjdJdjdJdJdjdJdJdjdjdjdJdJdjdJdjd
+lJdJdJdJdjdJdJ\
+:GC'C
+SjdjdjdJdJdJdjdJdJdjdJdJdjdJdJdJdjdJdJ\JdJdJdJdJdJdJdJdjdJdjdJdjdJdJdJdJdJdjdJdjdJdJdJdJdjdjdjdJdJdJdJdjdJdJdjdJd
+)jJMc
+Q|Q|Q|Q|
+ljdjdjdjdjdJd*\
+KgC$* 
+SjdjdJdJdjdjdJdjdjdJdJdJdjdJdJdJdJdjdJdJdjdjdJdjdJdjdJdjdJ\JdJdjdJdJdJdjdjdjdJdJdJdJdJdJdJdjdJdjdJdjdJdJdJdJdJdjdjd
+lJdjdJ\JdJ\)\
+SjdjdjdJdJdJdjdjdJdjdJdJdJdJdJdJdJdJdjdJdJdJdJdJdjdJdJdJdjdJdJdJdjdjdJdJdJdjdJdJdJdJdJdJdJdjdJdjdJdJdJdJdjdJdjd
+lJdJdjdJdJd)\
+KJ\jdJdJdJdJdJdjdJdJdJdjdJdJdJdjdjdJdJdJdjdJdJdjdJdJdJdJdJdjdJdjdJdJdJdJdjdJdJdJdJdjdJdJdjdJdjdJdJdJdJ\JdJdjd
+e!iB(:
+ljdJdJdJdjd)\
+)GC'C
+;GCJ\'C`
+2'CgCJ\jdjdJdJdJdJdjdJdjdjdjdJdjdJdJ\JdJdJdJdJdjdJdJdJdJdJdjdJdjdJdjdjdJdJdJdJdjdJdJdjdjdJdjdJdJdJ\JdJdJdJdJdJd
+lJdJdjdjdJ\
+%*GC';
+2'CGCJ\jdjdJdJdjdjdJdJdJdJdJdjdJdjdJdJdjdjdjdJdJdJdjdJdJdJdJdJdjdJdjdJdJdJdjdJdjdJdJdJdJdJdJdjdJdJdJdJdjdJdJ\
+lJdJdJdjdJ\
+e2';gC*\jdJdJdjdJdjdJdjdJdJdjdJdjdJdJdjdJdJdJdJdJ\jdJdJdJdJdJdJdjdJdJdjdjdJdJdjdJdJdJdjdjdJdJdjdJdjdJdJdjdjd
+J\jdJdjdjdJ\
+:gCgC
+*';hCJ\jdjdJdJdJdJdJdJdJdjdjdJdJ\jdJdJdJdJdJdJdjdjdjdjdJdjdJdjdJdjdJdJdJdJdJdJdjdJdjdjdjdJdJdJdJdJdJdJdJd
+cjBe!
+lJdJdjdJd)\)\
+KjdjdjdJdJdJdJdjdJdJdjdjdJdjdJdJdJdJdJdJdJdjdJdJdjdJdJdjdjdJdJdJdJdJdJdJdJdjdJdJdjdjdJdJdJdjdjdjdjd
+dJdjdJd)\)\
+:hK)\
+SjdjdJdjdjdJdJdjdjdjdjdJdJdjdjdJdjdJdjdJdJdjdjdjdJdjdJdjdJdJdJdjdJdJdJdJdJdjdjdjdJdJdJdjdJdJdjdjd
+JM[1t5
+lJdJdjdJdJ\
+SjdJdjdJdJdjdJdJdjdjdJdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJdJdjdJdJdJdJ\jdJdJdJdJdJdJdJdJdJdJdJdJdJdjd
+QaAA9bAbA
+tnc-[
+)\jdJdjdjd
+;gCJ\jdJdJdjdjdJdJdJdjdjdJdJdJdjdjdJdJdJdJdjdjdJdJdJdjdjdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJdJdJdJdJdjd
+lJdjdjd
+KjdjdJdjdjdjdjdJdJdJdjdjdJdjdJdJdJdJdjdJdJdjdJdjdjdJdjdJdJdJdjdJdJdJdJdJdJdJdJdjdJdJdJdJdJd
+!1dj"1
+djdJd
+\jdJdJdjdjdjdjdjdJdjdjdjdjdjdjdJdjdJdJdJdjdjdJdJdJdJdJdJdJdjdJdJdJdjdjdjdJdJdJdJdJdJdJdJd
+djdjd
+$*gC';
+KJdjdJdJdJdJdJdJdJdJdjdjdJdJdjdJdJdJdJ\JdJdjdjdJdjdJdjdJdJdjdJdjdjdJdJdJdjdjdjdjdJdjdJd
+)gC';
+TjdJdjdJdJdjdjdjdjdJdJ\JdJdJdJdJdJdJdjdJdJdJdJdJdJdjdJdJdJdJdJdJdjdjdJdjdJdJdJdJdJdjdjd
+*\jdjd
+SjdjdjdjdjdjdJdJdJdJdJdJdjdJdJdjdjdjdjdJdJdjdJdJdJdJdJdjdJdjdJdJdJdJdJdJdJdJdJdjdJd
+'CjdjdJdJdJdJdJdJ\jdjdJdJdjdjdjdJdJdJdJ\jdJdJdJdJdJdjdjdJdJdJdJdJdJdJdjdJdJdJdjdJdjd
+djdjd
+*)\jdJdJdJdJdJdJdjdjdjdJdJdjdjdJdJdJdJdjdJdjdJdJdJdJdjdjdjdJdJdJdJdJdJdJdjdJdJdJd
+;';'C'C'C'C'C'C
+hKjdjdjdjdjdjdjdJdJdjdJdJ\JdJdJdJdJdJdJdJdJdJdJdJdjdJdJdjdjdJdJdJdJdJdJdjdJdJdjdjdc
+;';'C'CGC'C'CGCGCGCGCGCGC'C'C'C';
+e2jdjdjdjdJdJdJdJdJdJdJdjdJdJdJdjdJdJdjdJdJdjdjdJdJdJdJ\JdJdJdJdJdJdJdJdJdjdJd
+)E)%!$!e)e)
+;'C'C'CGCGCGChChChKhKhKhKhKhKhKhCHCGCGC'C'C'C';
+)\jdJdJdJdjdJdJdjdjdJdjdJdJdJdJdJdJdJdJdJdjdjdJdJdjdJdjdJdJdJdJdJ\JdjdjdJd
+)e)E)E) 
+;';'C'CGCGChChK
+KhKGCGCGC'C';';
+dJdjdjdJdJdjdJdjdJdjdJdJdJdJdjdJdJdJdJdjdJdjdJdJdJdJdJdJdJdJdJdJdjdJd
+;';';
+;'CGCGChC
+\*d+dKd+d+d*\
+KhCGCGC'C'C';
+djdjdjdjdJdJdJdJdJdJdJdjdJdJdjdJ\JdjdjdJdJdjdJ\jdJdJdjdJdJdJdJdJdJdjd
+;';'CGCHC
+\+dkl
+lllKd+d
+KhKGCGC'C'C
+dJdJdJdjdJdJdJdJdJdJdjdjdjdJdjdjdJdJdjdJdJdJ\JdjdjdJdJdjdjdJdjdJd
+C';'CGChC
+tllKd
+KhKGC'C'C
+lJdjdJdJdJdJdJdJdJdjdJdJdJdjdJdjdJdjdJdjdJdJdJdJdJdjdjdJdJdJdJd
+;';';';'CGChC
+[+dll
+tkl*d
+KhCGC'C'C';
+ljdjdjdJdjdJdjdjdJdjdjdjdJdJdJdJdJdJdJdjdjdJdJ\JdjdJdjdjdJdJ\
+E*,uE2`
+;';'C'CGChK
+Bg:g:
+KhCGC'C';
+JdjdJdJdJdJdjdJdjdJdJdJdJdJdjdjdJdJdjdjdJdJdjdJdjdjdJdJdJdJdjd
+;';'CGChK
+S*\ll
+KhCGC'C
+dJdJdJdjdjdJdjdJdJdJdJdJdjdJdJdJdjdJdJdJdJdJdjdJdjdJdJdjd
+;';';'CGChC
+S*\ll
+JJ[*[
+KGC'C';
+djdJdjdjdJdjdJdjdJdJdJdJdJdJdjdjdJdJdJdjdJdJdJdjdjdJdjd
+;';'ChC
+ShKGC';';
+jdjdJdJdJdJ\JdjdJdJdJdJdjdJdJdJdJdJdJdjdJdJdJdjdJdJdJdjd
+;';';'C';'C'C'C'C';'C'C';'C'C
+;';'CGChK
+KhC'C';';
+lJdJdjdJdJ\jdjdJdJ\JdJdJdJdJdJdjdJdjdJdJdjdJdJdJdjd
+M[U\U|U[U
+;';';';GCGCGCGCGCGCgCGCGCGCGC'C'C'C';'C';
+;';GChC
+ShKGC'C
+lJdJdJ\jdJdjdJdJdjdjdJdJdJdJdjdjdjdJdJdJdJdJdJdjd
+<|U\]\U
+UX42#
+;';';'C'CGCGChChK
+KhKhCGCGCGC'C'C';
+;'CGChK
+KhCGC';
+:gCjd"
+jdjdJdJdjdjdJdjdjdJdjdJdjdjdjdJdjdjdJdJdjdjdJdjd
+s#\U\U<U
+;';';'CGCgChK
+KhKhKHCGC'C';';
+;';GChC
+ShC'C';
+)\jdJdJdJdjdJdjdJdJdjdjdJdjdJdJdJdJdjdJdJdJdjd
+U\];U
+$9DIa
+;'C'C'CGChK
+\*dKdklllllllklKd*d
+KhCGC'C';'C';
+;';GChK
+KGC'C
+dJdJdJdJdJdjdJdJdJdjdjdjdJdjdjdJdJdJdJdjd
+8"QCacici"Q
+Q|IBA
+;'C'CGCgChK
+[*dKd
+lllKd
+KhCGC'C';';
+;';GC
+KgC'C';
+:GCJ\
+lJdJdjdjdJdjdJdJdJdJdJdJdjdJdJdJdJdJdjd
+U|]W4
+gKGK@
+;';'CGChC
+tll+d
+KhCGC';
+;';GC
+ShC'C';
+lJdjdJdJdjdjdJdjdJdJdjdjdjdJdjdJdJdjd
+;'C'C'CgC
+|mt-l
+KhCGC';
+;';'ChC
+ShKGC';
+lJdJdJdJdJdJdjdjdjdJdjdJdJdJdjdJdjd
+;';'CGCGChK
+KGC'C'C
+;';'ChK
+KGC';
+:GCJ\jd
+lJdjdjdjdJdJdJdJdJdJdJdjdJdJdJ\
+yca#Y
+;'C'CGChK
+KhKGC'C';
+;';GChK
+KGC';
+SjdJd
+lJdjdJdjdJdJdJdjdjdJdjdJdJdJd
+\*\J\J\jd
+c!)T"
+;'CGChC
+KGC'C';
+;';GChK
+KGC';
+:GC*\jdJd
+lJdJdJdJdJdJdJdjdJdJdJ\JdJd
+Caa  
+;';GChCGC
+';'C';'CGChK
+KhCGC';
+;';GChK
+KGC';
+SjdjdJd
+lJ\JdJdjdjdJdJdJdJdJdJdjd
+lJdGCc
+';'C';GChK
+KGC'C
+;';GChK
+KGC';
+:gCJ\jdJdJd
+lJdjdjdJdjdJdJdJdJdJ\
+djd'C
+';';';GC
+KGC'C';
+;';GChC
+ShKGC';
+SjdJdJdJd
+dJdJdjdjdJdJdjdJdjd
+l*\%*@
+s#|U-
+djdjd
+';'C'CGC
+ShKGC';
+;';';hC
+ShKGC';
+KjdjdJdjdjd
+JdjdJdjdJdjdJdjdjd
+dJdJd
+;'C'ChC
+ShCGC';
+;';'CgC
+KhCGC'C
+:gCJ\jdJdJdJdjdJ\
+ljdJdJdjdJdjd
+dJ\Jdjd
+:GC'ChC
+;';GC
+KhC'C';
+;'C)\jdJdJdJdJ\
+lJ\JdJdjd
+dJdJdJdjd
+:GCGC
+KGC'C
+;'C';GChK
+KGC'C
+dJdJdjdjdJ\
+lJdJd
+l*\e2
+jdjdJdJdJdjdjd
+:GCGC
+KGC'C
+;';'CGChC
+ShKGC'C
+KjdJdJdJdJdjdjd
+jdjdjd
+djdJdJdJdJdJd
+:GCGC
+KGC';
+;'CGC
+KhCGC';
+KjdjdJdjdJ\J\Jd
+dJdjdJdJdJdJ\Jd
+:GCGC
+KGC'C
+;'CGChC
+ShKGC'C
+KJdjdJdJdJdjdJdJ\
+lJdJdJdJd
+2GCGC
+KGC'C
+;';'CGC
+KhCGC';
+KJdjdjdJdJdJdjdJdjd
+lJ\$*@
+ljdJ\jd
+KjdL}GC@
+E*GCGChK
+ShKGC';
+;';';'CHC
+ck[K[
+KhCGC'C
+SjdjdJdJdJdJdJdjdJ\
+ljdJ\
+!GCGChK
+ShCGC';
+;';GChC
+KhKGC'C';
+SjdjdJdjdJdjdJdJdJdjd
+Icq!1
+ljdjd
+e2e2@
+GCGChC
+KgC'C';
+;'CGChK
+KhKGC'C'C';
+SjdjdjdjdJdjdJ\jdJdJd
+e2gCE*
+;GCGC
+KGC';
+;'CGCGChC
+[+dll
+tll+d
+KhKGCGC'C'C
+\jdjdJdJdjdJdjdjdJd
+:GCGC
+KhCGC'C
+;'C';GChKhK
+\+dll
+tllKd
+KhCGC'C'C';
+K)\jdjdjdJdjdJdjdjdjd
+ljdJ\
+2GCGChC
+KGC'C';
+;';'C';'CGCGChC
+\Kdll
+lkd+d
+KhKhCGC'C'C'C
+SjdjdjdJdJdJdJdjd
+(",;M;
+|mSI:
+dJdJd
+GCE*"
+E*GC'CGC
+KgCGC'C
+;';'C'C'CGCGChChC
+\*\+dKdKd+d+d*d
+KhCGC'C'C
+\jdjdJdJdJdjdjd
+lJdJdjd
+djd$*
+!GC'CGChC
+KhCGC'C';';
+;';'C'C'CGCGChChK
+KhKhCGCGC'C';';
+KJdjdJdJdJ\jd
+ljdJdJdJdjd
+kIB$!a
+';'C'CGChK
+KhCGC'C';
+;';'C';';'C'CGCGCHChC
+KhKhKhChCGCGCGC';';';';
+SjdjdJdJdjd
+ljdgK
+ljdJ\JdJdjdjd
+';'C'C'CGChK
+tkl+d
+KhCGC'C'C
+;';'C';'C'CGCGCGCGCGCGCGCGC'C'C'C';
+djdJdjd
+ljdJ\JdJdJdJdJdjdjd
+ljdjd
+;'C'CGChK
+[+dkl
+lll+d
+KhCGC'C'C';
+;';'C';
+C'C';';'C';';
+\jdjdJ\Jd
+a a @
+*HKj\
+ljdJ\Jdjdjdjdjdjdjd
+t0|iBIBIBIBIB
+1%!$!E!$!
+ljdJd
+*GC';'C';'CGChC
+[+dKdll
+lllKd*d
+KhKhCGC'C';
+\jdjdjdJd
+djdJdJdjdJdJdjdJdJdJdJd
+ljdJd
+gC';';';';GCGChC
+KhKGCGC'C'C
+\jdjdjdJdjd
+I"Y"Y"Y
+dJdJ\JdJdjdJdJdjdJdJdJdjdjd
+GC'CGC"
+ljdJdJd
+;';GCGCGChChK
+KhKHCGC'C'C'C';
+K)\jdjdjdJdjd
+E*hKJ\
+djdJdJdJdjdJdjdJdJdJdJdJdJdjdJd
+dJdJd
+;'C'C'C'CGCHChChKhKhKhKhKhChCGCGCGC'C'C
+S*\jdjdjdJ\jd
+$*hKJ\
+djdJdJdJdJdJ\jdjdJdJdJdJdJdjdJdJdJdjdJd
+lJdJdjd
+;';';'C'C'C'CGCGC'CGCGC'C'C'C'C'C'C';
+;'C'C
+SJ\jdjdjdJdjd
+ycqcq
+!GC*\
+djdjdJdJdJdjdjdjdJdjdJdJdJdJ\JdjdJdJdJdJd
+lJdJd
+;';';
+;';';
+;'C'C'C'C'C';
+;';';';
+;';';
+K)\JdjdjdJdjd
+djdjdjdJdJdJdjdjdJdJdjdJdJdJdJdJdJdjdJdJdJdjdjdJd
+ljdJd
+;';'C'C';
+;';';
+SJ\jdjdjdjd
+ljdgK
+ljdjdJdjdJdJdJdJdJdjdJdJdjdJdjdjdJdjdJdJdJdjdJdjdJdJdjd
+djdjdJd"
+;'CgC
+S)\jdjdjdjd
+@(@(  
+ljdjdJdJdjdJdjdJdJdJdJdjdJdjdjdJdJdJdJdJdJdJdJdjdJdJdjdJdJdJd
+l*\GC
+SJ\jdjd
+@ @( 
+qci"Y
+djdJdJdJdJdJdJdJdJdjdJdJdjdJdJdJdJdjdJdjdjdjdJdJdJdJdjdJdJdJdJdJdJd
+;';GC
+SJ\jd
+\GKe2c
+@(@( 
+djdJdJdJdJ\JdjdJdjdJdJdJdJdjdJdjdJdjdJdJdJdjdjdJdJdJdJdJdjdJdjdJdJdJdJdJdjdjdC
+;';';
+@(`8a@a@a0@(   
+S)\J\jd
+djdJdjdJdJdJdJ\J\jdjdJdJdjdJdjdJdjdjdJdJdjdJdjdJdJdjdJdjdJdJdJdjdjdJdJdjdJd
+KGC';
+;'CgC
+:'CGC
+\*\jd
+djdJ\
+djdjdjdjdJdjdJdjdJdJdJdjdJdJdJdJdJdJdjdJdJdJdJdJdJdjdJdJdJdJdjdJdjdJdJdJd
+djd)\
+KhKGC';
+;';GC
+ljdJd)\
+KgKgC'C
+;';'CgCgC
+CjdJdjdjdJdJdJdjdJdjdJdjdjdJdJdJdJdJdJ\jdjdjdjdJdJdJdjdJdjdJdJdJdJdJdJdjdJd
+ljdJ\)\
+KgCGC';
+;';GCgC
+ljd)\
+2e2E2E2e2
+BHKhK
+S*\j\
+djdjd*\
+KgCGCGCGC';
+S)\J\jdjdjdJdjdjdjdJdJdJdjdJdJdjdJdJdJdjdJdJdJdJdJdjdjdjdjdJdJdJdJdjdjdC
+E!mcu
+ljdJdJ\)\
+KgKGC
+;GCgC
+djdJ\J\)\
+KGCGC'C';';
+!)\'C';
+\J\J\J\JdjdJdJdJdJdjdJdJdjdJdJdJdJdJdJ\jdJdJdJdJdJdJdjdJdJdJd
+CW<W<
+DVD2#H
+djdJd*\
+KgCGCGC';'C'C'C';';';'C';';';
+;';';';&;';'CGCgC
+KgCGCGCGCgK
+\*\jd
+SGCe2
+S)TJ\JdJ\)\)\
+KgCGC'C';
+!jdgC
+S)\JdjdjdJdJdjdjdJdJdJdjdJdJdjdJdJdJdJdjdJdjdjdjdJdjdJdJdJd
+][Ms+
+djd*\'Cc
+djdjdJd*\*\*\)\*\)\)\)\)\)\)\)\)\)\
+\)\*\Jdjdjdjd
+djdJ\
+;GCGCGC'C'C'C'C'C';';
+!jdhC
+\J\jdJdJdjdjdJ\JdjdJdJdjdJdjdJdjdjdJdJ\J\JdJdJdJdJdjdJ\
+R#X4x<
+djdjdJdJdJdjdjdjd
+djd'C"
+';GC'C'C'C';';
+:'CgC
+\)\J\jd
+dJ\*\)\
+KgC'C
+:';';';';
+;'C';
+!jdhK
+TJdjdJdJdJdJdjdJdJdJdjdjdJdJ\jdjdjdJdJdJdJdJdjdjdJ\J\
+djdJdjdjdjdJdJdjdJdjdjdjd
+;'C'C'C'C
+:'C'C'C'C';
+;';'C
+\JdJdJdJdJdJdJdjdJdJdJdjdjdJdJdjdJdJdJdjdJdjdjdJdJd
+@0`@`8`0@(
+djdJdJdJdJdJdJdJdJdJdJdjdjdjdJdjdjd
+;';GC'C'C
+!$*e*
+*GC';
+\JdjdJdjdjdJdJdjdJdjdJdJdJdJdjdJdjdjdJdJdJdjdjdJ\
+lJdJdJdjdJdjdJdjdJdJdjdjdjdJdjdJdJ\jdjdjd
+*D*e2
+;';';'C'C'CgCe2
+2e2E*E*
+"E*e2
+;'C'CGCGCGCGCGC'CGC
+e2GC';
+K*\jdJdJdJdJdJdjdJdJdjdjdJdJdjdjdjdjdJdjdjdjdjdJd
+lJdJdjdJdjdJdJdjdJdjdjdJdJdjdJdJdjd
+djdjd
+S'C'CGCGC
+TGC';'CGCGCGCGCGCGCGC'C';
+;';'C'CGCGCGCGCGCGC'C';'C
+TjdJdjdjdJdjdJdJdJdjdjdJdJdjdjdJdJdJdJdjdjdjdJ\
+lJdJdJdjdJdJdjdJdJdJdjdJdJdjdjd
+tJ\'C
+;';';';';';'C'C'C'C'C'C'C'C';
+K*\JdjdJdJdJdjdJdJdJdjdJdjdJdjdjdjdjdjdJdJdjdJd
+lJdJdJdjdJdjdjdJdJdJdJdJdJdJdjd
+t*\GC
+;'CE*
+SjdjdJdjdJdJdjdJdJdjdJdJdjdJdJdJdjdjdJdJdjdJd
+djdJdjdJdJdJdjdjdJdJdJdjdJdJd
+E2GKE2
+!)T'C
+;GC%*@
+SjdjdJdJdJdJdJdJdJdJdjdJdjdjdJdJdJdjdJdJdJd
+djdJdJdjdJdjdJdJdjdjdjdJdJd
+ljde2@
+;'C';B
+;GCE*@
+SjdJdJdJdjdJdJdjdjdJdJdJdJdJdJdJdjdjdJdJd
+ljdJdJdJdJdjdJdJdjdjdJdJdJ\
+ljdJ\jd
+lJdJdhK
+;GCE*@
+\jdJ\JdJdjdjdJdJdjdJdJdjdJdJdJdJdjdjdJd
+dJdjdJdJdJdJdjdJdJdJdJdJd
+ljdJdJdJdJdJdJdJdJdjd
+ljd'CB
+lJdjd
+;GC$*
+;GCE*@
+:GCJ\jdJdjdjdJdjdJdJdjdJdJdJdJdjdJdJdJdJd
+ljdjdjdJdjdjdjdjdJdJdJdJdjdjd
+dJdJdJdjdjdJdJdJdJdjdJdJd
+lJ\%*
+ljdjdJ\GC
+;GCe2
+;GCD*@
+dJdjdjdJdJdJdJdJdJdJdJdJdJdJdJdjdJdjd
+dJdJdjdJdJdjdJdJdjdJdJdJd
+ljdJdJdJdJdJdjdJdjdJdJ\jdjdjdJdJd
+djdjd
+;GC$* 
+;GC%*@
+;'C)\jdjdjdjdjdJ\jdJdjdJdJdjdjdJdJdJdJdJd
+ljdjdjdJdJdJdjdjdjdjdJdJ\
+ljdJdjdJdjdjdJdJdJdJdJdJdJdJdJdjdJdJd
+dJdjdJ\GC
+;GCE*`
+KjdJdjdjdJdJdJdJdJ\JdJdJdJdJdJdjdJdJd
+lJdJdJdjdjdJdjdJdJdJ\Jdjd
+ljdJdJdJdJdjdJdjdjdJdJdjdjdjdJdjdJdJdJdJdjd
+0te) 
+JdjdJdjd
+%2J\'C
+;'C';
+;GC%*@
+;'C)\jdJdjdJdjdjdJdJdjdjdjdjdJdJdJdJdJd
+djdJdJdjdJd*\
+KgCGC'CGC)\hKa
+dJdJdJdjdJdjdJdjdJdJdJdJdJdJdJdjdJdJdjdjdJdJd
+djdjdJdGC
+*jdGC
+;GCE*@
+KjdJdJdjdJdJdJdJdJdJdJdJdJdJdJdJdJd
+lJdJdjdJd
+djdJdJdJdJdJdjdjdjdJdJdJdjdjdjdjdJdjdJdjdJdJdJdJd
+dJdjd
+;GC%*@
+;gCJdjdJdJdJdJdJdJdjdJdJdJdjdJdJdjdjd
+lJ\jdjd
+:J\jdjdJdJdjdJdJdJdJdjdJdJdJdJdJdjdJdJdJdJdJdjdJdJdjd
+ljdJdJdgK
+;GCD* 
+;GCE*@
+\jdJdJdJdjdJdJdJdjdjdJdjdJdJdjdjdjdjd"
+ljdJdjd
+T*\JdjdJdjdJdJdjdJdJ\jdJdJdJdJdJdJdjdJdJdjdJdjdjd
+dJdjd
+;GC$*@
+KjdjdJdJdJdJdjdJdJdjdJdJdJdJdJdJdJd
+lJdjd)\'C
+;GC%* 
+K)\jdjdjdJdjdJdJdjdjdJdJdJdJdJdjdJdJdjdJdJdjdJdjd
+djdJdjd
+;GC$*@
+:gCJ\jdJdJdJdjdjdjdjdJdJdjdJdjdJdJdJ\
+*I*I*
+ljdjd
+;';GC
+!';';
+K)\jdjdJdJdJdJdJdjdJdJdjdJdJdJdJdJdjdJdjdJdJdJd
+lJdjd*\';
+!jdgK
+;GCe2 
+TjdJdJdjdjdjdJdJdjdJdjdJdJdJdJdjd
+ljdjd
+;'C'C"
+KJdjdJdJdJdJdJdJdJdJdJdJ\JdJdjdjdJdJdJdJdjdjdjd
+dJdjd
+!j\hK
+!';'C
+;';';
+SjdjdjdJdJdJdJdjdjdJdJdJ\Jd
+lJdjd
+SjdjdjdjdjdJdJdjdJdjdJdJdjdJdJdJdJdJdjdjdjdJdjd
+kIBE!a
+(:mcq|
+lJdjdjdgC
+;'C';"
+;';';
+KJdjdJdJdJ\JdJdJdJdjd
+lJdjd
+SjdjdjdJdjdJdjdJdJdJdJdjdJdJdJdJdjdJdJdJdjdJd
+JQ|1tQ|
+lJdjd)\
+;'C';"
+;';'C
+;'C)\jdJ\JdJdJd
+lJ\GC%*
+djdjdhK
+:gC)\jdjdJdJdJdJdjdJdJdJdjdJdjdjdJdJdJdJdJ\Jdjdjd
+:(:(:
+1E)$!
+djdJdjd
+;';'CC
+;GC$* 
+ljdjdJ\GC
+;';'C"
+K*\JdjdJdJdjdJdJdjdjdJdJdJdJdjdJdJdJdJdJdJdjd
+cm[-[
+lJdjdjdgC
+;'Ce*
+;';'Cc
+;';';';';
+lJ\jd)\'C
+SJ\jdjdJdjdJdJdJdjdJdJdjdJdJdJdJdjdJdjdJdJdJd
+Dj"1 
+r#bB9
+lJ\jd)\'C
+;'CGC
+;GC$* 
+;';';GCGC';
+ljdjdjdJdjdJdjdJdc
+lJdjd
+\jdjdJdJdjdJdJdJdJdjdJdJdjdjdJdJdjdjdjdJdJdjd
+lJdjd
+!'C'C';';
+;&;GC
+;';'C'C';'C';
+;';'C'C'C'C
+djdjdJdJdjdJdjdJdJd
+KJdJdJdjdjdJdJdJdJdJdjdjdJdjdJdjdjdjdJdjdJdJ\
+ljdjd
+:'C'C';';
+;GC$*
+;';'C
+;'C'C
+;GCE*
+S';';';';';
+ljdJdJdJdJdjdJdJdjdJdJdJdJdJd
+jdjdJdjd
+\JdjdJdjdJdJdJdJdjdjdJdjdJdJdJdJdJdjdJdJdJdjd
+1!1B9
+lJ\jdjdgC
+:';'CGC';';'C
+;GCE*a
+;';'C
+;';'C'C';GC'CGC'C'C';gC
+SGCe2%*
+2';GCGC'CGC)\jdJdJdJdJdJdJdJdJdjdjdJdJdjdjdjd
+djdjdJd
+KJ\jdJdJdJdJdJdjdJdJdJdjdJdJdjdJdJdJdJdJdjdJd
+AB9"1
+)"1B9b9
+Z#Z#bDjdr
+lJdjd)\'C
+;'C$*
+;';'CGCGC'C'C'C'C
+;'CGCe2
+;'C'C';'C'C'CGCGC'C';
+2e2%*
+2';GCGCGC'C';
+TjdJdJdJdJdjdjdjdJdJdjd
+e2$* 
+ljdjd)\gC
+;gCE* 
+SJdjdJdJdJdJdJdjdJdJdJdjdjdJdjdjdjdjdJdjdJdjd
+Ac9"1
+djdJdjd
+;GCGCGCGC'C';
+;G;'C
+;'C';'CGCGCGCGCGCGC';';
+:';GCgCgCgCGC';
+SjdJdJ\JdJdjdjd
+ljd*\
+ljdjd)\GC
+;';';
+K)\jdjdJdJdJ\JdJdjdJdJdJdJ\JdjdjdJdJdJdJdjdJd
+lJ\jdjd
+%*GC';GCgC';
+;GCGC
+%2)\'C
+2gCGCGCGCGCGC'C
+e2)\'C
+;';';'CGCGCGCGCGCGC'C';
+:';'CGCgCgCGCGCGC'C';
+SGCe2
+lJdjd*\GC
+SjdjdJdJdJdJdJdjdjdJdJdJdJdJdJdJdjdJdJdJdJdjd
+lJdjdJd
+;'CGCgCgCGC
+!e*e2@
+!)\GC
+;';';
+;gC';
+;GCgC
+;';'CC
+;';'C';'C'C'C'C';';';';';'C'C'C'C'CGCGCGCGCGCGCGCgCGCgCGCGC';
+!E*e2
+:';GCGCGCgCgCgCGCGC'C'C
+;'C'CGCGCGCGCJ\
+S'CE2
+ljdJdjdJdjd
+d)\GC
+;gK)\JdJdjdJdJdjdjdJdjdJdjdJdjdjdJdJdJdJdjdjdJd
+lJdjd)\GC
+2'CgCGC
+;';'CGCGCGCGCGCGC
+!J\hK
+;';';C
+*gCGCGC'C'C
+;';';';';'CGCGCGCgCgCGCgCGCGCGC';';';';';';';';';';';&;
+2e2E*E*%*
+!E*e2
+;';GCGCGCGCGC'C';'C';
+;';GCGCGCgCGC';
+dJdJdJdJdjdJdjd
+d)\GC
+SJ\jdJdjdJdJdJdJdJdJdjdJdJdJdjdJdJdjdJdjdJd
+1b9b9
+Z#Z#Z#Z#Z
+Z#b#Z
+Z$Z#Z
+zcj#Z#b#Z#b
+Ib9b9B9"1
+ljdJ\jd)\GC
+;gCGC';
+;';';'CGCGC'C';
+;'C';B
+:';GCGCGCGCGC';
+:e2e*$*
+;';GCGCGCGCGCGCGC'C'C'C';
+;';';'CGCGCGCgCGC';
+!e2hK
+ljdjdJdJdJdJdJdjdjdJdjdJ\J\Jd
+d)\'C
+;hC)\jdJdJdJdJ\jdJdJdJdJdjdJdjdjdJdJdJdJdJdJdJd
+lJ\Jdjd
+;';e2
+2'CGCGCGC'C';
+;';';'CGC'CGCGC
+;'C';B
+;GCe2 
+;'C';
+)$*$*$*%*E*E2e2
+;';'CGCGCGC'C'C'C'C'C';
+;';'CGCGCGCGCGC'C
+[Jdjd
+ljdJdjdJdjdJdJdjdjdjdjdJdJdJdJdJd
+;&;'C
+SJdjdjdJdJdJdJdJdJdJdjdJdJdJdJdJdJdjdjdjdJd
+lJdjdJd
+:'CGCGC';
+;'CGC
+*e2e2
+;';';';';';';'C'C';';';';';';'C'C'C'C'C';GCGC'C'CGC'C'C'C';';
+;';';'CGCGCGCGCGC'C
+SJdjd
+djdjdJd
+lJdJdJdJdJdjdJdJdJdjdjdjdJdJdJd
+;GCE*
+;gK*\jdjdjdJdJdJdJdJdJdJdJdjdjdJdJdjdJdjdjdJdjd
+lJdjd*\
+E*gCgC
+KgCe2"
+:'C'C'C'C
+;';'C"
+E*gC'C'C';'C'C
+;'C'C'C';'C'C';'C'C';';';&;&;';';';';';';'C';';';
+;';';'C'CGCGC&;
+djdJ\
+SjdjdJdJdJdjdjd
+lJdJdJdJ\jdJdJdJdJdJdJdjdjdJdJd
+djdjd
+SjdjdJdJdJdJdjdjdjdJdJdJdJdJdJdjdJdJdJdJdJd
+lJdjd
+;';GC'C'CGCgCC
+SJd'C
+;&;&;
+;';';';'C';'C';
+\JdjdkdjdJd*\
+KgCGC&;
+KjdjdjdJdjdJdJd
+lJdjdJdJdjdjdJdJdJdjdJdJdjdJdJdjdJ\
+;GCe2
+;gCJ\jdJdJdJdjdJdJdjdJdJdJdJdJdJdJdJdJdjdjdJd
+jdjdJdjd
+Sjd'C
+;';'C'C';';';';
+;'C';';'C';';';';';
+S)\*\Jd*\
+KgCGC'C'C';
+KjdjdJdJdjdJdjd
+lJdjdJdJdjdJdjdJdJdJdJdJdJdJdJdjdjd
+TjdjdJdJdjdjdJdjdJdjdjdJdJdJdjdJdjdJdJdJdJd
+ljdjdJd
+;';';c
+;GCE* 
+2gC'C'C';';';'C'C'CGC'C'C';';';';';';'C'C'C'C'C'C'C'CGC';'C'C'C'C'C'C'C'C'C'C';';'C'C';'C';&;';'C';
+2e2E*
+K)\jdjd
+KGC'C
+KjdjdjdJdJdjdjd
+lJdJdJdJdJdJdJdJdjdJdJdJdJdJdJdJd
+KJ\jdJdJdjdJdJdjdJdjdjdJdJdJdJdjdJdjdjdJdJd
+tjdJd)\
+\)\)\J\)\
+;';';"
+;';GC
+!%*$*$*%*%*$*$*E*
+2e*$*$*$*$*$*$*$*$*$*
+K)\jdjdJ\*\
+KgC'C';
+KjdjdJdJdJdJdjd
+lJdjdjdjdJdjdJdJdjdJdJdjdJdJdjdjd
+\jdjdJdjdJdJdJdJdJdjdJdJdJdJdjdJdJdJdJdjdjdJd
+;';GC
+;'CGCgC
+TJ\J\J\J\J\
+ShKGC';
+KjdjdJdJdJdJdJd
+lJdJdJ\JdJdjdjdJdJdjdjdJdJdJdjdjd
+SJdjdjdjdJdjdJdJdJdJdJdJdjdjdJdJdJdjdJdJdJd
+K'CGC'C';
+;';E*
+;GCe2
+!GC'C
+;GC'Cc
+;GC$*
+KGCGC
+)E2e2e2E2e2e2
+CgCgCgC
+KhKGCGCGC';
+KjdjdJ\JdJdJdJd
+lJdjdJdJdJdJdJdjdjdJdJdjdJdJdjdJdjd
+;GCe* 
+K)\jdjdjdjdJdjdJdjdJdJdjdJdJdjdJdJdJdjdjdJd
+2';GCGCGC';
+;GCE* 
+$*GCgCGCGCGCGCGCGC
+T)T)TJ\jdj\J\jdJ\J\J\J\*\*\
+KgCGCGCGC'C';
+KjdjdJdJdJdJdjd
+lJdJdJdjdjdJdjdJdJdjdJdJdjdJdJdJdjd
+SjdjdjdJdJdJdJdjdjdJdJdJdJdjdjdJdJdJdJdJdjd*\
+2';';
+;'C';
+;';'C
+E2)\GC
+;';GC
+;';'C'C'C'C';';
+KjdjdJ\JdJdJdJd
+lJdjdjdJdjdJdJdjdJdJdJdJdjdjdJdjdjd
+KJdjdJdJdJdjdjdJdjdJdjdJdJdjdJdjdjdjdjdjdjd
+!GC';
+;'CGC
+;'C';
+;';';B
+!GC';
+KJdjdJdJdJdJdJd
+lJdJdjdjdJdJdjdJdJdjdJdjdJdjdjdjdJd
+;GCe2@
+\jdjdjdJdJdJdjdjdJdJdJdjdJdjdJdJdJdJdJdjd
+lJ\jd
+;';';c
+!GC';
+;gCE*
+;'C';
+KjdjdJdjdJdJdJd
+ljdJdJdJdJdJdjdJdjdJdJdJdjdJdJdJdJd
+;';GC
+SJ\jdjdJdJdJdJdJdjdJdJdjdJdjdJdJdjdjdJdjd
+lJdjdJd
+;'CgC
+;';'C
+;';'C
+;';GCGC
+SjdjdjdJdJdJdJd
+lJdJdjdjdJdJdJdJdJdJdjdJdJdJdjdJdJdjdjd
+;gC)\jdjdjdJdjdJdjdJdJdJdJdJdJdJdJ\JdJdJdJdjdjd
+lJdjd)\
+;GC$* 
+;';'C
+GCjd'C
+;'C'C'C'CGC'C'C';
+;GC$*
+KjdjdJdJdJdJdJd
+ljdJdJdjdjdJdjdJdjdJdJdJdJdJdJdJdJ\Jd
+E*)\';
+;'CGCc
+SJdJdJdJdjdJdJdJdJdjdjdJdJdjdjdjdJdjdjdjd
+lJdjd)\
+2'CGCC
+;GCD*
+;'C'C
+KjdjdJdjdJdJdJd
+ljdjdjdjdJ\jdJdJdJdJdjdJdjdJdJdJdjdJdjd
+K)\jdjdJdjdJdJdJdJdjdJdJdjdJdJdJdJdJdJdjd
+\jdJdjdJ\$*
+KJdjdJdJdjdJdJ\
+lJdJdJdJdJdjdjdjdjdJdJdjdJdJdjdJdjdjdjdJdc
+;'CGC"
+SjdjdjdjdJdjdjdJdjdJdJdJdJdJdJdJdjdJdJdjd
+jdjdJdjd)\
+;GCE2
+:hKJdjdJdJdJdjdJd
+lJdJdJdJdJdJdJdJdJdJdJdjdJdJdJdJdJdjdjdjd
+KJdjdjdJdJdJdJdjdJdJdjdJdJdJdJdJdJdJdjdjdjd
+jdjdJdjd
+:GCE* 
+;GCe2 
+:gCJ\jdJdJdJdjdjd
+lJdJdjdjdJdjdJdjdJdJdjdjdJdjdJdJdJdJdjd
+\JdjdJdjdJdjdJdjdJdJdjdJdJdJdJdJdjdJdjd
+lJdjdjd
+S';GCGC';GC
+!';';
+;';'C
+;'C'C
+:gCJ\jdJdJdjdJdJ\
+lJdJdJdJdJdjdJdjdjdjdjdJdJdJdjdjdJdJdjd
+SJ\jdJdJdJdJdJdJdjdJdjdjdJdJdJdJdJdJdjd
+lJdjdjd
+;'CGCc
+;GCe2 
+;'C'C
+:GCJ\jdJdJdJdJdJd
+lJdjdJdJdJdjdjdJdJdJdjdjdJdjdJdjdjdJdjdjdJ\
+\jdJdjdjdjdjdJ\jdjdJdJdJdJdJdjdjdJdJd
+lJdjdJd
+;';GC
+;';GCB
+!GC';
+:GC*\jdJdJdJdJdJ\
+lJdjdJdJdJdJdJdjdJdJdJdJdJdJdjdjdJdJdJdjd
+!GC';
+SJdJdjdJdjdjdjdJdjdJdJdJdjdJdJdJdJdJdjd
+lJdjdJd
+;';GC
+!'C'C
+;'C)\jdJdJdjdJdJd
+lJdJdJdjdJdjdJdJdJdJdjdJdjdjdjdJdJdJdJdJd
+:gC)\JdjdJdJdJdJdjdJdjdjdJdJdjdjdjdjdJdJd
+lJdjdJd
+;GCE*
+;'CGCGC
+*GC'C
+:';)\jdjdjdJdJdJd
+lJdJdJdjdJdJdJdjdJdJdJdJdJdJdjdJdjdJdJdJd
+SJdjdJdJdjdjdjdJdjdJdjdJdjdjdjdJdjdJd
+SjdJdjdJd
+;GC$* 
+;GCe2@
+;'CGCGC'C
+$*GC'C
+\jdjdjdjdjdJd
+lJ\jdJdJdJdJdJdjdjdJdJdjdJdJdJdjdjdjdjdjdjd
+;hKJdjdJdJdJdJdJdJdJdJdJ\JdJdJdJdjdJdJd
+SjdjdjdJd
+:GCgCGCGCGCGCGCgC';
+e2GC';
+\jdJdJdjdjdJd
+lJ\JdjdJdjdJdJdjdjdJdjdJdJdJdJdJdJdJdjdjdjd
+;';'C
+SjdjdJdJdJdJdJdJ\jd
+ljdJdJdJdJdjd
+)\jdJdJdJ\
+;';GC"
+;';)\jdJdJdJ\JdJd
+lJdJdJdJ\JdJdJdjdJdJdjdJdJdJdjdJdJdJdjdJdJd
+;gC)\jdjdJdJdJdjd
+lJdJdJdJd
+JdjdjdJdJ\
+;';'C
+!';';
+;';'C
+;GC';
+:'C)\jdjdJdJdjdJd
+lJdJdJ\JdJdJdjdJdJdJdJdjdJdjdJdJdjdJdJdjdJd
+KjdJdjdJdjd
+ljdJdJd
+jdjdJdJdJ\
+;';';C
+;';'C
+;';'C';
+:'C)\jdJdJdjdjdJd
+lJdjdJdJdJdjdJdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJd
+;'C)\jdJdjdjde2@
+djdJ\
+!jdjdJdjdJ\
+;';GC
+;&;'C';gCE*
+:';GC';';
+:';)\jdjdjdjdJdJd
+lJ\jdjdJdJdjdJ\JdjdJdJdjdjdJdJdJdJdJdJdJdjdJd
+Kjdjd
+djdjd
+djdjdjdJd
+;GC$*
+:'C)\jdJdJdjdJdJd
+lJdJdJdJdjdJdjdJdJdJdJdjdJdJdJdJdjdJdJdjdJdjd
+lJdjdjdJd
+:'C)\jdJdJdJdJdJd
+lJdJdjdJdJdJdJdJdjdJdJdJdjdJdjdjdjdJdJdJdJdjd
+;GCjdJdB
+lJdJdjdjd
+;GC$*
+:'C)\jdJdjdJ\JdJd
+lJdJdJdJdJdJdJ\jdjdJdjdJdJdJdJdJdJdJdjdjdJdJd
+;';'CGC
+ljdjdjdJd
+;'C)\jdJdJdJdJdJd
+lJdjdJdJdjdjdjdJdJdJdJdjdJdjdJdjdJdJdJdJdJdjd
+djdJdjdJd
+;';'CgCGC
+;GCE* 
+:'C)\jdJdJdJdJdJd
+lJdJdJdJdjdJdJdJdjdJdJdjdJdJdJdJdjdjdjdJdJdjd
+;';';B
+;';';
+dJdjdjdJ\
+;';GCGC';
+;GCe2 
+;GC*\jdjdJdJdjdjd
+lJdjdJdjdJdjdjdJdJdjdjdJdJdjdJdjdjdjdjdJdjdjd
+;'Ce2
+djdJdjdJ\gC
+;';GCgC';
+;GCe2 
+;';';
+:GC*\jdjdjdjdjdJd
+lJ\jdJ\jdjdJdJdJdJdJdJdJdJdJdJdJdJdJdjdjdjdjd
+;GCe2 
+!gC%* 
+lJdJdjdJd
+;';GC"
+;GCgCGC
+;GCe2 
+;';';
+;';';
+:GCJ\jdJdJdJdJdJd
+lJ\JdJ\JdjdJdjdJdJdJdJdJdJdjdJdJdjdJdjdJdJdjd
+gCe2@
+lJdJdjdJd
+;';GCGC
+;GCE* 
+;';';';';
+:GCJ\jdjdJdJdJdJd
+lJdJdjdJdJdJdJdJdJdjdJdjdJdJdJdjdJ\JdjdJdjdjd
+gCe2@
+lJdJdjdjd
+:'C'C
+;'CGC'C
+:'C'C'C
+;GCE* 
+;';&;
+;GC*\jdJdjdJdJdjd
+lJdJdJdJdJdjdJdJdJdJdJdjdjdJdJdjdJdjdjdjdJdjd
+;';';c
+gC$* 
+dJdjdjdjd
+;';GC
+;';'C';
+;GCE* 
+;';';
+:GCJ\jdjdJdJdJdjd
+lJdjdJdjdJdJdJdJdJdJdJdJdjdJdJdJdjdJdJdjdJdjd
+;'C';c
+!GC';
+;GCE* 
+ljdjdc
+djdjdjdjd
+:';GC
+:'C'C';
+;GCE* 
+;';'C'C'C';';
+;';'C'C'C';
+:GCJ\jdJdJdjdJdjd
+lJdJdJdJdJdJdJdJdjdJdjdjdJdJdJdJdjdJdJdJdJ\jd
+;GCE*
+ljdjd
+dJdjdjdJd
+;';E*
+2';'C';
+;GCE* 
+;';'C
+;';'C';
+:hKJdjdJdJdJdjdjd
+lJdJdJdjdJdJdjdJdJdJdJdJdJdJdJ\jdjdJdJ\JdJdjd
+;GC$*
+:gCE* 
+ljdjdc
+djdjdjdJ\
+;GC'C
+;';';
+;';';'C';
+:'C'C'C
+KJdjdjdJdJdjdJd
+lJdjdjdJdjdjdJdjdJdJdjdjdJ\JdJdJdJdJdjdJdJdjd
+;GCe*
+lJdJdjdJd
+S';';';
+2GC';
+;';'C'C
+;'C'C'C
+:'C'C
+KJdjdJdJdJdJdjd
+lJ\jdJdJdJdJdJdjdJdjdJdJdjdJdJdJdjdJdjdJdJdjd
+djdJd
+djdjdJdJd
+SgCGCE*`
+"'CGC
+;';';';';'CGC'C
+;'CGCGCGCGCGCGCGCGCGCGCGC'C
+:GC'C
+KjdjdJdJdJdjdJd
+lJdJdJdJdJdJdjdJdJdJdJdjdJdJdJdJdJdJdJ\jdJdjd
+dJdJd
+jdjdjdJdjd
+2gC';
+;&;';GCGC
+:';GCgCGCGC'C';
+;';';';'CGCGCgC
+:GC';
+SjdjdJdJdJ\jdjd
+lJdjdJdJdjdJdJdjdjdJdjdJdjdJdJdjdJdjdJdJdJdjd
+;GC$* 
+;'CGC
+2e2%*
+ljdJ\jdJd
+)\jdJdjd
+e2GCGC
+;GCe*@
+;';';
+;'CgC
+:'CGCgCGC';
+;'CGCGC
+e2GC';
+\jdJdJdJdjdJdjd
+lJdJdJdJdJdJdJdJdjdjdJdJdJdjdJdJdjdJdjdjdjdjd
+;';GCc
+;GCJ\
+ljdJdJdJdjd
+Sjdjd
+:GC';
+;GC'CE*
+;GCGCGC'C';
+;GCgCGC
+!';GC
+:gCJ\jdjdJdJdJdjdJd
+lJdjdJdjdJdjdJdJdJdJdJdjdjdJdJdJdjdjdjdJdjdjd
+KjdJdJdJdJdJdJd
+*GCGC
+;'CgC
+;GCGCGC
+;'CGCGC
+KjdjdjdJdJdjdJdJd
+lJdjdJdJdjdJdJdJdjdjdJdjdJdJdJdjdjdjdJdJdjdjd
+;gCE*
+:gCjdJdJdjdjdJ\
+2gC'C
+;GCGC$*
+e2';GC'C';
+;';GC';
+SjdJdJdJdJdJdjdjd
+lJ\JdJdjdJdJdJdJdJdJdJdJdJdjdJdJdJdJdJdJdJdjd
+E*GC';
+;';GC"
+;GCJdjdJdJdJd
+;'CGC"
+;'CgC
+;GC'C
+;'CGCe2
+!J\'C
+:'C)\jdJdJdJdjdJdJdJd
+lJdjdJdJdJdJdJdJdJdjdJdJdjdjdJdJdJdJdjdjdJdjd
+;)\jdJdJd
+!gC';
+;';GCB
+;'C$* 
+;'CGCE*
+2GC';
+KJdjdjdjdJdJdjdJdJd
+lJ\JdJdJdJdJdjdJdJdJdJdJdjdJdJdJdJdJdJdjdJdjd
+;GC$*
+*GC';
+;'Ce2 
+$*'C';
+;GC%* 
+e2jdjdjdJdjdjdjdjdJdJdJd
+lJdJdJdJdJdJdjdjdJdJdjdJdjdJdjdJdJdJdjdjdjdjd
+!'C';
+!'CGC';
+;';';
+:gC'C';
+lJdJdJdjdJdJdJdJdJd
+lJdJdJdJdJdJdjdJdjdJdJdJ\JdJdjdJdJdJdJdjdJdjd
+;&;';
+;GCE2@
+2e2e2
+;'C'C'C'C'C
+lJdJdJdJdjdJdJdJd
+lJ\JdJdJdJdJdJdJdJdJdjdjdJdJdJdjdJdJdjdJdjdjd
+!jdjdGC
+;';'C
+:'C'C'C
+;'C';
+djdJdJdJdJdjdjdJd
+ljdjdJdJdJdJdJdjdJdJdjdjdJdJdjdJdJdjdJdjdjdjd
+)GCjd
+ljdJdJd
+;';';
+;'CGCe2
+!e2e2e*e2$*
+2';GC';
+lJdJdjdJdjdJdJd
+ljdjdJdJdJdJdJdJdjdJdjdjdJdJdjdJdJdJdJdJdJdjd
+;';gC';
+2E*$*%*E*
+ljdJdJdjdJd
+lJdgC
+;';'C
+;GCGCGCGCGCGCGCGCgCGCGC
+2';'C
+dJdJdJdJdjdJd
+ljdJdJdJdJdJdJdJdJdJdJdjdjdJdjdjdJdJdJdjdJdjd
+;';GCGCGCGCGC'C
+CJdJdjdJdJ\JdJd
+ljd)\
+2gC';
+;';'CGCGCgC
+:GC';
+dJdJdJdJdjdjd
+ljdJdjdJdjdjdjdJdJdJdJdJdJdJdJdJdJdJdjdJdJdjd
+;GCJ\jdjdJdJdJdJ\
+ljdjd
+;';gC
+;GCgC
+E*GC'C
+;'CGC
+djdJdJdjdJdJd
+ljdjdJdjdJdjdJdjdjdJdjdjdjdJdjdJ\jdJdjdjdJdjd
+;GC*\jdJdjdJdJdJd
+lJdjdgC
+;GC$* 
+*GCGC
+;GCgC
+!GCGC
+dJdjdJdjdJd
+ljdJdJdjdJdJdJdJdjdJdJdJdjdJdJdJ\JdjdjdJ\Jdjdjd
+;GC*\jdjdjdJdJdjd
+djdjd)\';
+;'CE*
+*GC';
+;'CGC
+;gC';
+djdJdJdJdJd
+ljdJdJdJdJdJdjdjdJdjdJdJdJdJdJdjdJdJdJdJdJd
+;GC*\jdjdJdJdJd
+lJdjd
+e2GC';
+;'C'C
+E*gC'C
+djdJdJdJdjd
+ljdJdJdJdjdJdjdJdJ\JdJdJdJdJdJdjdJdjdjdJdJd
+2gC';
+;GC)\jdJdJdjdjd
+dJdjd
+;';';
+E*GC'C
+;'C'Ce2
+;GCe*@
+!jdjdJdjdjdJd
+ljdJdJdJdJdJdjdJdJdJdjdJdjdJdJdJdJdJdjdJdJd
+E*GC'C
+;gC)\jdJdJdJd
+lJdjdJ\GC
+$*GC';
+djdJdJdJd
+ljdjdjdJdJdjdJdJdJdJdJdJdJdjdjdJdjdJdjdJdJd
+!GC'C
+C*\jdjdjd
+lJdjdJdGC
+;';'C%*@
+*\jdJdjdjdjd
+ljdJdjdJdjdJdjdJdJdJdjdJdJdjdJdJdjdJdJdjdJd
+CJ\jdJd
+lJdJdjdJ\'C
+;';GCe*`
+;'C';
+dJdJdJdJd
+ljdJdJdJdjdJdJdjdJdjdJdjdJdJdJdJdJdjdJdJdJd
+2';';
+KJ\jd
+lJdJdjd*\'C
+;';';B
+;';'CC
+dJdjdJdJd
+ljdjdJdJdJ\JdjdJdJdJdJdjdJdJdJdJdJdJdJdJdJd
+dJdJdjdJ\'C
+;';e2
+!jd';
+;GCE*@
+;';GCc
+dJdJdJdJd
+ljdJdJdjdJdJdJdJdJdJdjdjdJdJdJdJ\jdJdJdJdjd
+:';GC'C';
+KJ\JdGCB
+ljdJdjdjdJdGC
+;&;gC
+djdjdJdJd
+ljdJdJdjdjdJdJdjdJdJdJdJdJdjdjdJdJdJdjdjdjd
+:';GC'CGC'C';';';'C'C'C'C'C
+lJdjdJdjdjdgC
+;GC$*
+djdJdJdJd
+ljdjdJdjdJdJdJdjdJdJdJdjdJdJdJdJdJdJdJdJd
+2e2$*
+lJdjdJdjdjd
+;gC$*
+JdjdJdJdjdJd
+dJdJdJdJdJdJdJdjdjdJdjdJdJdjdJdjdJdJdJd
+dJdJdjdJdjd
+;';GCC
+;';GC'C';GC"
+djdJdJdJdJdjdjd
+dJdjdJdjdJdJdjdJdjdJdJdJdjdjdJdJdjdjdJd
+jdjdJdJdjdJdjd
+;'C%*
+)jdGC
+;';';
+:';GC
+djdJdJdJdjd
+djdJdjdjdJdJdjdjdJdJdJdJdjdJdjdJdjdJdjd
+djdJdjdJdJdjd
+;';';
+2';GC
+ljdJdjdJdJdJd
+djdJdjdJdJ\JdJdJdJdJdJdJdJdJdjdJdJdJd
+ljdjdJdjdJdjdJd'C
+;';'C
+;'CGCc
+lJdJdJdJdJdjd
+dJdJdJdJdJdjdJdJdjdjdJdJdjdJdJdjdJdjd
+lJdJdJdJdjdJdjdhC
+$*GCGC
+;';';"
+;GCE* 
+;';';
+K';gC
+ljdJdjdjdJdJdJd
+dJdJdJdjdJdJ\JdJdjdJdJdjdJdjdjdJd
+lJdJdJdjdjdJdjd
+2'C';
+E2jd'C
+KGCGC
+lJdJdJdJ\JdjdJdjdjd
+dJdJdJdJdJdjdJdJdjdJdJ\J\JdJdjd
+l*\e2`
+lJdjdJdJdJdjdjd
+E*GC';
+;'Ce2
+\jd'C
+Kjdjd
+ljdJdJdJdJdJdJdJdjdjd
+dJdjdJdjdJdjdJdJdJdJdjdJdjd
+lJdJdJdJdjdjdjdJdGC
+;';'CE*
+*';'C
+Kjdjd
+ljdJdJdJdjdjdjdJdjd
+djdJdJdJdJdJdJdjdjdjdjd
+lJdJdJdJdJdjdJdjd
+:'C';
+;'Ce2
+;'C'C
+KJdjd
+dJdjdjdJdJdjdJdJdJd
+djdJdJdjdjdJdjdjd
+lJdjdJdJdJdJdjdjdJ\GC
+;GC';';
+;';'C
+:jd'C
+;';';
+;'CE*
+lJdJdJdJdJdJdJdjdjdJd
+ljdJdJdjd
+lJdjdJdJdJdjdJdJdjd
+;GC';
+e2';GC'C';
+*jdgK
+lJ\JdjdJdJdjdJdJdJdJdJd
+lJdjdJdJdJdJdJdJdjdjd
+;'CGC$*
+:'CGCGC';
+;GCe2
+;GC$*
+;'C$*
+:hK*\
+lJ\JdjdJdJdJdJdJdJdJdJdjd
+d)\hK
+lJdJdjdJdjdjdJdJdJdjdJ\GC
+;'CGC
+:GCGC'C
+:gCJ\
+lJ\JdJdJdJdJdJdjdjd
+lJdjdJdJdJdJdJdJdjdJdjd
+!e2';GCGC';
+;'C$*
+:GCJ\
+ljdJ\jdjdjd
+lJdJdJdjdjdJdJ\JdJdJdjdjd
+2';gCGC'C
+;';';
+l*\';
+:GCjd
+djdJ\
+lJdJdJdjdJdjdJdJdjdJdJdjdjd
+SJ\jd
+lJde2
+2&;gCGC';
+;GC$*
+;';';
+;GCe*
+;GCjd
+djdJdJdjdJdJdjdjdJdJdJdJdjdjd
+SJdjd
+;GCGCGC';';
+[jd'C
+;GCjdJd
+lJdJdJdJdjdjdJdJdjdJdJdjdjdjd
+:gC)\jdjd
+;GCGCGCGC&;
+ljdhK
+;)\J\
+lJ\JdJ\JdjdJdJdJdjdJdJdJdjdjdjd
+SJdjdjd
+:gC$*
+dGC';';';';
+lJ\GC
+ljdJdJdjdJdjdJdJdJdjdjdJdjdJdjdjd
+K)\jdjd
+;';'C'C'C';&;&;&;';
+;GC$*
+djdJdJdjdJdJdJdJdjdJdJdJdjdJdjdjd
+SjdjdJd
+ljd$* 
+;';';';';'C'C';'C'C'C'CGC'C
+;'C';
+;'C&;
+lJdjdJdjdJdJdjdjdJdjdjdjdJdJdJdjdjd
+Sjdjdjd
+!$*$*$*$*$*$*$*
+lJdJdJdJdJdJdjdJdJdJdjdJdJdJdJdjdjdjd
+SgC';
+;'CgC
+KJdjd
+jdjdJd
+;GCe2 
+ljdJdJdJdJdJ\JdJdjdJdjdjdJdJdJdJdJdjd
+;'CgC
+S)\J\
+ljdJd
+;'C';
+;';'CB
+lJdJdJdjdjdJdJdJdJdJdJdjdjdJdJdJdjdJdjdjdjd
+KgCGC'C';';';';';
+;';';';'CGCgC
+S*\jdjd
+ljdJd
+;';GC
+dJdJdJdjdJdJdjdJdjdJdJdJdJdjdJdJdjdjdjdjdjdJ\)\
+KgCgCgC
+\*\Jdjdjd
+ljd%*
+lJdJd
+;';GC
+ljdJdjdJdJdJdjdJdJdJdjdJdJdJdJdJ\JdJdjdJdjdjdjdjdJdJ\
+\)\J\jdjdjdjd
+ljdJ\
+ljdJdJdJdJdJdJdjdJdJdJdJdJdJdJdJdjdjdJdjdjdJdjdjdjdjdjdjdjdjdjdJdjdjdjdjdJdjd
+lJdJ\
+;GC';"
+dJdJdJdJdJ\JdJdJdjdjdJdJdjdjdJdJdJdJdjdjdJdjdJdjdjdjdJdJdJdJdjdjdJdJ\
+ljd)\
+lJdjdJdjdJdJdJdJdJdJdjdJdJdJdjdjdJdjdJdjdJdJdJdJdJdjdJdJdJdjdjdJ\
+lJd*\
+ljdJdjdJdJdjdJdjdJdjdJdJdJdJdJdJdJdjdJdJdJdJdJdjdjdjdjdjdJdjd
+lJdJ\
+;&;GC
+ljdJdjdJdJdjdJdjdJdJdjdJdJdjdjdjdJdJdJdjdJdJdjdjdJdJd
+lJdJd
+dJdJdjdJdJdJdJdJdJdJdjdjdJdJdJdJdJdJdjdjdjd
+lJdJd
+djdjdjdJdJdJdJdJ\jdJdjdJdJdJdjdjdjd
+lJdJd
+;';';
+!gKJd
+djdjdjdjdjdjdJdjdjdjd
+ljdJd)\
+;'CGC
+dJdhK$*
+ljdJdJd
+;'CGC
+CGKgKGKgKGK
+dJdJd*\
+;'CGC
+lJ\jdJd
+;';GC
+lJdjdJd)\
+;';gC%* 
+dJdJdJd
+;&;';';
+;';';
+;';gC
+tJdJdjd
+;';';';';
+;';';';';
+;';GC
+lJdjdJ\
+;';';
+;';GC
+lJdjdjd*\
+;';';
+;';gC"
+lJdjdJ\
+;';';
+;';';
+lJdjd*\
+;'CgCE* 
+TGC';
+djdjd)\GC
+;';';
+;';';
+;'CGC
+;'CGCc
+ljdjd
+;';';GC
+;';';
+;GCgC
+;'CGC
+;gChC
+l)\GC
+;';';G;';
+SJdJ\
+KgCGCGCGCGCGCGCGCGC';
+2e*E*E*
+;';GCGChC
+K';GCGC';GC
+KgC'C
+ljdjd
+lJ\hC
+!E)E)$!
+E)E)$!
+!E)E)$!
+(BE)Mk0
+ZIJ(B
+(BE)Mk
+e)mk0
+E)mkq
+E)mkq
+$!MkQ
+$!mk0
+$!mkq
+$!MkQ
+9e)e)
+1mkmk
+{mkIJ
+9(B(B

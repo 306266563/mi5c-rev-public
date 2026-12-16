@@ -1,0 +1,87 @@
+# 许可说明（双许可）
+
+本仓库**按内容性质**分成两类，分别适用不同许可证。动手复制、转载、二次开发前，请先确认你要用的是哪一类。
+
+---
+
+## 一、文字与文档部分 —— CC BY-SA 4.0
+
+**适用范围（下称"文档部分"）**
+
+- `README.md`
+- `LICENSE`（本文件）
+- `NOTICE`
+- `CONTRIBUTING.md`
+- `docs/` 目录下的全部 `.md`
+- `evidence/` 目录下的全部 `.md`（含取证记录文字、命令、输出片段、解释）
+
+**许可**：Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）
+许可证全文：<https://creativecommons.org/licenses/by-sa/4.0/legalcode>
+
+**你可以做的事**
+
+- 复制、分发、公开传播文档部分的任意片段。
+- 改编、翻译、重新组织、合并到你的项目。
+- 用于商业用途（包括写书、做视频、做付费文档）。
+
+**你必须遵守的条件**
+
+- **署名（BY）**：注明来源为本仓库、给出仓库链接、标明是否做过修改。建议格式见 `README.md` 的「如何引用」。
+- **相同方式共享（SA）**：若你改编了文档部分，你的改编成果必须以**同一许可证（CC BY-SA 4.0 或与之兼容的许可证）**发布。把它塞进一个专有仓库里闭源分发，是不允许的。
+- 不得施加额外的法律限制或技术措施（DRM、额外的 EULA）来限制他人行使本许可证授予的权利。
+
+**特别说明（关于事实性内容）**
+
+文中出现的地址、文件偏移、字符串、结构表、函数名、寄存器表达式，是**逆向分析所得的事实性记录**，不构成本仓库对任何第三方代码的复制或再许可。见 `NOTICE`。
+
+---
+
+## 二、脚本与派生数据部分 —— MIT
+
+**适用范围（下称"代码部分"）**
+
+- `tools/` 目录下的全部脚本（`.py`、`.sh`、`.ps1` 等）
+- `data/` 目录下的全部派生数据文件（`kernel-config.txt`、`kernel-symbols.txt`、`kernel-full-inventory.txt`、`firstboot.txt`、`secondboot.txt`、`unlock-hits-secondboot.txt`、`dts/` 等）
+- 仓库内任何未被上述"文档部分"列举、且属于作者原创的代码片段
+
+**许可全文**
+
+```
+MIT License
+
+Copyright (c) 2026 mi5c-rev-public contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+**为什么脚本用 MIT**：这些脚本是通用的小工具（切分 boot header、解 sparse、解 IKCONFIG、做字符串交叉引用），拿去分析别的设备也用得上。用 MIT 是为了让别人敢直接拷进自己的项目，不必背 SA 的传染性。
+
+---
+
+## 三、不属于本仓库许可范围的东西
+
+1. **固件本身**。小米 5C 的固件镜像及其任何片段，版权归小米公司与松果电子所有，**不在本仓库中**，也不在本许可证授权范围内。本仓库不授予你任何使用、分发、反编译固件的权利。获取固件请通过合法渠道自行准备。
+2. **第三方库**。`tools/` 里用到的 `pyelftools`、`capstone` 等外部依赖，各自适用其原始许可证，本仓库不改变其许可。
+3. **`data/` 中被引用的字符串原文**。这些是从固件里抽取的、用于支撑结论的最小片段，被视为事实性记录。若权利人认为其中某一条不应公开，请按 `CONTRIBUTING.md` 提出，我们会评估删除。
+
+---
+
+## 四、一句话总结
+
+> **文字随便转，但署名且同许可（CC BY-SA 4.0）；脚本随便用，不要告我（MIT）。固件不在这里，别找我要。**

@@ -1,0 +1,86 @@
+# ─── 固件与二进制：一律不进仓库 ─────────────────────────
+*.img
+*.IMG
+*.bin
+*.BIN
+*.so
+*.so.*
+*.ta
+*.cpio
+*.cpio.gz
+*.ext4
+*.a
+*.o
+*.elf
+*.mbn
+*.mdt
+*.mdb
+*.hex
+*.simg
+*.sparse
+*.gz
+*.tar
+*.tgz
+*.xz
+*.lz4
+
+# ─── 备用文件与编辑器产物 ──────────────────────────────
+*.bak
+*.bak2
+*.bak-before-*
+*.bak_*
+*.orig
+*.rej
+*.save
+*.old
+*.tmp
+*~
+*.swp
+*.swo
+.swp
+
+# ─── Python ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyd
+.venv/
+venv/
+env/
+.python-version
+
+# ─── 分析中间产物（体积大、可重建） ──────────────────────
+scratch/
+out/
+*.log
+kernel-alldis*.txt
+*-full-disasm.txt
+*-disasm.txt
+*.jsonl
+*.sqlite
+*.db
+
+# ─── 设备标识相关的临时输出 ─────────────────────────────
+*-raw.img
+*userdata*
+*cust-raw*
+imei*.txt
+sn*.txt
+*mac*.txt
+
+# ─── 操作系统与 IDE ────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.code-workspace
+
+# ─── 本地配置 ─────────────────────────────────────────
+.env
+.env.*
+*.local
+
+# 例外：data/ 下允许的纯文本派生数据保持可追踪
+!data/*.txt
+!data/dts/*.dts

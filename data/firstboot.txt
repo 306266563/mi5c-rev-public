@@ -1,0 +1,1238 @@
+@k`8`
+ h`8`
+ h"8{
+SBhux
+4`B@9`
+*dJ@9
+*dJ@9
+5`B@9`
+*dJ@9
+*dJ@9
+9C$@9
+*@$@9
+vC9`vC9?
+5`BC9
+SB@@*
+SBx@*
+!H`8b
+ H`8a
+Sb`B*
+Sb@B*
+H6`"@
+cNA9d
+RcBA9
+TsJBQ
+@yc*@9
+*B$@y
+B(@yo
+Rc(@y%
+RB$@y
+B$@yy
+Rc$@y
+B,@yY
+Rc,@y
+B0@yI
+Rc0@y
+RB$@y
+@yz*@9|
+@yw:@9d>@9
+Rch{x
+B @y7
+Rc @y
+@9!@.
+RsB7Q
+T h`8
+T"h 8
+S"h x
+Bh`8`
+T! @9
+# @9#
+  E9 
+  E9 
+9  @9
+9  @9
+T ,@9
+  @9`2
+9 $@9`6
+9 (@9`:
+9 ,@9`N
+9  @9
+T $@9
+@9c<P
+b^8"Z
+7a:@9
+7a>@9
+7aB@9
+!Xbxc
+ 7`2@
+SFif8
+*#h"8
++@9cd
+c^@yd
+vZ@yv
+4y^@y
+*c`B*
+*c`A*!\P
+!Hc8c
+ h:8Z
+*BP@9
+ah`8a
+T#$@xB
+T#$@x
+*!`@*
+*!`@*
+*!`@*
+*!`@*
+*!`@*
+*!`@*
+q@ Cz
+`(Az` Dz`
+(6($A
+_8(hi8
+h"8?$
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4aj"8B
+4aj"8B
+5kj"8B
+he8ej 8
+*cj"8`
+dhd8D
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+4bj!8!
+Raj 8`
+T#hs8
+T$hc8
+L:y@L5 
+usbc_abies
+tzc1_abies
+tzc0_abies
+vdd_display
+led_blue
+led_green
+led_red
+vdd_ddr
+vdd_cluster0
+spmu_pon
+abies-evb
+altun
+tanggula
+vdd_usbphy
+vdd_usbotg
+vdd_main
+mmc1_abies
+memctl_abies
+intr_abies
+charger0
+charger1
+battery
+usbc_banks
+tzc3_banks
+tzc2_banks
+tzc1_banks
+tzc0_banks
+vdd_cluster2
+vdd_cluster1
+vdd_ddr_pll
+banks-evb
+godwin
+jetfire
+mmc1_banks
+memctl_banks
+intr_banks_m
+intr_banks
+uart3
+trickle_charging
+timer
+reset_mmc1_ds
+reset_mmc1
+power
+memblk
+efuse
+%s:%d: Unsupport format!
+%s:%d: interface backlight on failed!
+%s:%d: Can't allocate mem for display!
+%s:%d: disp: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: device = %s lcdid = 0x%x, lcd at %d!
+%s:%d: interface init failed!
+%s:%d: interface screen on failed!
+%s:%d: dsc fini !
+%s:%d: Error: picture = %dx%d has to be multiple of slice = %dx%d
+%s:%d: Invalid dsc parameters!
+vdd_dsiphy
+%s:%d: Failed to get vdd_dsiphy!
+%s:%d: Failed to enable vdd_dsiphy!
+%s:%d: dsc: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: Failed to disable vdd_dsiphy!
+%s:%d: dsc0 init !
+%s:%d: dsc reg [0x%x] = 0x%x
+%s:%d: dsc1 init !
+%s:%d: dsi isp ctl fini !
+%s:%d: Failed to get %s!
+%s:%d: Failed to enable %s!
+%s:%d: Failed to disable %s!
+%s:%d: dsictl: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: Failed to power on display subsystem!
+%s:%d: dsi-ctl version is: 0x%x
+%s:%d: Failed to alloc interrupt mandatory param!
+%s:%d: dsi isp ctl init !
+%s:%d: reg [0x%x] = 0x%x
+%s:%d: Failed to find hsfreq mapping table!
+dsi_isp_ctl
+cpuid
+token
+orange
+logging
+enforcing
+/chosen/bootargs
+ androidboot.soc-class=%u
+ androidboot.soc-type=%u
+ androidboot.soc-id=%u
+ androidboot.soc-rev=%u
+serialno
+ androidboot.serialno=%s
+ androidboot.cpuid=%s
+secure-boot
+ androidboot.secureboot=%u
+ androidboot.cpub-freq=%u
+corner-info
+ androidboot.corner-info=%u
+ androidboot.gpu-volt=%u
+ androidboot.cpul-volt=%u
+/chosen/efuse-version
+/chosen/soc-class
+/chosen/soc-type
+/chosen/soc-id
+/chosen/soc-rev
+/chosen/speed-level
+/chosen/gpu-volt
+/chosen/gpu-freq
+/chosen/gpu-leak
+/chosen/cpul-volt
+/chosen/cpul-freq
+/chosen/cpul-leak
+/chosen/cpub-volt
+/chosen/cpub-volt-boost
+/chosen/cpub-freq
+/chosen/cpub-leak
+ androidboot.verifiedbootstate=%s
+ERROR: Can't append verifiedbootstate to /chosen/bootargs
+ androidboot.veritymode=%s
+ERROR: Can't append veritymode to /chosen/bootargs
+/soc-classes
+/soc-types
+/soc-ids
+0x%06x%08x
+0x00000012345678
+skip-verify
+0x%08x%06x
+die-y
+die-x
+wafer-id
+lot-id
+pubkey-hash
+oem-keystore
+unlock-keystore
+oem secureboot 
+Invalid pubkey hash
+gpio_key
+%s:%d: change clock: %d %d 0x%08x
+%s:%d: wake up failed
+/memory/reg
+%s:%d: memctl init timeout
+%s:%d: DDR TEST FAIL: addr:0x%llx read value:0x%llx, pattern:0x%llx
+%s:%d: read again:%llx
+%s:%d: test pattern pass:0x%llx, final addr=0x%llx
+%s:%d: clk setting before dvfs = %x
+%s:%d: read mr timeout
+gate result:
+%d %08x 
+gate window:
+rddqs rise result:
+s %d: %d %d %d %d %d %d %d %d
+rddqs fall result:
+rqdqs rise window:
+rqdqs fall window:
+write dqs result:
+%d %x 
+write dqs window:
+write dm result:
+write dm window:
+write dq result:
+write dq window:
+vref value: %x
+memctl
+%s:%d: gpu_volt:%d cpul_volt:%d cpub_volt:%d
+%s:%d: Failed to get vdd_main regulator
+%s:%d: Failed to get vdd_ddr regulator
+%d: pad calibration value:%x
+%s:%d: PVTP_VALUE:%x
+%s:%d: ERROR: No ddr partition found
+training data in storage was damaged!!!
+PVTP: 0x%x
+vddq value:%d
+%s:%d: mr5 read error
+%s:%d: mr6 read error
+%s:%d: mr7 read error
+%s:%d: mr8 read error
+Freq in training result doesn't match %d %d
+%s:%d: freq select %d is not match with training copy %d
+RISE WINDOW TOO SMALL:%d
+FALL WINDOW TOO SMALL:%d
+F %d training failed! %d %d
+Training retries too many times, abort
+F %d c %d training result:
+%s:%d: unsupported density value
+%d: gate result too small! do the training again
+%s:%d: freq %d clk %d div %d
+%s:%d: change clock: %d %d %d
+%s:%d: soc_class invalid:%d
+%s:%d: Failed to get vddq regulator
+%s:%d: soc_class: %d
+%s:%d: soc_type: %d
+%s:%d: soc_rev: %d
+%s:%d: P %8x 0x08
+%s:%d: P %8x 0x1da
+%s:%d: P %8x 0x00000017
+%s:%d: P %8x 0x87070707
+%s:%d: run training at freq: %d
+%s:%d: load firmware imem
+%s:%d: load firmware mb
+%s:%d: firmware mb is not found!!!
+%s:%d: load fw mb failed: %x
+%s:%d: mr mismatch in ctl and phy:%x ctl:%x phy:%x
+%s:%d: run firmware
+%s:%d: *******************CHAN %d******************
+[MAJOR MESSAGE]%08x
+[STREAM MESSAGE]%08x 
+%s:%d: ********************************************
+%s:%d: num of phy common registers:%d
+%s:%d: num of phy freq registers:%d
+%s:%d: load pie image failed: %x
+%s:%d: wait SWSTAT complete
+%s:%d: wait reg 1bc complete
+%s:%d: STAT val: %x
+%s:%d: wait STAT complete
+checksum len:%d
+HWFFCSTAT: 0x%x
+%s:%d: read mr5 error
+%s:%d: mid %x
+%s:%d: read mr6 error
+%s:%d: rev1 %x
+%s:%d: read mr7 error
+%s:%d: rev2 %x
+%s:%d: density %x
+interleaved size %d
+interleaved verify pass
+%s:%d: ddr test start
+%s:%d: ddr test pass
+%s:%d: Ramdump bit set. Ignore ddr test
+%s:%d: load firmware dmem
+%s:%d: send command failed !
+%s:%d: Failed to screen off!
+%s:%d: Failed to screen on!
+%s:%d: Failed to send init command!
+%s:%d: Failed to get %s
+%s:%d: Failed to set %s voltage to %d uv!
+%s:%d: Failed to get %s voltage
+%s:%d: Set %s to %d uv!
+%s:%d: Not equal Set %s to %d uv, but get %d uv!
+%s:%d: Failed to enable %s
+%s:%d: Failed to disable %s
+%s:%d: dsi event %d occurred!
+%s:%d: phy reset !
+%s:%d: Failed in power off!
+%s:%d: Failed in power on!
+%s:%d: can't allocate mem for dsi component!
+%s:%d: can't allocate mem for dsi interface!
+%s:%d: display interface register failed!
+%s:%d: id_gpio0 = %d, id_gpio1 = %d
+%s:%d: Can't find lcd setting!
+%s:%d: error opening DSI0 host instance %d
+%s:%d: error when DSI0 register event %d!
+%s:%d: error opening DSI1 host instance %d
+%s:%d: error when DSI1 register event %d!
+vdd_dsiphy_0p8
+%s:%d: power on vdd_dsiphy_0p8 failed!
+%s:%d: dsi: frequency out of range!
+%s:%d: dsi0: error configurating video err %d!
+%s:%d: dsi1: error configurating video err %d!
+%s:%d: dsi0: error configurating cmd err %d
+%s:%d: dsi1: error configurating cmd err %d
+backlight
+%s:%d: Failed to get led device!
+mipi version is 0x%x
+driver does not support this core version 0x%x
+invalid instance
+DSI 0x%x:0x%x
+invalid buffer
+invalid color coding
+resolution can't be sent to display through current settings!
+sent > input payload. complemented with zeroes
+Overflow - input > sent. payload truncated
+send cmd: Failed to wait for Payload Tx fifo not full!
+send cmd: Failed to wait for pad Tx fifo not full!
+send cmd: Failed to wait for fifo not full!
+send cmd: Failed to wait for command fifo empty!
+invalid DCS command
+read back: rx command timed out
+read back: wait fifo not full failed!
+invalid GEN command
+error setting up command video - colour depth
+error setting up command video - set column address
+error setting up command video - set page address
+stat %x, mask %x
+D-PHY: Approximated Frequency: %d KHz
+invalid colour configuration
+undefined DCS Read packet type
+undefined Generic Read packet type
+undefined type
+outvact_lpcmd_time = %d
+invact_lpcmd_time = %d
+%s:%d: Invalid argument: total phases = %d
+/chosen/storage
+/chosen/mmc-400k-rphase
+%s:%d: DMA_RESET reset timeout:0x%x
+%s:%d: Buffer allocate failed for write!
+%s:%d: mmc send command timeout:0x%x
+%s:%d: set mmc clock(%d) fail
+%s:%d: Can't alloc mem for host
+%s:%d: Failed to allocate dma buffer!
+%s:%d: Failed to allocate clock table array!
+%s:%d: CONTROLLER_RESET reset timeout:0x%x
+%s:%d: wait for data over time out status_word = 0x%x!
+%s:%d: error :0x%x, cmdidx = %d
+mmc-400k-sample-delay
+%s:%d: dll %d fail!
+%s:%d: dll %d pass!
+%s:%d: final start = %d, end = %d
+%s:%d: sdb_num = %d
+%s:%d: Wait for data strobe OK encoder = 0x%x!
+%s:%d: write sdn_num << 16 = 0x%x
+%s:%d: Wait for data strobe ready timeout!
+%s:%d: Final select encoder = 0x%x
+%s:%d: Failed to do dll tuning for HS400!
+vdd_vsn
+vdd_vsp
+vdd_ctp
+vdd_ctp_io
+platform_init0
+reset
+%s:%d: dpi init called!
+%s:%d: dpi screen on!
+%s:%d: dpi screen off!
+%s:%d: dpi power up!
+%s:%d: dpi power off!
+%s:%d: can't allocate mem for dpi interface!
+%s:%d: read_dme: wait for DW_UFS_UIC_CMD_READY timeout!
+%s:%d: read_dme: wait for DW_UFS_UCCS timeout!
+%s:%d: read_dme: need check!
+%s:%d: Failed to set 0x4020 to 0
+%s:%d: Failed to set 0x3000
+%s:%d: Failed to set 0x3001
+%s:%d: Failed to set 0x4021
+%s:%d: Failed to set 0x4022
+%s:%d: Failed to set 0x4023
+%s:%d: Failed to set 0x4025
+%s:%d: Failed to set 0x402b
+%s:%d: Failed to set 0x4020 to 1
+%s:%d: Failed to set peer 0x4020 to 0
+%s:%d: Failed to set peer 0x3000
+%s:%d: Failed to set peer 0x3001
+%s:%d: Failed to set peer 0x4021
+%s:%d: Failed to set peer 0x4022
+%s:%d: Failed to set peer 0x4023
+%s:%d: Failed to set peer 0x4025
+%s:%d: Failed to set peer 0x402b
+%s:%d: Failed to set peer 0x4020 to 1
+%s:%d: UFS PMC txG %d rxG %d txL %d rxL %d mode %x rate %d
+%s:%d: reset usb controller timeout!
+%s:%d: DCD timeout
+%s:%d: port type = %d
+w1BU&
+California1
+San Narciso1
+Yoyodyne, Inc.1
+Yoyodyne Mobility1
+Yoyodyne1#0!
+yoyodyne@example.com0
+150922092921Z
+430207092921Z0
+California1
+San Narciso1
+Yoyodyne, Inc.1
+Yoyodyne Mobility1
+Yoyodyne1#0!
+yoyodyne@example.com0
+w1BU&
+Y.<K<
+keystore
+Kl&?}
+$[P>bZ
+oJ[!qr9
+California1
+Mountain View1
+Android1
+Android1
+Android1"0 
+android@android.com0
+151013033156Z
+430228033156Z0
+California1
+Mountain View1
+Android1
+Android1
+Android1"0 
+android@android.com0
+om&Kcse
+p;L+C
+keystore
+u]\kAY
+memctl_init_chan_start
+memory_test2
+memctl_change_freq_by_copy
+memctl_init
+memctl_read_mr
+memctl_write_training_result
+memctl_training
+memctl_init_chan_prepare
+memctl_change_clock
+memory_test2
+memctl_fill_parameter_reg_layout
+memctl_get_clk_setting
+memctl_init
+memctl_change_clock
+dsi_interface_power_ctrl
+memctl_load_fw_mb
+bcw_init_chan
+mmc_reset_fifo
+mmc_set_ios
+mmc_send_cmd
+mmc_init
+mmc_reset_controller
+mmc_wait_ds_ready
+mmc_reset_idmac
+mmc_issue_cmd
+mmc_dll_tuning
+mmc_alloc_align_buffer
+mmc_select_phase
+mmc_set_clock
+ufs_set_power_mode
+ufs_connection_setup
+ufs_send_dme_command
+usbc_reinitialize
+usbc_reinitialize
+usbc_chgdet_transition
+iframe %p:
+x0  0x%16llx x1  0x%16llx x2  0x%16llx x3  0x%16llx
+x4  0x%16llx x5  0x%16llx x6  0x%16llx x7  0x%16llx
+x8  0x%16llx x9  0x%16llx x10 0x%16llx x11 0x%16llx
+x12 0x%16llx x13 0x%16llx x14 0x%16llx x15 0x%16llx
+x16 0x%16llx x17 0x%16llx x18 0x%16llx x19 0x%16llx
+x20 0x%16llx x21 0x%16llx x22 0x%16llx x23 0x%16llx
+x24 0x%16llx x25 0x%16llx x26 0x%16llx x27 0x%16llx
+x28 0x%16llx x29 0x%16llx lr  0x%16llx usp 0x%16llx
+elr 0x%16llx
+spsr 0x%16llx
+unhandled syscall vector
+instruction abort: PC at 0x%llx
+data fault: PC at 0x%llx, FAR 0x%llx, iss 0x%x (DFSC 0x%lx)
+data fault: PC at 0x%llx, FAR 0x%llx, iss 0x%x
+unhandled synchronous exception
+ESR 0x%x: ec 0x%x, il 0x%x, iss 0x%x
+invalid exception, which 0x%x
+bad page table paddr 0x%lx
+%s:%d: not page aligned
+%s unimplemented
+%s:%d: page table entry already in use, index 0x%lx, 0x%llx
+%s:%d: failed to allocate page table
+ASSERT FAILED at (%s:%d): %s
+arch/arm64/mmu.c
+index < MMU_KERNEL_PAGE_TABLE_ENTRIES_TOP
+index < MMU_USER_PAGE_TABLE_ENTRIES_TOP
+%s:%d: vaddr 0x%lx, size 0x%lx out of range vaddr 0x%lx, size 0x%lx
+%s:%d: page table is NULL
+arch_mmu_query
+top/init.c
+start_level > 0
+bootstrap2
+starting app %s
+flash write failure
+failed to erase partition
+trustzone
+ERROR: Fail to load trustzone image
+secondboot
+ERROR: Fail to load secondboot image
+ERROR: Could not allocate the memory.
+ERROR: Could not do normal boot. Reverting to fastboot mode.
+erase:
+flash:
+continue
+stage
+firstboot
+trustzone image verify failure
+secondboot image load failure
+aboot
+unknown reason
+unknown command
+DATA%08x
+data too large
+false
+Device unlocked: %s
+Device already : unlocked!
+Token verification failed
+Device already : locked!
+Device efuse secureboot disabled: always unlocked!
+swordfish
+max-download-size
+getvar:
+download:
+upload:
+reboot
+reboot-bootloader
+oem reboot-romboot
+oem reboot-recovery
+flashing unlock
+flashing lock
+oem unlock
+oem lock
+oem device-info
+product
+kernel
+fastboot
+Google
+Android
+block
+i2c%d
+netif
+redistributor can't be found
+arm_gic_resume_cpu
+arm_gic_suspend_cpu
+arm_gic_init_percpu
+HJJLNNNN
+mmc_set_drv_type
+mmc_do_tuning
+mmc_block_erase
+mmc_write_blocks
+mmc_block_init
+mmc_send_status
+%s:%d: Status Error: 0x%08X
+%s:%d: Timeout waiting card ready
+%s:%d: phase %d fail
+%s:%d: phase %d pass
+%s:%d: Too many phases pass, change to next drive type!
+%s:%d: raw drive strength = 0x%x
+%s:%d: set to drive type %d failed!
+%s:%d: set to drive type %d successfully!
+%s:%d: Failed to choose phase!
+%s:%d: Final select phase = %d
+%s:%d: no mmc device at slot %s
+%s:%d: MMC: block number 0x%llx exceeds max(0x%llx)
+%s:%d: mmc fail to send stop cmd
+%s:%d: mmc write failed
+%s:%d: switch to bus width %d failed
+%s:%d: offset or count not align with erase group size, pad it!
+%s:%d: pad_off_blk = %zd, pad_cnt_blk = %zd!
+%s:%d: No mem allocated for padding!
+%s:%d: pad offset write fail!
+%s:%d: pad size write fail!
+%s:%d: erase offset = %llx, erase_count = %ld
+%s:%d: 
+Caution! Your devices Erase group is 0x%x
+The erase range would be change to 0x%llx~0x%llx
+%s:%d: fail erase start!
+%s:%d: fail erase end!
+%s:%d: fail erase!
+%s:%d: mmc erase failed
+%s:%d: Fail to erase partition!
+%s:%d: No config found!
+%s:%d: Failed to allocate cacheline align buffer for ext_csd!
+%s:%d: MMC: no card present
+%s:%d: Card did not respond to voltage select!
+%s:%d: MMC: SET_DSR failed
+%s:%d: eMMC spec has not defined such sector size!
+%s:%d: card_caps & host_caps = 0x%x
+%s:%d: Failed to set bus width!
+%s:%d: Failed to switch to hs200 timing!
+%s:%d: Failed in tuning!
+%s:%d: switch to high-speed from hs200 failed
+%s:%d: switch to bus width for hs400 failed
+%s:%d: switch to hs400 failed
+%s:%d: Man %06x Snr %04x%04x
+%s:%d: %c%c%c%c%c%c
+%s:%d: %d.%d
+%s:%d: Failed to select hs400!
+mmc_erase_t
+mmc_berase
+mmc_block_read
+mmc_start_init
+mmc_select_hs400
+mmc_block_write
+mmc_startup
+mmc_read_blocks
+mmc_bread
+mmc_select_bus_width
+mmc_block_get_size
+mmc_block_get_count
+mmc_create
+%s:%d: charger device not found
+%s:%d: battery device not found
+%s:%d: led red device not found
+%s:%d: fail to get bat voltage: %d
+%s:%d: vbat is %d mV
+%s:%d: chg isn't present, shutdown
+%s:%d: port type is %d
+%s:%d: for evb board, exit trickle charging
+01234567
+trickle_charging
+trickle_charging_init
+lp8758_get_voltage
+lp8758_regulator_init
+%s:%d: i2c read%x fail%d
+%s:%d: i2c write%x fail%d
+%s:%d: gpio%d config fail%d
+%s:%d: enable regulator %s failed %d
+%s:%d: lp8758 bus=%d addr=%x ver=%x
+%s:%d: uV%d not valid
+lp8758
+%s:%d: invalid device id 0x%x
+%s:%d: set regulator %s failed %d
+%s:%d: write 0x29 failed: %d
+%s:%d: lp8759 bus=%d addr=%x ver=%x
+lp8759
+%s:%d: bus%d addr%x ver%x
+tps62366
+%s:%d: ctrl pin not set
+%s:%d: i2c read 0x0 fail%d
+%s:%d: bus=%d addr=%x
+tps65132
+%s:%d: brightness %d
+%s:%d: pwn enable failed %d
+%s:%d: pwm device not found
+%s:%d: tps61136 initiated
+tps61163
+%s:%d: i2c read version fail%d
+%s:%d: invalid vendor id:0x%x
+%s:%d: i2c read flag fail%d
+%s:%d: i2c write 0x9 fail%d
+%s:%d: i2c write 0x2 fail%d
+%s:%d: lm36274 bus=%d addr=%x
+%s:%d: invalid brightness %d
+%s:%d: i2c write 0x8 fail%d
+%s:%d: i2c write 0x4 fail%d
+%s:%d: i2c write 0x5 fail%d
+lm36274_bl
+lm36274_lcm
+%s:%d: invalid version %d
+%s:%d: i2c write 0x10 fail%d
+%s:%d: i2c write 0x16 fail%d
+%s:%d: i2c write 0x1c fail%d
+%s:%d: i2c write 0x17 fail%d
+%s:%d: i2c write 0x19 fail%d
+%s:%d: i2c write 0x1a fail%d
+%s:%d: i2c write 0xB4 fail%d
+%s:%d: i2c write 0x20 fail%d
+%s:%d: lm3697 bus=%d address=%x
+%s:%d: i2c write 0x24 fail%d
+%s:%d: i2c write 0x21 fail%d
+lm3697
+%s:%d: i2c read reg 0x0 fail %d
+%s:%d: i2c write reg 0x0 fail %d
+%s:%d: i2c read reg 0x8 fail %d
+%s:%d: i2c read reg 0x9 fail %d
+%s:%d: chg status %x last fault %x current fault %x
+%s:%d: en pin not found, exit
+%s:%d: i2c write reg 0x0 fail%d
+%s:%d: i2c write reg 0x5 fail %d
+%s:%d: bq24196/296 bus=%d addr=%x
+bq24296
+%s:%d: bq25601 bus=%d addr=%x
+bq25601
+%s:%d: i2c read reg 0xb fail %d
+%s:%d: i2c read reg 0xc fail %d
+%s:%d: i2c read reg 0x11 fail %d
+%s:%d: chg status 0x%x fault 0x%x vbus 0x%x
+%s:%d: i2c write reg 0x2 fail%d
+%s:%d: bq25890h bus=%d addr=%x
+bq25890h
+%s:%d: i2c write reg 0x1 fail%d
+%s:%d: i2c write reg 0x7 fail %d
+%s:%d: i2c write reg 0x3 fail %d
+%s:%d: bq25892 bus=%d addr=%x
+bq25892
+%s:%d: bq25898c bus=%d addr=%x
+bq25898c
+%s:%d: i2c transmit 0x4 fail %d
+%s:%d: i2c receive 0x4 fail %d
+%s:%d: bq27426 bus=%d addr=%x
+bq27426
+lp8758_regulator_enable
+bq24296_chg_set_ilimit
+bq25601_init
+lp8758_regulator_disable
+bq24296_init
+lp8758_set_voltage
+lp8759_get_voltage
+lp8759_regulator_init
+lp8759_regulator_enable
+lp8759_regulator_disable
+lp8759_set_voltage
+tps62366_regulator_init
+tps62366_set_voltage
+bq25890h_init
+tps62366_get_voltage
+tps65132_regulator_disable
+tps65132_init
+tps65132_regulator_enable
+lm36274_init
+lm36274_regulator_enable
+lm36274_regulator_disable
+bq24296_chg_is_present
+bq25601_chg_is_present
+bq25601_chg_set_ilimit
+bq25890h_chg_is_present
+bq25890h_chg_set_ilimit
+bq25892_init
+bq25898c_init
+bq27426_bat_get_voltage
+bq27426_init
+spmu_set_brightness
+spmu_init
+spmu_regulator_init
+spmu_adc_read
+spmu_set_boot_reason
+spmu_adc_init
+/board-ids
+%s:%d: invalid block: %d
+%s:%d: err: uV is null pointer
+%s:%d: read reg%x fail%d
+%s:%d: update reg%x fail%d
+%s:%d: update %x err %d
+%s:%d: read %x err %d
+%s:%d: adc busy %x, timeout %d
+%s:%d: read reg %x failed %d
+%s:%d: write reg %x failed %d
+%s:%d: spm100: bus=%d, addr=0x%x ver%x
+%s:%d: spm200: bus=%d, addr=0x%x ver%x
+%s:%d: update 0x%x err %d
+%s:%d: update 0x15 err %d
+%s:%d: update 0x4c err %d
+%s:%d: read 0x99 err %d
+%s:%d: update 0x8f err %d
+%s:%d: read 0x95 err %d
+%s:%d: update 0x95 err %d
+%s:%d: update 0x99 err %d
+%s:%d: update reg 0x%x err %d
+%s:%d: update 0xef err %d
+%s:%d: read 0x%x err %d
+boot-reason
+%s:%d: add pmic reason fail %d
+%s:%d: spmu reason %x
+%s:%d: set boot reason error %d
+%s:%d: set voltage %d failed %d
+%s:%d: enable voltage failed %d
+%s:%d: ERROR: fail to read adc:%d
+%s:%d: ERROR: fail to get board id, default val is used
+%s:%d: add board id fail %d
+%s:%d: adc %d %d, id=%d %s
+%s:%d: key not pressed, shutdown the device %x
+ androidboot.board-id=%u
+/chosen/board-id
+ androidboot.mode=charger
+/chosen/device
+ androidproduct.device=%s
+ androidboot.hardware=%s
+ androidproduct.name=%s
+spmu_led
+spmu_adc
+spmu_regulator
+%s:%d: spm201 bus=%d addr=%x ver=%x %x
+spm201
+spmu_pon_init
+spmu_regulator_disable
+spmu_set_voltage
+spmu_read_reg
+spmu_get_voltage
+spmu_write_reg
+spmu_regulator_enable
+spm201_get_voltage
+spm201_regulator_init
+spm201_regulator_enable
+spm201_regulator_disable
+spm201_set_voltage
+%s:%d: FAIL, off by %llu
+dev/timer/arm_generic/arm_generic_timer.c
+arg == NULL
+%s:%d: Failed to initialize timer, frequency is 0
+arm_generic_timer_resume_cpu
+arm_generic_timer_init_secondary_cpu
+arm_generic_timer_init
+test_time_conversion_check_result
+uart%d
+uart_16550
+ufs_get_partition_info
+ufs_block_init
+ufs_handle_scsi_completion
+ufs_block_get_size
+ufs_read_nop_rsp
+ufs_reset_dev
+ufs_block_get_count
+ufs_read_ufs_storage
+ufs_send_nop_out_cmd
+ufs_init_device
+%s:%d: scsi status = 0x%x
+%s:%d: The ocs val returned is %x
+%s:%d: No UFS dev exists!
+%s:%d: doorbell not cleared and time out!
+%s:%d: Failed to send read desc!
+%s:%d: Failed to read device descriptor!
+%s:%d: total num of lun: %d
+%s:%d: unit_offset: 0x%x unit_length: 0x%x
+%s:%d: iserialindex: 0x%x
+%s:%d: Failed to read serial descriptor!
+%s:%d: Failed to read geometry descriptor!
+%s:%d: Capacity: %llx
+%s:%d: Failed to read %d unit descriptor!
+%s:%d: unitIndex: 0x%x bootLunId: 0x%x, writeProtect: 0x%x, memoryType: 0x%x
+%s:%d: dataReliability: 0x%x, blksize: 0x%x, provtype: 0x%x, blkcnt = 0x%llx
+%s:%d: Failed to allocate ufs device!
+%s:%d: Failed to reset ufs host controller!
+%s:%d: UFS version: 0x%x
+%s:%d: time at %d reset hc
+%s:%d: reset ufs device!
+%s:%d: link up result err %d!
+%s:%d: Read from d095 = 0x%x
+%s:%d: UFS link up successfully!
+%s:%d: do dme connection setup failed!
+%s:%d: It is 64 bit addressing
+%s:%d: It is 32 bit addressing
+%s:%d: Failed to allocate ufs related desc buffer!
+%s:%d: ucdba  address: 0x%x
+%s:%d: ucdbau address: 0x%x
+%s:%d: resp_upiu_offset: 0x%x
+%s:%d: prdt_offset: 0x%x
+%s:%d: utrd_desc low: 0x%x
+%s:%d: utrd_desc high: 0x%x
+%s:%d: wait for cmd completion ret = %d
+%s:%d: resp_upiu->response = %d
+%s:%d: resp_upiu->trans_type = %d
+%s:%d: Failed to send nop out!
+%s:%d: Failed to do fdevice init!
+%s:%d: Failed to init ufs device !
+%s:%d: Failed to Power Mode Change to fast mode!
+%s:%d: Failed to get partition info!
+%s:%d: Failed to read configuration desc!
+%s:%d: Failed to send write desc!
+%s:%d: Failed to write configuration desc!
+%s:%d: Failed to edit partition info!
+%s:%d: Failed to get provisioned partition info!
+%s:%d: test for 3 times and link up failed!
+%s:%d: link up failed error = %d
+%s:%d: Failed to init ufs host !
+%s:%d: Not align address !
+%s:%d: send test unit command failed!
+%s:%d: send test uint command resp %d!
+%s:%d: send write 10 command failed!
+%s:%d: Failed in write 10 response ret = 0x%x!
+%s:%d: send SYNC command failed!
+%s:%d: Failed in SYNC response ret = 0x%x!
+%s:%d: Failed to write to ufs !
+%s:%d: send read 10 command failed!
+%s:%d: Failed in read 10 response!
+%s:%d: Failed to read from ufs !
+ufs_read_descriptor
+ufs_start_link_up
+ufs_create_cmd_upiu
+ufs_block_read
+ufs_edit_partition_info
+ufs_write_ufs_storage
+ufs_write_descriptor
+ufs_init_host
+ufs_block_write
+ufs_send_cmd_and_wait
+usb online
+usb offline
+bootstrap
+idle %u
+somehow fell through thread_exit()
+timer %p already in list
+%s:%d: last ref, removing (%s)
+block devices:
+%s, size %lld, bsize %zd, ref %d
+ (no erase geometry)
+erase_region[%zu] : start %lld size %lld erase size %zu
+Failed to open %s!
+Failed to open %s
+bdev_dec_ref
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+ERROR: Invalid image header
+ANDROID!
+ERROR: Invalid image magic
+ERROR: Fail to verify image hash
+ERROR: Fail to read public key hash
+ERROR: Miss public key or signature
+ERROR: Fail to verify public key hash
+ERROR: Fail to verify image signature
+ERROR: Cannot find partition
+ERROR: Cannot read image header
+ERROR: Cannot read image data
+ERROR: Invalid device tree header
+ERROR: Can't find device tree
+ERROR: Can't open device tree
+ERROR: Can't append blank to /chosen/bootargs
+ERROR: Can't append cmdline to /chosen/bootargs
+ERROR: Can't append extra_cmdline to /chosen/bootargs
+/chosen/linux,initrd-start
+ERROR: Can't set /chosen/linux,initrd-start
+/chosen/linux,initrd-end
+ERROR: Can't set /chosen/linux,initrd-end
+ERROR: Can't pack device tree
+ERROR: Cannot erase image
+ERROR: Cannot format storage
+ERROR: Cannot write sparse image
+ERROR: Cannot write image
+ERROR: Can't update device tree by %s
+sparse: bad magic
+sparse: section size %llu limit: exceeded
+sparse: incompatible format
+sparse: bad chunk size for chunk %u, type Raw
+sparse: write addr = 0x%llx, clen = %u
+sparse: Bogus chunk size for chunk type FILL
+sparse: fill addr = 0x%llx, len = %u
+sparse: bogus dont care or crc32 chunk
+sparse: unknown chunk id = %x
+sparse: Failed to allocate fill buf!
+sparse: Failed to do fill buf write
+signature
+YYEFI PART
+gptable
+gptable2
+%d: %16s off 0x%016llx len 0x%016llx flags 0x%08x
+%s:%d: error allocating buffer to stage write
+system parameters:
+________%c%c %-16s : 
+total in-memory usage: %zu bytes
+sysparam_write
+Could not find pa for va 0x%lx
+vm_preheap
+unnamed
+panic (caller %p): 
+0x%08lx: 
+         
+0x%016llx: 
+0x%08llx: 
+%02hhx 
+libdpc
+#address-cells
+#size-cells
+linux,phandle
+/aliases
+compatible
+<valid offset/length>
+<no error>
+<unknown error>
+FDT_ERR_NOTFOUND
+FDT_ERR_EXISTS
+FDT_ERR_NOSPACE
+FDT_ERR_BADOFFSET
+FDT_ERR_BADPATH
+FDT_ERR_BADSTATE
+FDT_ERR_TRUNCATED
+FDT_ERR_BADMAGIC
+FDT_ERR_BADVERSION
+FDT_ERR_BADSTRUCTURE
+FDT_ERR_BADLAYOUT
+0X0P+0
+0x0p+0
+0.000000
+<range>
+<null>
+General Error
+No Error
+0123456789abcdef0123456789ABCDEF
+Yversion:
+arch:     %s
+ARM64
+platform: %s
+target:   %s
+project:  %s
+SONG_FIRSTBOOT
+buildid:  %s
+D7BE77E_201809201405
+%s:%d: failed to grow kernel heap by 0x%zx bytes
+heap_grow
+x,pLplpMpmp
+<3i @
+qU$@8@
+:opLp
+=Ia_!
+z\z\z:b 
+=ia_!
+{|{|{;c 
+V$A>iaD%
+U$@8*`
+y C(C
+LsltA
+LulrC
+|`Z&C
+ @[yD!
+y=y=y=y=y=y_!
+,pLulsC
+,pLuV
+,pLuC
+Lwc@,q@CR
+xlpLp
+=HG8C
+Lp_ @
+Lp_ @
+lpLpS 
+0L`,q
+2awlp
+,pLulvC
+LulvC
+E C @F
+<yOxy 
+,p_ @
+6{[c2#
+y=y=y=y
+,pLpC
+,pLp|
+,pLu@
+LvltC
+Ih0Jpp
+,pLs"
+,pLs"
+,pLs"
+LqltA
+LsltC
+LultC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLp^
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+C(F @,shG
+_#O6Lp_ 
+z]z]z
+|`Z&C
+y=y=y=y
+y=z]zS%
+}{S%~
+#@0H 
+0B#[0
+G@@hEHFn
+Yc/ A
+LultC
+ALrltC
+,pLpltC
+ALrltC
+,pLpltb
+ALrltC
+ALrltC
+ALqltC
+,pLpltC
+ALqltC
+,pLplt
+ALqltC
+ALqltC
+,pLu0
+,pLuC
+,pLulrC
+,pLuC
+,pLulrC
+,pLqC
+,pLuT 
+,pLuP
+,pLs"
+,pLs"
+ALqltC
+LsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+ALqltC
+cALsltC
+,pLu0
+?J8`,q
+op_&A
+  B]}
+0B#[0
+0B'_0
+J'@2,q
+[`Z$B
+_#@6Lp_!
+Lqlq%x
+^`Z%B
+p,p_!
+DtE{ 
+,pLuC
+LulrC
+,pLulsC
+c@,p>
+/x,pz
+qgq/%
+b,s<!A
+LulrC
+,pLp(
+,pLulr
+LvltC
+,pLuA
+LultC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+LplrB
+,pLpC
+,pLpC
+,pLpC
+,pLpC
+,pLplr
+8`Z%A
+8`Z%A
+qdq%~
+0B#[0
+,pLpcC
+{}{}{}{}{
+,pLpcC
+z]z]z]z]|
+{NzxGn{PKT#
+{ey;x
+,pLuC
+,pLuC
+LultB
+LultC
+,pLuC
+LultC
+Lqlp%xv
+01234567

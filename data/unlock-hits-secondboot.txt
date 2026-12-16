@@ -1,0 +1,194 @@
+[sha1] SHA1 block transform for ARMv8, CRYPTOGAMS by <appro@openssl.org>
+[sha256] SHA256 block transform for ARMv8, CRYPTOGAMS by <appro@openssl.org>
+[efuse] efuse
+[token] token
+[orange] orange
+[efuse] /chosen/efuse-version
+[verif] androidboot.verifiedbootstate=%s
+[verif] ERROR: Can't append verifiedbootstate to /chosen/bootargs
+[verity] androidboot.veritymode=%s
+[verity] ERROR: Can't append veritymode to /chosen/bootargs
+[verif] skip-verify
+[unlock] unlock-keystore
+[oem ] oem secureboot
+[verif] interleaved verify pass
+[green] led_green
+[recovery] ERROR: Fail to load recovery image
+[fastboot] ERROR: Could not do normal boot. Reverting to fastboot mode.
+[verif] boot image verify failure
+[fastboot] fastboot: processing commands
+[fastboot] fastboot: %s
+[fastboot] fastboot: oops!
+[fastboot] fastboot: idle for 60 seconds, rebooting now
+[unlock] Device unlocked: %s
+[unlock] Device already : unlocked!
+[verif] Token verification failed
+[unlock] Device efuse secureboot disabled: always unlocked!
+[fastboot] fastboot_flash() out of memory
+[fastboot] fastboot_flash() dpc failed
+[fastboot] fastboot_init()
+[download] max-download-size
+[download] download:
+[bootloader] reboot-bootloader
+[oem ] oem reboot-romboot
+[oem ] oem reboot-recovery
+[unlock] flashing unlock
+[unlock] oem unlock
+[oem ] oem lock
+[oem ] oem device-info
+[fastboot] fastboot
+[verif] boot_verifier: Error while reading signature length.
+[verif] boot_verifier: Signature length exceeds size signature buffer
+[verif] boot_verifier: verification failure due to target name mismatch
+[verif] boot_verifier: image length is different. (%d vs %d)
+[rsa] ERROR: Boot Invalid, RSA_KEY is NULL!
+[rsa] DEBUG openssl: Return of RSA_public_decrypt = %d
+[verif] boot_verifier: Signature decrypt failed! Signature invalid = %d
+[oem ] Verified boot.img with oem keystore success
+[oem ] Verification with oem keystore failed.
+[verif] ERROR: Fail to verify image hash
+[token] Token RSA keystore length invalid
+[verif] ERROR: Token Verification Error, RSA_KEY is NULL!
+[verif] SN Verification Succesfully
+[verif] SN Verification Failed
+[token] Token Decryptiton Failed
+[verif] Token Verification Succesfully
+[verif] Token Verification Failed
+[verif] VERIFIED_BOOT_SIG
+[verif] verify_image_with_sig
+[verif] verifying...
+[rsa] ASN1_UNIVERSALSTRING
+[sha1] SHA1_Final(md, ctx->md_data)
+[sha1] MD5_Final(out, &ctx->md5) && SHA1_Final(out + 16, &ctx->sha1)
+[sha1] SHA1_Update(ctx->md_data, data, count)
+[sha1] MD5_Update(&ctx->md5, data, count) && SHA1_Update(&ctx->sha1, data, count)
+[sha1] SHA1_Init(ctx->md_data)
+[sha1] MD5_Init(&ctx->md5) && SHA1_Init(&ctx->sha1)
+[sha256] SHA256_Final(md, ctx->md_data)
+[sha256] SHA256_Update(ctx->md_data, data, count)
+[sha256] SHA256_Init(ctx->md_data)
+[sha256] sha256
+[sha1] MD5-SHA1
+[sha1] md5-sha1
+[sha1] DSA-SHA1
+[sha1] dsaWithSHA1
+[sha1] ecdsa-with-SHA1
+[rsa] RSA-MD5
+[rsa] md5WithRSAEncryption
+[rsa] RSA-SHA1
+[rsa] sha1WithRSAEncryption
+[rsa] RSA-SHA224
+[rsa] sha224WithRSAEncryption
+[rsa] RSA-SHA256
+[rsa] sha256WithRSAEncryption
+[rsa] RSA-SHA384
+[rsa] sha384WithRSAEncryption
+[rsa] RSA-SHA512
+[rsa] sha512WithRSAEncryption
+[rsa] RSA routines
+[rsa] external/lib/boringssl/src/crypto/evp/p_rsa.c
+[rsa] external/lib/boringssl/src/crypto/evp/p_rsa_asn1.c
+[sha1] mgf1 with sha1 (default)
+[rsa] OpenSSL RSA method
+[rsa] rsadsi
+[rsa] RSA Data Security, Inc.
+[rsa] RSA Data Security, Inc. PKCS
+[rsa] rsaEncryption
+[rsa] RSA-MD2
+[rsa] md2WithRSAEncryption
+[rsa] RSA-SHA
+[rsa] shaWithRSAEncryption
+[signature] countersignature
+[sha1] PBE-SHA1-RC2-64
+[sha1] pbeWithSHA1AndRC2-CBC
+[sha1] DSA-SHA1-old
+[sha1] dsaWithSHA1-old
+[rsa] RSA-MDC2
+[rsa] mdc2WithRSA
+[rsa] RSA-NP-MD5
+[rsa] md5WithRSA
+[rsa] RSA-SHA1-2
+[rsa] sha1WithRSA
+[rsa] RSA-RIPEMD160
+[rsa] ripemd160WithRSA
+[sha1] PBE-SHA1-RC4-128
+[sha1] pbeWithSHA1And128BitRC4
+[sha1] PBE-SHA1-RC4-40
+[sha1] pbeWithSHA1And40BitRC4
+[sha1] PBE-SHA1-3DES
+[sha1] pbeWithSHA1And3-KeyTripleDES-CBC
+[sha1] PBE-SHA1-2DES
+[sha1] pbeWithSHA1And2-KeyTripleDES-CBC
+[sha1] PBE-SHA1-RC2-128
+[sha1] pbeWithSHA1And128BitRC2-CBC
+[sha1] PBE-SHA1-RC2-40
+[sha1] pbeWithSHA1And40BitRC2-CBC
+[sha1] hmacWithSHA1
+[sha1] PBE-SHA1-DES
+[sha1] pbeWithSHA1AndDES-CBC
+[signature] id-smime-mod-ets-eSignature-88
+[signature] id-smime-mod-ets-eSignature-97
+[token] id-smime-aa-timeStampToken
+[signature] id-smime-aa-signatureType
+[token] id-regCtrl-regToken
+[signature] id-alg-noSignature
+[sha1] id-alg-dh-sig-hmac-sha1
+[signature] rsaSignature
+[rsa] RSA-MD4
+[rsa] md4WithRSAEncryption
+[signature] personalSignature
+[token] setct-PANToken
+[token] setct-CapTokenSeq
+[token] setct-AuthTokenTBS
+[token] setct-CapTokenData
+[token] setct-CapTokenTBS
+[token] setct-AuthTokenTBE
+[token] setct-CapTokenTBE
+[token] setct-CapTokenTBEX
+[verif] additional verification
+[token] setCext-TokenIdentifier
+[token] setCext-TokenType
+[token] setAttr-TokenType
+[token] setAttr-Token-EMV
+[token] setAttr-Token-B0Prime
+[token] ICC or token signature
+[signature] secure device signature
+[rsa] rsaOAEPEncryptionSET
+[rsa] Microsoft Universal Principal Name
+[sha256] ecdsa-with-SHA256
+[sha256] hmacWithSHA256
+[sha256] dsa_with_SHA256
+[rsa] RSASSA-PSS
+[rsa] rsassaPss
+[sha1] AES-128-CBC-HMAC-SHA1
+[sha1] aes-128-cbc-hmac-sha1
+[sha1] AES-192-CBC-HMAC-SHA1
+[sha1] aes-192-cbc-hmac-sha1
+[sha1] AES-256-CBC-HMAC-SHA1
+[sha1] aes-256-cbc-hmac-sha1
+[rsa] RSAES-OAEP
+[rsa] rsaesOaep
+[sha1] dhSinglePass-stdDH-sha1kdf-scheme
+[sha256] dhSinglePass-stdDH-sha256kdf-scheme
+[sha1] dhSinglePass-cofactorDH-sha1kdf-scheme
+[sha256] dhSinglePass-cofactorDH-sha256kdf-scheme
+[rsa] RSA PRIVATE KEY
+[rsa] RSA PUBLIC KEY
+[rsa] external/lib/boringssl/src/crypto/rsa/blinding.c
+[rsa] external/lib/boringssl/src/crypto/rsa/padding.c
+[rsa] external/lib/boringssl/src/crypto/rsa/rsa.c
+[rsa] RSA_OAEP_PARAMS
+[rsa] RSA_PSS_PARAMS
+[rsa] external/lib/boringssl/src/crypto/rsa/rsa_impl.c
+[verif] external/lib/boringssl/src/crypto/x509/a_verify.c
+[signature] Signature Algorithm:
+[signature] unable to decrypt certificate's signature
+[signature] unable to decrypt CRL's signature
+[signature] certificate signature failure
+[signature] CRL signature failure
+[verif] unable to verify the first certificate
+[verif] application verification failure
+[signature] key usage does not include digital signature
+[signature] Suite B: invalid signature algorithm
+[signature] Digital Signature
+[signature] digitalSignature
