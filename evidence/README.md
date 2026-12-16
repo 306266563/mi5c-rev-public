@@ -165,7 +165,7 @@ E-0001 → secondboot-payload.bin  0x2e6ec       xref_str.py 0x6000000 …     a
 ## 5. 自测：拿到仓库后五分钟内怎么验一遍
 
 ```bash
-git clone <本仓库地址> && cd mi5c-rev-public
+git clone https://github.com/306266563/mi5c-rev-public.git && cd mi5c-rev-public
 pip install pyelftools capstone
 
 # 只用仓库里已有的 data/ 就能验：配置文件的字节数
